@@ -1,0 +1,6 @@
+app: Toolbox
+localOnly: true
+categories:
+  - images
+  - pdf
+  - media

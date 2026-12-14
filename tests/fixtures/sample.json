@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Ada Lovelace",
+    "role": "Mathematician",
+    "city": "London"
+  },
+  {
+    "name": "Grace Hopper",
+    "role": "Compiler Pioneer",
+    "city": "New York"
+  }
+]
