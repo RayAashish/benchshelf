@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         os:
-          - macos-latest
+          - macos-15-intel
           # Phase 2 cross-platform targets (uncomment to enable):
           # - windows-latest
           # - ubuntu-latest
