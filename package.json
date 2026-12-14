@@ -5,6 +5,7 @@
   "description": "100% local, privacy-first desktop app of everyday file, text, data, and developer tools.",
   "type": "module",
   "license": "MIT",
+  "packageManager": "pnpm@12.23.0",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
