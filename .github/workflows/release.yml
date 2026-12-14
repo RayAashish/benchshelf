@@ -36,16 +36,9 @@ jobs:
           fi
 
   release-macos:
-    name: Build macOS (${{ matrix.target }})
+    name: Build macOS (Apple Silicon & Intel)
     needs: prepare-release
-    runs-on: macos-latest
-    strategy:
-      fail-fast: false
-      max-parallel: 1
-      matrix:
-        include:
-          - target: aarch64-apple-darwin
-          - target: x86_64-apple-darwin
+    runs-on: macos-15-intel
 
     steps:
       - name: Checkout repository
@@ -60,10 +53,10 @@ jobs:
           node-version: "22"
           cache: "pnpm"
 
-      - name: Setup Rust with macOS target
+      - name: Setup Rust with Apple Silicon and Intel targets
         uses: dtolnay/rust-toolchain@stable
         with:
-          targets: ${{ matrix.target }}
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
 
       - name: Cache Cargo artifacts
         uses: actions/cache@v4
@@ -72,20 +65,20 @@ jobs:
             ~/.cargo/registry/index/
             ~/.cargo/registry/cache/
             src-tauri/target/
-          key: ${{ runner.os }}-${{ matrix.target }}-cargo-${{ hashFiles('src-tauri/Cargo.lock') }}
+          key: ${{ runner.os }}-macos-cargo-${{ hashFiles('src-tauri/Cargo.lock') }}
           restore-keys: |
-            ${{ runner.os }}-${{ matrix.target }}-cargo-
+            ${{ runner.os }}-macos-cargo-
 
       - name: Install frontend dependencies
         run: pnpm install --frozen-lockfile || pnpm install
 
-      - name: Fetch static ffmpeg sidecar for ${{ matrix.target }}
-        run: node scripts/fetch-ffmpeg.mjs ${{ matrix.target }}
+      - name: Fetch static ffmpeg sidecars (arm64 + x64)
+        run: node scripts/fetch-ffmpeg.mjs --all-macos
 
       - name: Run privacy check before bundling
         run: pnpm test:privacy
 
-      - name: Build and attach macOS .dmg with tauri-action
+      - name: Build and attach macOS Apple Silicon .dmg with tauri-action
         uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -101,7 +94,25 @@ jobs:
           releaseName: "Toolbox ${{ github.ref_name }}"
           releaseDraft: false
           prerelease: false
-          args: --target ${{ matrix.target }}
+          args: --target aarch64-apple-darwin
+
+      - name: Build and attach macOS Intel .dmg with tauri-action
+        uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+          APPLE_SIGNING_IDENTITY: ${{ secrets.APPLE_SIGNING_IDENTITY }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PASSWORD }}
+        with:
+          tagName: ${{ github.ref_name }}
+          releaseName: "Toolbox ${{ github.ref_name }}"
+          releaseDraft: false
+          prerelease: false
+          args: --target x86_64-apple-darwin
 
   # Phase 2 Windows & Linux release jobs (disabled until cross-platform verification)
   release-windows:
