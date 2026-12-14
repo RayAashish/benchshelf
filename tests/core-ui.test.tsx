@@ -1,0 +1,216 @@
+// @vitest-environment jsdom
+import { fireEvent, render, screen } from "@testing-library/react";
+import { describe, expect, it, vi } from "vitest";
+import App from "../src/App";
+import { ALL_CATEGORIES } from "../src/core/constants";
+import {
+  CategoryIcon,
+  DropZone,
+  FileCard,
+  ImageConvertView,
+  MoreOptions,
+  MultiFileList,
+  PlannedToolPlaceholder,
+  PrimaryButton,
+  ResultBar,
+  SegmentedChoice,
+  StepLabel,
+  TextFileInputField,
+  ToolLayout,
+} from "../src/core/ui";
+import { FileTransferProvider } from "../src/core/runtime/fileContext";
+import {
+  formatBytes,
+  formatSavingsSummary,
+  fromBrowserFile,
+  getExtension,
+  readToolboxFileBytes,
+  readToolboxFileText,
+  replaceExtension,
+  saveOutputFile,
+} from "../src/core/runtime/fileTypes";
+import { openBuyMeACoffee } from "../src/core/runtime/opener";
+
+describe("core UI components & runtime helpers", () => {
+  it("renders all shared UI primitives and handles user interactions", async () => {
+    const onSelect = vi.fn();
+    const onReplace = vi.fn();
+    const onFiles = vi.fn();
+    const onAction = vi.fn();
+    const onSecondary = vi.fn();
+    const onMultiChange = vi.fn();
+
+    const sampleBrowserFile = new File(["hello world"], "notes.txt", { type: "text/plain" });
+    const toolboxFile = fromBrowserFile(sampleBrowserFile);
+
+    render(
+      <FileTransferProvider>
+        <ToolLayout title="Sample Tool" description="Does something useful." error="Minor issue">
+          <StepLabel step={1} label="YOUR FILE" rightSlot={<span>1 file</span>} />
+          <DropZone onFilesSelected={onFiles} />
+          <FileCard file={toolboxFile} onReplace={onReplace} accept={[".txt"]} />
+          <MultiFileList
+            files={[
+              toolboxFile,
+              { name: "second.txt", size: 20, type: "text/plain", bytes: new Uint8Array(20) },
+            ]}
+            onChange={onMultiChange}
+          />
+          <SegmentedChoice
+            ariaLabel="Quality"
+            value="balanced"
+            onChange={onSelect}
+            options={[
+              { value: "small", label: "Small", hint: "Tiny" },
+              { value: "balanced", label: "Balanced" },
+            ]}
+          />
+          <MoreOptions>
+            <span>Advanced control</span>
+          </MoreOptions>
+          <TextFileInputField id="tf-input" value="hello" onChange={onSelect} monospace />
+          <PrimaryButton onClick={onAction}>Run tool</PrimaryButton>
+          <PrimaryButton loading>Loading</PrimaryButton>
+          <ResultBar
+            headline="Done."
+            detail="Saved 50%"
+            actionLabel="Save"
+            onAction={onAction}
+            secondaryActionLabel="Copy"
+            onSecondaryAction={onSecondary}
+          />
+          <PlannedToolPlaceholder name="Future Tool" />
+          <ImageConvertView
+            title="Convert"
+            description="Switch formats"
+            accept={[".png", ".jpg"]}
+            allowBackgroundChoice
+          />
+        </ToolLayout>
+      </FileTransferProvider>
+    );
+
+    expect(screen.getByRole("alert")).toHaveTextContent("Minor issue");
+    expect(screen.getAllByText("notes.txt").length).toBeGreaterThanOrEqual(2);
+
+    fireEvent.click(screen.getAllByRole("radio", { name: /Small/i })[0]);
+    expect(onSelect).toHaveBeenCalledWith("small");
+
+    fireEvent.click(screen.getAllByRole("button", { name: "More options" })[0]);
+    expect(screen.getByText("Advanced control")).toBeInTheDocument();
+
+    fireEvent.click(screen.getAllByRole("button", { name: "Save" })[0]);
+    fireEvent.click(screen.getAllByRole("button", { name: "Copy" })[0]);
+    expect(onAction).toHaveBeenCalled();
+    expect(onSecondary).toHaveBeenCalled();
+
+    fireEvent.click(screen.getByRole("button", { name: "Clear" }));
+    fireEvent.click(screen.getByRole("button", { name: "Move notes.txt down" }));
+    expect(onMultiChange).toHaveBeenCalled();
+    fireEvent.click(screen.getByRole("button", { name: "Remove second.txt" }));
+
+    // Drag events on DropZone
+    const dz = screen.getAllByTestId("drop-zone")[0];
+    fireEvent.dragOver(dz);
+    fireEvent.dragLeave(dz);
+    fireEvent.drop(dz, { dataTransfer: { files: [sampleBrowserFile] } });
+    expect(onFiles).toHaveBeenCalled();
+  });
+
+  it("renders every CategoryIcon cleanly", () => {
+    const icons = [
+      "image",
+      "pdf",
+      "media",
+      "text",
+      "code",
+      "calculator",
+      "design",
+      "files",
+      "security",
+      "career",
+      "social",
+    ] as const;
+    const { container } = render(
+      <div>
+        {icons.map((icon) => (
+          <CategoryIcon key={icon} name={icon} />
+        ))}
+      </div>
+    );
+    expect(container.querySelectorAll("svg")).toHaveLength(icons.length);
+    expect(ALL_CATEGORIES.length).toBe(13);
+  });
+
+  it("navigates across Home, Categories, Category, DroppedFile, and Buy me a coffee", async () => {
+    const openSpy = vi.spyOn(window, "open").mockImplementation(() => null);
+    window.location.hash = "#/";
+    render(<App />);
+
+    fireEvent.click(screen.getByRole("button", { name: "Buy me a coffee" }));
+    expect(openSpy).toHaveBeenCalled();
+
+    fireEvent.click(screen.getByRole("button", { name: "Browse all categories" }));
+    expect(screen.getByRole("heading", { name: "All categories" })).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /Security & Privacy/i }));
+    expect(screen.getByRole("heading", { name: "Security & Privacy" })).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /All tools/i }));
+    expect(screen.getByRole("heading", { name: "What would you like to do?" })).toBeInTheDocument();
+
+    // Open a tool via Cmd+K search
+    fireEvent.keyDown(window, { key: "k", ctrlKey: true });
+    const search = screen.getByRole("searchbox", { name: "Search tools" });
+    expect(document.activeElement).toBe(search);
+
+    // Unknown tool route displays friendly not found state
+    window.location.hash = "#/tool/does-not-exist";
+    fireEvent(window, new HashChangeEvent("hashchange"));
+    expect(screen.getByRole("heading", { name: "Tool not found" })).toBeInTheDocument();
+    openSpy.mockRestore();
+  });
+
+  it("handles fileType formatting, text reading, and browser saving", async () => {
+    expect(getExtension("photo.JPG")).toBe(".jpg");
+    expect(getExtension("noext")).toBe("");
+    expect(replaceExtension("photo.png", "jpg", "-out")).toBe("photo-out.jpg");
+    expect(formatBytes(0)).toBe("0 B");
+    expect(formatBytes(2048)).toBe("2.0 KB");
+    expect(formatBytes(5 * 1024 * 1024)).toBe("5.0 MB");
+    expect(formatBytes(2 * 1024 ** 3)).toBe("2.00 GB");
+
+    expect(formatSavingsSummary(1000, 250)).toEqual({
+      headline: "Done. 1000 B → 250 B",
+      detail: "You saved 75%",
+    });
+    expect(formatSavingsSummary(100, 100).detail).toBe("Same file size");
+    expect(formatSavingsSummary(100, 150).detail).toBe("50% larger than original");
+    expect(formatSavingsSummary(0, 10).detail).toBe("Ready to save");
+
+    const fileObj = {
+      name: "hello.txt",
+      size: 5,
+      type: "text/plain",
+      bytes: new TextEncoder().encode("hello"),
+    };
+    expect(await readToolboxFileBytes(fileObj)).toEqual(new TextEncoder().encode("hello"));
+    expect(await readToolboxFileText(fileObj)).toBe("hello");
+
+    if (!URL.createObjectURL) {
+      URL.createObjectURL = vi.fn(() => "blob:mock");
+      URL.revokeObjectURL = vi.fn();
+    }
+    const anchorClickSpy = vi
+      .spyOn(HTMLAnchorElement.prototype, "click")
+      .mockImplementation(() => {});
+    const saved = await saveOutputFile("data", "out.txt", "text/plain");
+    expect(saved).toBe(true);
+    anchorClickSpy.mockRestore();
+
+    const openSpy = vi.spyOn(window, "open").mockImplementation(() => null);
+    await openBuyMeACoffee();
+    expect(openSpy).toHaveBeenCalled();
+    openSpy.mockRestore();
+  });
+});
