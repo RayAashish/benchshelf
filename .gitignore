@@ -1,0 +1,22 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+coverage/
+playwright-report/
+test-results/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+
+# Sidecar binaries downloaded at build/setup time (too large for git)
+src-tauri/binaries/ffmpeg-*
+!src-tauri/binaries/README.md
+
+# Local / OS / editor artifacts
+.DS_Store
+*.local
+.env
+.env.*
+*.log

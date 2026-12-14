@@ -1,0 +1,113 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "tailwindcss";
+
+/*
+ * Toolbox Design Tokens
+ * One stylesheet powers both Light and Dark themes via CSS custom properties.
+ * Contrast checked programmatically in tests/contrast.test.ts (>= 4.5:1 WCAG AA).
+ */
+:root,
+:root[data-theme="light"] {
+  --bg: #f7f6f3;
+  --surface: #ffffff;
+  --surface-subtle: #f0efe9;
+  --border: #e4e2dc;
+  --input-border: #d6d4cd;
+  --text: #1b1b1a;
+  --muted: #5f5e5a;
+  --accent: #2f5bea;
+  --accent-hover: #254ccb;
+  --accent-text: #ffffff;
+  --accent-tint: #eaeffe;
+  --accent-tint-text: #2f5bea;
+  --accent-dashed: #9eb3f3;
+  --success-surface: #edf7f0;
+  --success-border: #bfe0c9;
+  --success-text: #3f5f49;
+  --error-surface: #fdf2f2;
+  --error-border: #f2c6c6;
+  --error-text: #9b2c2c;
+  --btn-dark-bg: #1b1b1a;
+  --btn-dark-hover: #333330;
+  --btn-dark-text: #ffffff;
+  --focus-ring: #2f5bea;
+  --shadow-card: 0 1px 2px rgba(27, 27, 26, 0.04);
+}
+
+:root[data-theme="dark"] {
+  --bg: #151514;
+  --surface: #1f1f1d;
+  --surface-subtle: #282825;
+  --border: #34332f;
+  --input-border: #484640;
+  --text: #f2f1ed;
+  --muted: #a5a39b;
+  --accent: #3b66f0;
+  --accent-hover: #3159db;
+  --accent-text: #ffffff;
+  --accent-tint: #1e2847;
+  --accent-tint-text: #7ca0ff;
+  --accent-dashed: #4f6fc9;
+  --success-surface: #16281d;
+  --success-border: #2a5438;
+  --success-text: #a7dfb7;
+  --error-surface: #2d1919;
+  --error-border: #633131;
+  --error-text: #f4a9a9;
+  --btn-dark-bg: #f2f1ed;
+  --btn-dark-hover: #dcdad3;
+  --btn-dark-text: #151514;
+  --focus-ring: #7ca0ff;
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  line-height: 1.5;
+}
+
+/* Visible, high-contrast keyboard focus ring across all interactive elements */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Snap theme switches cleanly in one frame so parent/child colors never mismatch mid-transition */
+:root[data-theme-switching] *,
+:root[data-theme-switching] *::before,
+:root[data-theme-switching] *::after {
+  transition: none !important;
+}
+
+/* Smooth theme and button transitions; respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

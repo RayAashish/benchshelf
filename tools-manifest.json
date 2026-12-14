@@ -1,0 +1,4478 @@
+{
+ "total": 559,
+ "v1Count": 50,
+ "tools": [
+  {
+   "category": "business",
+   "slug": "bill-generator",
+   "name": "Simple Bill Generator",
+   "path": "src/tools/business/bill-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "break-even-calculator",
+   "name": "Break-even Calculator",
+   "path": "src/tools/business/break-even-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "commission-calculator",
+   "name": "Commission Calculator",
+   "path": "src/tools/business/commission-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "conversion-rate",
+   "name": "Conversion Rate Calculator",
+   "path": "src/tools/business/conversion-rate",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "cpc-calculator",
+   "name": "CPC Calculator",
+   "path": "src/tools/business/cpc-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "cpm-calculator",
+   "name": "CPM Calculator",
+   "path": "src/tools/business/cpm-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "credit-note",
+   "name": "Credit Note",
+   "path": "src/tools/business/credit-note",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "ctr-calculator",
+   "name": "CTR Calculator",
+   "path": "src/tools/business/ctr-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "discount",
+   "name": "Discount Calculator",
+   "path": "src/tools/business/discount",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "expense-report",
+   "name": "Expense Report",
+   "path": "src/tools/business/expense-report",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "invoice-generator",
+   "name": "Invoice Generator",
+   "path": "src/tools/business/invoice-generator",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "invoice-hours",
+   "name": "Timesheet to Invoice",
+   "path": "src/tools/business/invoice-hours",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "margin",
+   "name": "Margin Calculator",
+   "path": "src/tools/business/margin",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "markup-calculator",
+   "name": "Markup Calculator",
+   "path": "src/tools/business/markup-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "packing-slip",
+   "name": "Packing Slip",
+   "path": "src/tools/business/packing-slip",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "profit-margin",
+   "name": "Profit Margin Calculator",
+   "path": "src/tools/business/profit-margin",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "proforma-invoice",
+   "name": "Proforma Invoice",
+   "path": "src/tools/business/proforma-invoice",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "purchase-order",
+   "name": "Purchase Order Generator",
+   "path": "src/tools/business/purchase-order",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "quote",
+   "name": "Quote Generator",
+   "path": "src/tools/business/quote",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "receipt-generator",
+   "name": "Receipt Generator",
+   "path": "src/tools/business/receipt-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "revenue-calculator",
+   "name": "Revenue Calculator",
+   "path": "src/tools/business/revenue-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "business",
+   "slug": "roas-calculator",
+   "name": "ROAS Calculator",
+   "path": "src/tools/business/roas-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "career",
+   "slug": "cover-letter",
+   "name": "Cover Letter Layout",
+   "path": "src/tools/career/cover-letter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "career",
+   "slug": "keyword-match",
+   "name": "Job Keyword Matcher",
+   "path": "src/tools/career/keyword-match",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "career",
+   "slug": "resume",
+   "name": "Résumé Layout",
+   "path": "src/tools/career/resume",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-analyzer",
+   "name": "CSV Analyzer",
+   "path": "src/tools/data/csv-analyzer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-chart",
+   "name": "CSV Chart",
+   "path": "src/tools/data/csv-chart",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-cleaner",
+   "name": "CSV Cleaner",
+   "path": "src/tools/data/csv-cleaner",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-delimiter-converter",
+   "name": "CSV Delimiter Converter",
+   "path": "src/tools/data/csv-delimiter-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-duplicates",
+   "name": "CSV Duplicate Remover",
+   "path": "src/tools/data/csv-duplicates",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-formatter",
+   "name": "CSV Formatter",
+   "path": "src/tools/data/csv-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-json",
+   "name": "CSV to JSON",
+   "path": "src/tools/data/csv-json",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-merge-columns",
+   "name": "CSV Merge Columns",
+   "path": "src/tools/data/csv-merge-columns",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-missing",
+   "name": "CSV Missing",
+   "path": "src/tools/data/csv-missing",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-preview",
+   "name": "CSV Preview",
+   "path": "src/tools/data/csv-preview",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-sort-filter",
+   "name": "CSV Sort Filter",
+   "path": "src/tools/data/csv-sort-filter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-split-column",
+   "name": "CSV Split Column",
+   "path": "src/tools/data/csv-split-column",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-studio",
+   "name": "CSV Studio",
+   "path": "src/tools/data/csv-studio",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-to-sql",
+   "name": "CSV To SQL",
+   "path": "src/tools/data/csv-to-sql",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-to-tsv",
+   "name": "CSV To TSV",
+   "path": "src/tools/data/csv-to-tsv",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "csv-validator",
+   "name": "CSV Validator",
+   "path": "src/tools/data/csv-validator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-csv",
+   "name": "JSON to CSV",
+   "path": "src/tools/data/json-csv",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-diff",
+   "name": "JSON Diff",
+   "path": "src/tools/data/json-diff",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-escape",
+   "name": "JSON Escape",
+   "path": "src/tools/data/json-escape",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-flatten",
+   "name": "JSON Flatten",
+   "path": "src/tools/data/json-flatten",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-minifier",
+   "name": "JSON Minifier",
+   "path": "src/tools/data/json-minifier",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-path",
+   "name": "JSON Path",
+   "path": "src/tools/data/json-path",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-schema",
+   "name": "JSON Schema",
+   "path": "src/tools/data/json-schema",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-sort-keys",
+   "name": "JSON Sort Keys",
+   "path": "src/tools/data/json-sort-keys",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-studio",
+   "name": "JSON Studio",
+   "path": "src/tools/data/json-studio",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-to-sql",
+   "name": "JSON to SQL",
+   "path": "src/tools/data/json-to-sql",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-to-typescript",
+   "name": "JSON to Typescript",
+   "path": "src/tools/data/json-to-typescript",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-unescape",
+   "name": "JSON Unescape",
+   "path": "src/tools/data/json-unescape",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-unflatten",
+   "name": "JSON Unflatten",
+   "path": "src/tools/data/json-unflatten",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-validator",
+   "name": "JSON Validator",
+   "path": "src/tools/data/json-validator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "json-viewer",
+   "name": "JSON Viewer",
+   "path": "src/tools/data/json-viewer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "mock-csv",
+   "name": "Mock CSV Generator",
+   "path": "src/tools/data/mock-csv",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "mock-data-generator",
+   "name": "Mock Data Generator",
+   "path": "src/tools/data/mock-data-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "percentile-calculator",
+   "name": "Percentile Calculator",
+   "path": "src/tools/data/percentile-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "standard-deviation",
+   "name": "Standard Deviation Calculator",
+   "path": "src/tools/data/standard-deviation",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "statistics-calculator",
+   "name": "Statistics Calculator",
+   "path": "src/tools/data/statistics-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "tsv-to-csv",
+   "name": "TSV to CSV",
+   "path": "src/tools/data/tsv-to-csv",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "data",
+   "slug": "yaml-json",
+   "name": "YAML ⇄ JSON",
+   "path": "src/tools/data/yaml-json",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "border-radius",
+   "name": "Border Radius",
+   "path": "src/tools/design/border-radius",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "color",
+   "name": "Color Converter",
+   "path": "src/tools/design/color",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "contrast-checker",
+   "name": "Contrast Checker",
+   "path": "src/tools/design/contrast-checker",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "css-blob-generator",
+   "name": "CSS Blob Generator",
+   "path": "src/tools/design/css-blob-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "css-button-generator",
+   "name": "CSS Button Generator",
+   "path": "src/tools/design/css-button-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "css-noise-generator",
+   "name": "CSS Noise Generator",
+   "path": "src/tools/design/css-noise-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "css-shadow",
+   "name": "CSS Shadow",
+   "path": "src/tools/design/css-shadow",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "dpi-calculator",
+   "name": "DPI & Print Size",
+   "path": "src/tools/design/dpi-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "font-inspector",
+   "name": "Font Inspector",
+   "path": "src/tools/design/font-inspector",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "font-pairing",
+   "name": "Font Pairing",
+   "path": "src/tools/design/font-pairing",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "glassmorphism-generator",
+   "name": "Glassmorphism Generator",
+   "path": "src/tools/design/glassmorphism-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "gradient",
+   "name": "Gradient Generator",
+   "path": "src/tools/design/gradient",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "neo-brutalism-generator",
+   "name": "Neo-Brutalism Generator",
+   "path": "src/tools/design/neo-brutalism-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "neumorphism-generator",
+   "name": "Neumorphism Generator",
+   "path": "src/tools/design/neumorphism-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "palette-generator",
+   "name": "Palette Generator",
+   "path": "src/tools/design/palette-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "responsive-font-calculator",
+   "name": "Responsive Font Calculator",
+   "path": "src/tools/design/responsive-font-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "shadow",
+   "name": "Shadow Generator",
+   "path": "src/tools/design/shadow",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "spacing-calculator",
+   "name": "Spacing Calculator",
+   "path": "src/tools/design/spacing-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "svg-inspector",
+   "name": "SVG Inspector",
+   "path": "src/tools/design/svg-inspector",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "svg-optimizer",
+   "name": "SVG Optimizer",
+   "path": "src/tools/design/svg-optimizer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "svg-tools",
+   "name": "SVG Viewer",
+   "path": "src/tools/design/svg-tools",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "text-shadow-generator",
+   "name": "Text Shadow Generator",
+   "path": "src/tools/design/text-shadow-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "design",
+   "slug": "type-scale",
+   "name": "Type Scale",
+   "path": "src/tools/design/type-scale",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "ascii-converter",
+   "name": "ASCII Converter",
+   "path": "src/tools/developer/ascii-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "ascii-table",
+   "name": "ASCII Table",
+   "path": "src/tools/developer/ascii-table",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "axios-generator",
+   "name": "Axios Code Generator",
+   "path": "src/tools/developer/axios-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "base32-encoder",
+   "name": "Base32 Encoder",
+   "path": "src/tools/developer/base32-encoder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "base64",
+   "name": "Base64 Encoder / Decoder",
+   "path": "src/tools/developer/base64",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "base64-decode",
+   "name": "Base64 Decode",
+   "path": "src/tools/developer/base64-decode",
+   "tier": "planned",
+   "sharesEngineWith": "base64"
+  },
+  {
+   "category": "developer",
+   "slug": "binary-converter",
+   "name": "Binary Converter",
+   "path": "src/tools/developer/binary-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "browser-info",
+   "name": "Browser Info",
+   "path": "src/tools/developer/browser-info",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "camel-case",
+   "name": "Camel Case",
+   "path": "src/tools/developer/camel-case",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "chmod-calculator",
+   "name": "chmod Calculator",
+   "path": "src/tools/developer/chmod-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "cidr-splitter",
+   "name": "Subnet Splitter",
+   "path": "src/tools/developer/cidr-splitter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "clamp-generator",
+   "name": "CSS clamp() Generator",
+   "path": "src/tools/developer/clamp-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "code-point-converter",
+   "name": "Code Point Converter",
+   "path": "src/tools/developer/code-point-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "code-to-image",
+   "name": "Code To Image",
+   "path": "src/tools/developer/code-to-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "color-tools",
+   "name": "Color Picker",
+   "path": "src/tools/developer/color-tools",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "constant-case",
+   "name": "Constant Case",
+   "path": "src/tools/developer/constant-case",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "conventional-commit",
+   "name": "Conventional Commit Builder",
+   "path": "src/tools/developer/conventional-commit",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "cron-helper",
+   "name": "Cron Expression Helper",
+   "path": "src/tools/developer/cron-helper",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "css-formatter",
+   "name": "CSS Formatter",
+   "path": "src/tools/developer/css-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "css-minifier",
+   "name": "CSS Minifier",
+   "path": "src/tools/developer/css-minifier",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "css-playground",
+   "name": "CSS Playground",
+   "path": "src/tools/developer/css-playground",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "curl-converter",
+   "name": "cURL Converter",
+   "path": "src/tools/developer/curl-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "curl-generator",
+   "name": "cURL Generator",
+   "path": "src/tools/developer/curl-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "diff-checker",
+   "name": "Diff Checker",
+   "path": "src/tools/developer/diff-checker",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "dot-case",
+   "name": "Dot Case",
+   "path": "src/tools/developer/dot-case",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "fetch-generator",
+   "name": "fetch() Code Generator",
+   "path": "src/tools/developer/fetch-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "git-branch-name",
+   "name": "Git Branch Name Generator",
+   "path": "src/tools/developer/git-branch-name",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "git-commands",
+   "name": "Git Command Reference",
+   "path": "src/tools/developer/git-commands",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "github-url-parser",
+   "name": "GitHub URL Parser",
+   "path": "src/tools/developer/github-url-parser",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "gitignore-generator",
+   "name": "Gitignore Generator",
+   "path": "src/tools/developer/gitignore-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "golden-ratio",
+   "name": "Golden Ratio Calculator",
+   "path": "src/tools/developer/golden-ratio",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "grid-calculator",
+   "name": "8px Grid Calculator",
+   "path": "src/tools/developer/grid-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "hex-decoder",
+   "name": "Hex Decoder",
+   "path": "src/tools/developer/hex-decoder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "hex-encoder",
+   "name": "Hex Encoder",
+   "path": "src/tools/developer/hex-encoder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "hex-viewer",
+   "name": "Hex Viewer",
+   "path": "src/tools/developer/hex-viewer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "html-decode",
+   "name": "HTML Decode",
+   "path": "src/tools/developer/html-decode",
+   "tier": "planned",
+   "sharesEngineWith": "html-entities"
+  },
+  {
+   "category": "developer",
+   "slug": "html-entities",
+   "name": "HTML Entity Encoder",
+   "path": "src/tools/developer/html-entities",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "html-formatter",
+   "name": "HTML Formatter",
+   "path": "src/tools/developer/html-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "html-minifier",
+   "name": "HTML Minifier",
+   "path": "src/tools/developer/html-minifier",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "html-playground",
+   "name": "HTML / CSS / JS Playground",
+   "path": "src/tools/developer/html-playground",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "http-client",
+   "name": "HTTP Client",
+   "path": "src/tools/developer/http-client",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "http-headers-reference",
+   "name": "HTTP Headers Reference",
+   "path": "src/tools/developer/http-headers-reference",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "http-status",
+   "name": "HTTP Status Codes",
+   "path": "src/tools/developer/http-status",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "httpie-generator",
+   "name": "HTTPie Command Generator",
+   "path": "src/tools/developer/httpie-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "ip-converter",
+   "name": "IP Address Converter",
+   "path": "src/tools/developer/ip-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "ip-range-to-cidr",
+   "name": "IP Range to CIDR",
+   "path": "src/tools/developer/ip-range-to-cidr",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "ipv6-calculator",
+   "name": "IPv6 Calculator",
+   "path": "src/tools/developer/ipv6-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "javascript-playground",
+   "name": "JavaScript Playground",
+   "path": "src/tools/developer/javascript-playground",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "json-formatter",
+   "name": "JSON Formatter",
+   "path": "src/tools/developer/json-formatter",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "jwt-decoder",
+   "name": "JWT Decoder",
+   "path": "src/tools/developer/jwt-decoder",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "jwt-generator",
+   "name": "JWT Generator / Signer",
+   "path": "src/tools/developer/jwt-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "kebab-case",
+   "name": "Kebab Case",
+   "path": "src/tools/developer/kebab-case",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "key-pair-generator",
+   "name": "Key Pair Generator",
+   "path": "src/tools/developer/key-pair-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "keyboard-tester",
+   "name": "Keyboard Inspector",
+   "path": "src/tools/developer/keyboard-tester",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "lowercase",
+   "name": "Lowercase",
+   "path": "src/tools/developer/lowercase",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "mime-lookup",
+   "name": "MIME Type Lookup",
+   "path": "src/tools/developer/mime-lookup",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "mock-json",
+   "name": "Mock JSON Generator",
+   "path": "src/tools/developer/mock-json",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "morse-code",
+   "name": "Morse Code",
+   "path": "src/tools/developer/morse-code",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "nanoid-generator",
+   "name": "Nano ID Generator",
+   "path": "src/tools/developer/nanoid-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "number-base-converter",
+   "name": "Number Base Converter",
+   "path": "src/tools/developer/number-base-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "octal-converter",
+   "name": "Octal Converter",
+   "path": "src/tools/developer/octal-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "og-image-maker",
+   "name": "OG Image Maker",
+   "path": "src/tools/developer/og-image-maker",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "pascal-case",
+   "name": "Pascal Case",
+   "path": "src/tools/developer/pascal-case",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "path-case",
+   "name": "Path Case",
+   "path": "src/tools/developer/path-case",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "px-to-rem",
+   "name": "px ⇄ rem / em Converter",
+   "path": "src/tools/developer/px-to-rem",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "query-string-builder",
+   "name": "Query String Builder",
+   "path": "src/tools/developer/query-string-builder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "query-string-parser",
+   "name": "Query String Parser",
+   "path": "src/tools/developer/query-string-parser",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "random-string",
+   "name": "Random String Generator",
+   "path": "src/tools/developer/random-string",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "regex-escape",
+   "name": "Regex Escape",
+   "path": "src/tools/developer/regex-escape",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "regex-library",
+   "name": "Regex Patterns",
+   "path": "src/tools/developer/regex-library",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "regex-match-extractor",
+   "name": "Regex Match Extractor",
+   "path": "src/tools/developer/regex-match-extractor",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "regex-splitter",
+   "name": "Regex Splitter",
+   "path": "src/tools/developer/regex-splitter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "regex-tester",
+   "name": "Regex Tester",
+   "path": "src/tools/developer/regex-tester",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "rot13",
+   "name": "Rot13",
+   "path": "src/tools/developer/rot13",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "rsa-key-generator",
+   "name": "RSA Key Generator",
+   "path": "src/tools/developer/rsa-key-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "secret-generator",
+   "name": "Secret Key Generator",
+   "path": "src/tools/developer/secret-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "semver-calculator",
+   "name": "SemVer Calculator",
+   "path": "src/tools/developer/semver-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "semver-parser",
+   "name": "SemVer Parser",
+   "path": "src/tools/developer/semver-parser",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "sentence-case",
+   "name": "Sentence Case",
+   "path": "src/tools/developer/sentence-case",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "slug-generator",
+   "name": "Slug Generator",
+   "path": "src/tools/developer/slug-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "snake-case",
+   "name": "Snake Case",
+   "path": "src/tools/developer/snake-case",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "sql-formatter",
+   "name": "SQL Formatter",
+   "path": "src/tools/developer/sql-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "sql-in-clause",
+   "name": "SQL IN Clause Generator",
+   "path": "src/tools/developer/sql-in-clause",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "sql-insert-generator",
+   "name": "SQL INSERT Generator",
+   "path": "src/tools/developer/sql-insert-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "sql-minifier",
+   "name": "SQL Minifier",
+   "path": "src/tools/developer/sql-minifier",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "ssh-key-generator",
+   "name": "SSH Key Generator",
+   "path": "src/tools/developer/ssh-key-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "subnet-calculator",
+   "name": "Subnet / CIDR Calculator",
+   "path": "src/tools/developer/subnet-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "timestamp",
+   "name": "Timestamp Converter",
+   "path": "src/tools/developer/timestamp",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "timestamp-converter",
+   "name": "Timestamp Converter (Developer)",
+   "path": "src/tools/developer/timestamp-converter",
+   "tier": "planned",
+   "sharesEngineWith": "timestamp"
+  },
+  {
+   "category": "developer",
+   "slug": "title-case",
+   "name": "Title Case",
+   "path": "src/tools/developer/title-case",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "totp-generator",
+   "name": "2FA Code Generator (TOTP)",
+   "path": "src/tools/developer/totp-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "unicode-converter",
+   "name": "Unicode Converter",
+   "path": "src/tools/developer/unicode-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "unicode-inspector",
+   "name": "Unicode Inspector",
+   "path": "src/tools/developer/unicode-inspector",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "uppercase",
+   "name": "Uppercase",
+   "path": "src/tools/developer/uppercase",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "url-cleaner",
+   "name": "URL Cleaner",
+   "path": "src/tools/developer/url-cleaner",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "url-codec",
+   "name": "URL Encoder / Decoder",
+   "path": "src/tools/developer/url-codec",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "url-decoder",
+   "name": "URL Decoder",
+   "path": "src/tools/developer/url-decoder",
+   "tier": "planned",
+   "sharesEngineWith": "url-codec"
+  },
+  {
+   "category": "developer",
+   "slug": "url-parser",
+   "name": "URL Parser",
+   "path": "src/tools/developer/url-parser",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "user-agent",
+   "name": "User-Agent Inspector",
+   "path": "src/tools/developer/user-agent",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "utm-builder",
+   "name": "UTM Link Builder",
+   "path": "src/tools/developer/utm-builder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "utm-cleaner",
+   "name": "UTM Cleaner",
+   "path": "src/tools/developer/utm-cleaner",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "uuid-generator",
+   "name": "UUID Generator",
+   "path": "src/tools/developer/uuid-generator",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "viewport-calculator",
+   "name": "Viewport Unit Calculator",
+   "path": "src/tools/developer/viewport-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "whitespace-visualizer",
+   "name": "Whitespace Visualizer",
+   "path": "src/tools/developer/whitespace-visualizer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "xml-formatter",
+   "name": "XML Formatter",
+   "path": "src/tools/developer/xml-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "xml-validator",
+   "name": "XML Validator",
+   "path": "src/tools/developer/xml-validator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "developer",
+   "slug": "yaml-formatter",
+   "name": "YAML Formatter",
+   "path": "src/tools/developer/yaml-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "batch-rename",
+   "name": "Batch Rename",
+   "path": "src/tools/files/batch-rename",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "decrypt-file",
+   "name": "Decrypt File",
+   "path": "src/tools/files/decrypt-file",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "duplicate-files",
+   "name": "Duplicate File Finder",
+   "path": "src/tools/files/duplicate-files",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "encrypt-file",
+   "name": "Encrypt File",
+   "path": "src/tools/files/encrypt-file",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "file-compare",
+   "name": "File Compare",
+   "path": "src/tools/files/file-compare",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "file-info",
+   "name": "File Inspector",
+   "path": "src/tools/files/file-info",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "file-size-analyzer",
+   "name": "File Size Analyzer",
+   "path": "src/tools/files/file-size-analyzer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "file-type-detector",
+   "name": "File Type Detector",
+   "path": "src/tools/files/file-type-detector",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "folder-inspector",
+   "name": "Folder Overview",
+   "path": "src/tools/files/folder-inspector",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "zip-browser",
+   "name": "ZIP Browser",
+   "path": "src/tools/files/zip-browser",
+   "tier": "planned",
+   "sharesEngineWith": "zip-extract"
+  },
+  {
+   "category": "files",
+   "slug": "zip-create",
+   "name": "Create ZIP",
+   "path": "src/tools/files/zip-create",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "zip-extract",
+   "name": "Extract ZIP",
+   "path": "src/tools/files/zip-extract",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "files",
+   "slug": "zip-tool",
+   "name": "ZIP Extractor",
+   "path": "src/tools/files/zip-tool",
+   "tier": "planned",
+   "sharesEngineWith": "zip-extract"
+  },
+  {
+   "category": "images",
+   "slug": "add-caption",
+   "name": "Add Caption",
+   "path": "src/tools/images/add-caption",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "add-text-to-image",
+   "name": "Add Text To Image",
+   "path": "src/tools/images/add-text-to-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "app-icon-generator",
+   "name": "App Icon Generator",
+   "path": "src/tools/images/app-icon-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "avif-to-jpg",
+   "name": "AVIF To JPG",
+   "path": "src/tools/images/avif-to-jpg",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "avif-to-png",
+   "name": "AVIF To PNG",
+   "path": "src/tools/images/avif-to-png",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "background-generator",
+   "name": "Background Generator",
+   "path": "src/tools/images/background-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "batch-compress",
+   "name": "Batch Compress",
+   "path": "src/tools/images/batch-compress",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "batch-convert",
+   "name": "Batch Convert",
+   "path": "src/tools/images/batch-convert",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "batch-crop",
+   "name": "Batch Crop",
+   "path": "src/tools/images/batch-crop",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "batch-images",
+   "name": "Batch Images",
+   "path": "src/tools/images/batch-images",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "batch-resize",
+   "name": "Batch Resize",
+   "path": "src/tools/images/batch-resize",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "batch-rotate",
+   "name": "Batch Rotate",
+   "path": "src/tools/images/batch-rotate",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "blur-image",
+   "name": "Blur Image",
+   "path": "src/tools/images/blur-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "bmp-to-png",
+   "name": "BMP To PNG",
+   "path": "src/tools/images/bmp-to-png",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "browser-mockup",
+   "name": "Browser Mockup",
+   "path": "src/tools/images/browser-mockup",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "circle-crop",
+   "name": "Circle Crop",
+   "path": "src/tools/images/circle-crop",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "color-blindness-simulator",
+   "name": "Color Blindness Simulator",
+   "path": "src/tools/images/color-blindness-simulator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "color-extractor",
+   "name": "Color Extractor",
+   "path": "src/tools/images/color-extractor",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "colorize-image",
+   "name": "Colorize Image",
+   "path": "src/tools/images/colorize-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "contact-sheet",
+   "name": "Contact Sheet",
+   "path": "src/tools/images/contact-sheet",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "css-pattern-generator",
+   "name": "CSS Pattern Generator",
+   "path": "src/tools/images/css-pattern-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "duotone-generator",
+   "name": "Duotone Generator",
+   "path": "src/tools/images/duotone-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "edge-detection",
+   "name": "Edge Detection",
+   "path": "src/tools/images/edge-detection",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "emboss-image",
+   "name": "Emboss Image",
+   "path": "src/tools/images/emboss-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "favicon-generator",
+   "name": "Favicon Generator",
+   "path": "src/tools/images/favicon-generator",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "film-grain",
+   "name": "Film Grain",
+   "path": "src/tools/images/film-grain",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "gamma-correction",
+   "name": "Gamma Correction",
+   "path": "src/tools/images/gamma-correction",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "gif-frames",
+   "name": "GIF Frames",
+   "path": "src/tools/images/gif-frames",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "gif-maker",
+   "name": "GIF Maker",
+   "path": "src/tools/images/gif-maker",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "gif-to-png",
+   "name": "GIF To PNG",
+   "path": "src/tools/images/gif-to-png",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "grayscale-image",
+   "name": "Grayscale Image",
+   "path": "src/tools/images/grayscale-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "green-screen-remover",
+   "name": "Green Screen Remover",
+   "path": "src/tools/images/green-screen-remover",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "halftone-generator",
+   "name": "Halftone Generator",
+   "path": "src/tools/images/halftone-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "hue-shift",
+   "name": "Hue Shift",
+   "path": "src/tools/images/hue-shift",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-border",
+   "name": "Image Border",
+   "path": "src/tools/images/image-border",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-color-blindness",
+   "name": "Image Color Blindness",
+   "path": "src/tools/images/image-color-blindness",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-combine",
+   "name": "Image Combine",
+   "path": "src/tools/images/image-combine",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-compare",
+   "name": "Image Compare",
+   "path": "src/tools/images/image-compare",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-compress",
+   "name": "Image Compressor",
+   "path": "src/tools/images/image-compress",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-convert",
+   "name": "Image Converter",
+   "path": "src/tools/images/image-convert",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-crop",
+   "name": "Image Cropper",
+   "path": "src/tools/images/image-crop",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-dimensions",
+   "name": "Image Dimensions",
+   "path": "src/tools/images/image-dimensions",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-effects",
+   "name": "Image Effects",
+   "path": "src/tools/images/image-effects",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-filters",
+   "name": "Image Filters",
+   "path": "src/tools/images/image-filters",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-flip",
+   "name": "Image Flip",
+   "path": "src/tools/images/image-flip",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-metadata",
+   "name": "Image Metadata",
+   "path": "src/tools/images/image-metadata",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-optimizer",
+   "name": "Image Optimizer",
+   "path": "src/tools/images/image-optimizer",
+   "tier": "planned",
+   "sharesEngineWith": "image-compress"
+  },
+  {
+   "category": "images",
+   "slug": "image-palette",
+   "name": "Image Palette",
+   "path": "src/tools/images/image-palette",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-pixelate",
+   "name": "Image Pixelate",
+   "path": "src/tools/images/image-pixelate",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-redact",
+   "name": "Image Redact",
+   "path": "src/tools/images/image-redact",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-resize",
+   "name": "Image Resizer",
+   "path": "src/tools/images/image-resize",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-rotate",
+   "name": "Image Rotator",
+   "path": "src/tools/images/image-rotate",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-split",
+   "name": "Image Split",
+   "path": "src/tools/images/image-split",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-to-ascii",
+   "name": "Image To ASCII",
+   "path": "src/tools/images/image-to-ascii",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-to-base64",
+   "name": "Image To Base64",
+   "path": "src/tools/images/image-to-base64",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-to-ico",
+   "name": "Image to ICO",
+   "path": "src/tools/images/image-to-ico",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-transform",
+   "name": "Image Transform",
+   "path": "src/tools/images/image-transform",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-viewer",
+   "name": "Image Viewer",
+   "path": "src/tools/images/image-viewer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "image-watermark",
+   "name": "Image Watermark",
+   "path": "src/tools/images/image-watermark",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "invert-image",
+   "name": "Invert Image",
+   "path": "src/tools/images/invert-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "jpg-to-png",
+   "name": "JPG To PNG",
+   "path": "src/tools/images/jpg-to-png",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "jpg-to-webp",
+   "name": "JPG To WebP",
+   "path": "src/tools/images/jpg-to-webp",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "laptop-mockup",
+   "name": "Laptop Mockup",
+   "path": "src/tools/images/laptop-mockup",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "macos-window-frame",
+   "name": "macOS Window Frame",
+   "path": "src/tools/images/macos-window-frame",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "meme-generator",
+   "name": "Meme Generator",
+   "path": "src/tools/images/meme-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "mesh-gradient-generator",
+   "name": "Mesh Gradient Generator",
+   "path": "src/tools/images/mesh-gradient-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "noise-texture-generator",
+   "name": "Noise Texture Generator",
+   "path": "src/tools/images/noise-texture-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "pattern-generator",
+   "name": "Pattern Generator",
+   "path": "src/tools/images/pattern-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "pdf-images",
+   "name": "PDF Images",
+   "path": "src/tools/images/pdf-images",
+   "tier": "planned",
+   "sharesEngineWith": "pdf-to-images"
+  },
+  {
+   "category": "images",
+   "slug": "pdf-to-images",
+   "name": "PDF to Images",
+   "path": "src/tools/images/pdf-to-images",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "phone-mockup",
+   "name": "Phone Mockup",
+   "path": "src/tools/images/phone-mockup",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "photo-editor",
+   "name": "Photo Editor",
+   "path": "src/tools/images/photo-editor",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "photo-to-sketch",
+   "name": "Photo To Sketch",
+   "path": "src/tools/images/photo-to-sketch",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "pixel-art-maker",
+   "name": "Pixel Art Maker",
+   "path": "src/tools/images/pixel-art-maker",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "placeholder-image",
+   "name": "Placeholder Image Generator",
+   "path": "src/tools/images/placeholder-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "png-to-jpg",
+   "name": "PNG To JPG",
+   "path": "src/tools/images/png-to-jpg",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "png-to-webp",
+   "name": "PNG To WebP",
+   "path": "src/tools/images/png-to-webp",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "posterize-image",
+   "name": "Posterize Image",
+   "path": "src/tools/images/posterize-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "remove-background",
+   "name": "Remove Background",
+   "path": "src/tools/images/remove-background",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "remove-metadata",
+   "name": "Remove Metadata",
+   "path": "src/tools/images/remove-metadata",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "remove-white-background",
+   "name": "Remove White Background",
+   "path": "src/tools/images/remove-white-background",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "rounded-corners",
+   "name": "Rounded Corners",
+   "path": "src/tools/images/rounded-corners",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "screenshot-stitch-horizontal",
+   "name": "Screenshot Stitch Horizontal",
+   "path": "src/tools/images/screenshot-stitch-horizontal",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "screenshot-stitch-vertical",
+   "name": "Screenshot Stitch Vertical",
+   "path": "src/tools/images/screenshot-stitch-vertical",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "screenshot-studio",
+   "name": "Screenshot Studio",
+   "path": "src/tools/images/screenshot-studio",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "sepia-filter",
+   "name": "Sepia Filter",
+   "path": "src/tools/images/sepia-filter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "sharpen-image",
+   "name": "Sharpen Image",
+   "path": "src/tools/images/sharpen-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "signature-extractor",
+   "name": "Signature Extractor",
+   "path": "src/tools/images/signature-extractor",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "solarize-image",
+   "name": "Solarize Image",
+   "path": "src/tools/images/solarize-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "sprite-sheet-generator",
+   "name": "Sprite Sheet Generator",
+   "path": "src/tools/images/sprite-sheet-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "svg-to-png",
+   "name": "SVG to PNG",
+   "path": "src/tools/images/svg-to-png",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "text-favicon",
+   "name": "Letter / Emoji Favicon",
+   "path": "src/tools/images/text-favicon",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "threshold-image",
+   "name": "Threshold Image",
+   "path": "src/tools/images/threshold-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "vignette-effect",
+   "name": "Vignette Effect",
+   "path": "src/tools/images/vignette-effect",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "webcam-photo",
+   "name": "Webcam Photo",
+   "path": "src/tools/images/webcam-photo",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "webp-to-jpg",
+   "name": "WebP To JPG",
+   "path": "src/tools/images/webp-to-jpg",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "webp-to-png",
+   "name": "WebP To PNG",
+   "path": "src/tools/images/webp-to-png",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "images",
+   "slug": "windows-window-frame",
+   "name": "Windows Window Frame",
+   "path": "src/tools/images/windows-window-frame",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-converter",
+   "name": "Audio Converter",
+   "path": "src/tools/media/audio-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-fade",
+   "name": "Audio Fade",
+   "path": "src/tools/media/audio-fade",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-inspector",
+   "name": "Audio Inspector",
+   "path": "src/tools/media/audio-inspector",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-joiner",
+   "name": "Audio Joiner",
+   "path": "src/tools/media/audio-joiner",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-pitch",
+   "name": "Audio Pitch",
+   "path": "src/tools/media/audio-pitch",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-spectrogram",
+   "name": "Audio Spectrogram",
+   "path": "src/tools/media/audio-spectrogram",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-speed",
+   "name": "Audio Speed",
+   "path": "src/tools/media/audio-speed",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-tempo",
+   "name": "Audio Tempo",
+   "path": "src/tools/media/audio-tempo",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-trim",
+   "name": "Audio Trimmer",
+   "path": "src/tools/media/audio-trim",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-volume",
+   "name": "Audio Volume",
+   "path": "src/tools/media/audio-volume",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "audio-waveform",
+   "name": "Audio Waveform",
+   "path": "src/tools/media/audio-waveform",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "binaural-beats",
+   "name": "Binaural Beats",
+   "path": "src/tools/media/binaural-beats",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "dtmf-generator",
+   "name": "DTMF Tone Generator",
+   "path": "src/tools/media/dtmf-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "extract-audio",
+   "name": "Extract Audio",
+   "path": "src/tools/media/extract-audio",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "frequency-sweep",
+   "name": "Frequency Sweep",
+   "path": "src/tools/media/frequency-sweep",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "gif-maker-media",
+   "name": "GIF Maker Media",
+   "path": "src/tools/media/gif-maker-media",
+   "tier": "planned",
+   "sharesEngineWith": "gif-maker"
+  },
+  {
+   "category": "media",
+   "slug": "media-info",
+   "name": "Media Inspector",
+   "path": "src/tools/media/media-info",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "mute-video",
+   "name": "Mute Video",
+   "path": "src/tools/media/mute-video",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "normalize-audio",
+   "name": "Normalize Audio",
+   "path": "src/tools/media/normalize-audio",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "remove-silence",
+   "name": "Remove Silence",
+   "path": "src/tools/media/remove-silence",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "reverse-audio",
+   "name": "Reverse Audio",
+   "path": "src/tools/media/reverse-audio",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "screen-recorder",
+   "name": "Screen Recorder",
+   "path": "src/tools/media/screen-recorder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "stereo-to-mono",
+   "name": "Stereo to Mono",
+   "path": "src/tools/media/stereo-to-mono",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-compress",
+   "name": "Video Compress",
+   "path": "src/tools/media/video-compress",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-converter",
+   "name": "Video Converter",
+   "path": "src/tools/media/video-converter",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-crop",
+   "name": "Video Crop",
+   "path": "src/tools/media/video-crop",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-frame",
+   "name": "Video Screenshot",
+   "path": "src/tools/media/video-frame",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-frames",
+   "name": "Video Frame Extractor",
+   "path": "src/tools/media/video-frames",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-inspector",
+   "name": "Video Inspector",
+   "path": "src/tools/media/video-inspector",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-resize",
+   "name": "Video Resize",
+   "path": "src/tools/media/video-resize",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-rotate",
+   "name": "Video Rotate",
+   "path": "src/tools/media/video-rotate",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-speed",
+   "name": "Video Speed",
+   "path": "src/tools/media/video-speed",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-thumbnails",
+   "name": "Video Thumbnails",
+   "path": "src/tools/media/video-thumbnails",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-to-gif",
+   "name": "Video to GIF",
+   "path": "src/tools/media/video-to-gif",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "video-trim",
+   "name": "Trim Video",
+   "path": "src/tools/media/video-trim",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "voice-recorder",
+   "name": "Voice Recorder",
+   "path": "src/tools/media/voice-recorder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "media",
+   "slug": "webcam-recorder",
+   "name": "Webcam Recorder",
+   "path": "src/tools/media/webcam-recorder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "docx-to-pdf",
+   "name": "Word to PDF",
+   "path": "src/tools/pdf/docx-to-pdf",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "html-to-pdf",
+   "name": "HTML to PDF",
+   "path": "src/tools/pdf/html-to-pdf",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "images-to-pdf",
+   "name": "Images to PDF",
+   "path": "src/tools/pdf/images-to-pdf",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "markdown-to-pdf",
+   "name": "Markdown to PDF",
+   "path": "src/tools/pdf/markdown-to-pdf",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-add-date",
+   "name": "PDF Add Date",
+   "path": "src/tools/pdf/pdf-add-date",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-annotate",
+   "name": "PDF Annotate",
+   "path": "src/tools/pdf/pdf-annotate",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-attachments",
+   "name": "PDF Attachments",
+   "path": "src/tools/pdf/pdf-attachments",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-bates",
+   "name": "PDF Bates",
+   "path": "src/tools/pdf/pdf-bates",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-booklet",
+   "name": "PDF Booklet",
+   "path": "src/tools/pdf/pdf-booklet",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-change-password",
+   "name": "PDF Change Password",
+   "path": "src/tools/pdf/pdf-change-password",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-color-space",
+   "name": "PDF Color Space",
+   "path": "src/tools/pdf/pdf-color-space",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-compare",
+   "name": "PDF Compare",
+   "path": "src/tools/pdf/pdf-compare",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-compress",
+   "name": "Compress PDF",
+   "path": "src/tools/pdf/pdf-compress",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-crop",
+   "name": "PDF Crop",
+   "path": "src/tools/pdf/pdf-crop",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-delete-blank",
+   "name": "PDF Delete Blank",
+   "path": "src/tools/pdf/pdf-delete-blank",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-delete-pages",
+   "name": "Delete PDF Pages",
+   "path": "src/tools/pdf/pdf-delete-pages",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-duplicate",
+   "name": "PDF Duplicate",
+   "path": "src/tools/pdf/pdf-duplicate",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-editor",
+   "name": "PDF Editor",
+   "path": "src/tools/pdf/pdf-editor",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-extract",
+   "name": "PDF Extract",
+   "path": "src/tools/pdf/pdf-extract",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-extract-odd-even",
+   "name": "PDF Extract Odd Even",
+   "path": "src/tools/pdf/pdf-extract-odd-even",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-flatten",
+   "name": "PDF Flatten",
+   "path": "src/tools/pdf/pdf-flatten",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-fonts",
+   "name": "PDF Fonts",
+   "path": "src/tools/pdf/pdf-fonts",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-header-footer",
+   "name": "PDF Header Footer",
+   "path": "src/tools/pdf/pdf-header-footer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-inspector",
+   "name": "PDF Inspector",
+   "path": "src/tools/pdf/pdf-inspector",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-interleave",
+   "name": "PDF Interleave",
+   "path": "src/tools/pdf/pdf-interleave",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-margins",
+   "name": "PDF Margins",
+   "path": "src/tools/pdf/pdf-margins",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-merge",
+   "name": "Merge PDF",
+   "path": "src/tools/pdf/pdf-merge",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-n-up",
+   "name": "PDF N Up",
+   "path": "src/tools/pdf/pdf-n-up",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-organizer",
+   "name": "PDF Organizer",
+   "path": "src/tools/pdf/pdf-organizer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-page-counter",
+   "name": "PDF Page Counter",
+   "path": "src/tools/pdf/pdf-page-counter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-page-dimensions",
+   "name": "PDF Page Dimensions",
+   "path": "src/tools/pdf/pdf-page-dimensions",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-page-numbers",
+   "name": "PDF Page Numbers",
+   "path": "src/tools/pdf/pdf-page-numbers",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-presentation",
+   "name": "PDF Presentation",
+   "path": "src/tools/pdf/pdf-presentation",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-protect",
+   "name": "PDF Protect",
+   "path": "src/tools/pdf/pdf-protect",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-redact",
+   "name": "Redact PDF (secure)",
+   "path": "src/tools/pdf/pdf-redact",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-remove-metadata",
+   "name": "PDF Remove Metadata",
+   "path": "src/tools/pdf/pdf-remove-metadata",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-reorder",
+   "name": "PDF Reorder",
+   "path": "src/tools/pdf/pdf-reorder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-resize",
+   "name": "PDF Resize",
+   "path": "src/tools/pdf/pdf-resize",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-restrict",
+   "name": "PDF Restrict",
+   "path": "src/tools/pdf/pdf-restrict",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-reverse",
+   "name": "Reverse PDF Pages",
+   "path": "src/tools/pdf/pdf-reverse",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-rotate",
+   "name": "Rotate PDF",
+   "path": "src/tools/pdf/pdf-rotate",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-screenshot",
+   "name": "PDF Screenshot",
+   "path": "src/tools/pdf/pdf-screenshot",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-sign",
+   "name": "PDF Sign",
+   "path": "src/tools/pdf/pdf-sign",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-size-analyzer",
+   "name": "PDF Size Analyzer",
+   "path": "src/tools/pdf/pdf-size-analyzer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-split",
+   "name": "Split PDF",
+   "path": "src/tools/pdf/pdf-split",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-structure",
+   "name": "PDF Structure",
+   "path": "src/tools/pdf/pdf-structure",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-studio",
+   "name": "PDF Studio",
+   "path": "src/tools/pdf/pdf-studio",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-to-html",
+   "name": "PDF To HTML",
+   "path": "src/tools/pdf/pdf-to-html",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-to-jpg",
+   "name": "PDF To JPG",
+   "path": "src/tools/pdf/pdf-to-jpg",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-to-png",
+   "name": "PDF To PNG",
+   "path": "src/tools/pdf/pdf-to-png",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-to-text",
+   "name": "PDF To Text",
+   "path": "src/tools/pdf/pdf-to-text",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-to-webp",
+   "name": "PDF To WebP",
+   "path": "src/tools/pdf/pdf-to-webp",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-unlock",
+   "name": "Unlock PDF",
+   "path": "src/tools/pdf/pdf-unlock",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-version",
+   "name": "PDF Version",
+   "path": "src/tools/pdf/pdf-version",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-viewer",
+   "name": "PDF Viewer",
+   "path": "src/tools/pdf/pdf-viewer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-watermark",
+   "name": "PDF Watermark",
+   "path": "src/tools/pdf/pdf-watermark",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pdf-word-counter",
+   "name": "PDF Word Counter",
+   "path": "src/tools/pdf/pdf-word-counter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "pptx-to-pdf",
+   "name": "PowerPoint to PDF",
+   "path": "src/tools/pdf/pptx-to-pdf",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "pdf",
+   "slug": "text-to-pdf",
+   "name": "Text To PDF",
+   "path": "src/tools/pdf/text-to-pdf",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "security",
+   "slug": "exif-remover",
+   "name": "EXIF Remover",
+   "path": "src/tools/security/exif-remover",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "security",
+   "slug": "exif-viewer",
+   "name": "EXIF Viewer",
+   "path": "src/tools/security/exif-viewer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "security",
+   "slug": "jwt-inspect",
+   "name": "Token Inspector",
+   "path": "src/tools/security/jwt-inspect",
+   "tier": "planned",
+   "sharesEngineWith": "jwt-decoder"
+  },
+  {
+   "category": "security",
+   "slug": "passphrase",
+   "name": "Passphrase Generator",
+   "path": "src/tools/security/passphrase",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "security",
+   "slug": "password",
+   "name": "Password Generator",
+   "path": "src/tools/security/password",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "security",
+   "slug": "pin-generator",
+   "name": "PIN Generator",
+   "path": "src/tools/security/pin-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "security",
+   "slug": "random-base64",
+   "name": "Random Base64 Key",
+   "path": "src/tools/security/random-base64",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "security",
+   "slug": "random-hex",
+   "name": "Random Hex Generator",
+   "path": "src/tools/security/random-hex",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "security",
+   "slug": "sha256",
+   "name": "File SHA-256",
+   "path": "src/tools/security/sha256",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "caption-formatter",
+   "name": "Caption Formatter",
+   "path": "src/tools/social/caption-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "hashtag-formatter",
+   "name": "Hashtag Formatter",
+   "path": "src/tools/social/hashtag-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "hashtags",
+   "name": "Hashtag Organizer",
+   "path": "src/tools/social/hashtags",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "instagram-post-image",
+   "name": "Instagram Post Image",
+   "path": "src/tools/social/instagram-post-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "instagram-story-image",
+   "name": "Instagram Story Image",
+   "path": "src/tools/social/instagram-story-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "line-break-formatter",
+   "name": "Line Break Formatter",
+   "path": "src/tools/social/line-break-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "linkedin-banner-image",
+   "name": "Linkedin Banner Image",
+   "path": "src/tools/social/linkedin-banner-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "linkedin-post-image",
+   "name": "Linkedin Post Image",
+   "path": "src/tools/social/linkedin-post-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "profile-picture-maker",
+   "name": "Profile Picture Maker",
+   "path": "src/tools/social/profile-picture-maker",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "share-link",
+   "name": "Share Link Generator",
+   "path": "src/tools/social/share-link",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "social-count",
+   "name": "Social Text Counter",
+   "path": "src/tools/social/social-count",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "social-image-maker",
+   "name": "Social Image Maker",
+   "path": "src/tools/social/social-image-maker",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "social-image-resizer",
+   "name": "Social Image Resizer",
+   "path": "src/tools/social/social-image-resizer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "thread-splitter",
+   "name": "Thread Splitter",
+   "path": "src/tools/social/thread-splitter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "x-header-image",
+   "name": "X Header Image",
+   "path": "src/tools/social/x-header-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "x-post-image",
+   "name": "X Post Image",
+   "path": "src/tools/social/x-post-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "youtube-banner-image",
+   "name": "Youtube Banner Image",
+   "path": "src/tools/social/youtube-banner-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "social",
+   "slug": "youtube-thumbnail-image",
+   "name": "Youtube Thumbnail Image",
+   "path": "src/tools/social/youtube-thumbnail-image",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "bold-text-generator",
+   "name": "Bold Text Generator",
+   "path": "src/tools/text/bold-text-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "bubble-text",
+   "name": "Bubble Text",
+   "path": "src/tools/text/bubble-text",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "case-converter",
+   "name": "Case Converter",
+   "path": "src/tools/text/case-converter",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "character-counter",
+   "name": "Character Counter",
+   "path": "src/tools/text/character-counter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "cursive-text-generator",
+   "name": "Cursive Text Generator",
+   "path": "src/tools/text/cursive-text-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "decrypt-text",
+   "name": "Decrypt Text",
+   "path": "src/tools/text/decrypt-text",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "duplicate-word-finder",
+   "name": "Duplicate Word Finder",
+   "path": "src/tools/text/duplicate-word-finder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "encrypt-text",
+   "name": "Encrypt Text",
+   "path": "src/tools/text/encrypt-text",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "extract-emails",
+   "name": "Extract Emails",
+   "path": "src/tools/text/extract-emails",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "extract-hashtags",
+   "name": "Extract Hashtags",
+   "path": "src/tools/text/extract-hashtags",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "extract-mentions",
+   "name": "Extract Mentions",
+   "path": "src/tools/text/extract-mentions",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "extract-numbers",
+   "name": "Extract Numbers",
+   "path": "src/tools/text/extract-numbers",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "extract-phone-numbers",
+   "name": "Extract Phone Numbers",
+   "path": "src/tools/text/extract-phone-numbers",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "extract-urls",
+   "name": "Extract Urls",
+   "path": "src/tools/text/extract-urls",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "fancy-text-generator",
+   "name": "Fancy Text Generator",
+   "path": "src/tools/text/fancy-text-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "fancy-to-plain-text",
+   "name": "Fancy To Plain Text",
+   "path": "src/tools/text/fancy-to-plain-text",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "find-replace",
+   "name": "Find Replace",
+   "path": "src/tools/text/find-replace",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "html-to-markdown",
+   "name": "HTML to Markdown",
+   "path": "src/tools/text/html-to-markdown",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "italic-text-generator",
+   "name": "Italic Text Generator",
+   "path": "src/tools/text/italic-text-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "line-counter",
+   "name": "Line Counter",
+   "path": "src/tools/text/line-counter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "line-numbers",
+   "name": "Line Numbers",
+   "path": "src/tools/text/line-numbers",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "lorem-ipsum",
+   "name": "Lorem Ipsum Generator",
+   "path": "src/tools/text/lorem-ipsum",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "markdown-diff",
+   "name": "Markdown Diff",
+   "path": "src/tools/text/markdown-diff",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "markdown-editor",
+   "name": "Markdown Editor",
+   "path": "src/tools/text/markdown-editor",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "markdown-formatter",
+   "name": "Markdown Formatter",
+   "path": "src/tools/text/markdown-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "markdown-link-extractor",
+   "name": "Markdown Link Extractor",
+   "path": "src/tools/text/markdown-link-extractor",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "markdown-preview",
+   "name": "Markdown Preview",
+   "path": "src/tools/text/markdown-preview",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "markdown-to-html",
+   "name": "Markdown to HTML",
+   "path": "src/tools/text/markdown-to-html",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "markdown-toc",
+   "name": "Markdown Toc",
+   "path": "src/tools/text/markdown-toc",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "paragraph-counter",
+   "name": "Paragraph Counter",
+   "path": "src/tools/text/paragraph-counter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "reading-time",
+   "name": "Reading Time Estimator",
+   "path": "src/tools/text/reading-time",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "remove-duplicate-lines",
+   "name": "Remove Duplicate Lines (Text)",
+   "path": "src/tools/text/remove-duplicate-lines",
+   "tier": "planned",
+   "sharesEngineWith": "unique-lines"
+  },
+  {
+   "category": "text",
+   "slug": "remove-empty-lines",
+   "name": "Remove Empty Lines",
+   "path": "src/tools/text/remove-empty-lines",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "remove-extra-spaces",
+   "name": "Remove Extra Spaces",
+   "path": "src/tools/text/remove-extra-spaces",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "repeated-phrase-finder",
+   "name": "Repeated Phrase Finder",
+   "path": "src/tools/text/repeated-phrase-finder",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "reverse-lines",
+   "name": "Reverse Lines",
+   "path": "src/tools/text/reverse-lines",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "sentence-counter",
+   "name": "Sentence Counter",
+   "path": "src/tools/text/sentence-counter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "shuffle-lines",
+   "name": "Shuffle Lines",
+   "path": "src/tools/text/shuffle-lines",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "small-caps-text",
+   "name": "Small Caps Text",
+   "path": "src/tools/text/small-caps-text",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "smart-quotes",
+   "name": "Smart Quotes",
+   "path": "src/tools/text/smart-quotes",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "sort-lines",
+   "name": "Sort Lines",
+   "path": "src/tools/text/sort-lines",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "strikethrough-text",
+   "name": "Strikethrough Text",
+   "path": "src/tools/text/strikethrough-text",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "strip-html-tags",
+   "name": "Strip HTML Tags",
+   "path": "src/tools/text/strip-html-tags",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "text-analyzer",
+   "name": "Text Analyzer",
+   "path": "src/tools/text/text-analyzer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "text-cleaner",
+   "name": "Text Cleaner",
+   "path": "src/tools/text/text-cleaner",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "text-diff",
+   "name": "Text Diff",
+   "path": "src/tools/text/text-diff",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "text-redactor",
+   "name": "Text Redactor",
+   "path": "src/tools/text/text-redactor",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "trim-whitespace",
+   "name": "Trim Whitespace",
+   "path": "src/tools/text/trim-whitespace",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "unique-lines",
+   "name": "Remove Duplicate Lines",
+   "path": "src/tools/text/unique-lines",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "upside-down-text",
+   "name": "Upside Down Text",
+   "path": "src/tools/text/upside-down-text",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "text",
+   "slug": "word-count",
+   "name": "Word Counter",
+   "path": "src/tools/text/word-count",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "add-days",
+   "name": "Add / Subtract Days",
+   "path": "src/tools/utilities/add-days",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "age-calculator",
+   "name": "Age Calculator",
+   "path": "src/tools/utilities/age-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "amount-in-words",
+   "name": "Amount in Words (Cheque Writer)",
+   "path": "src/tools/utilities/amount-in-words",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "area-converter",
+   "name": "Area Converter",
+   "path": "src/tools/utilities/area-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "aspect-ratio",
+   "name": "Aspect Ratio Calculator",
+   "path": "src/tools/utilities/aspect-ratio",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "average-calculator",
+   "name": "Average Calculator",
+   "path": "src/tools/utilities/average-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "barcode-generator",
+   "name": "Barcode Generator",
+   "path": "src/tools/utilities/barcode-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "bmi-calculator",
+   "name": "BMI Calculator",
+   "path": "src/tools/utilities/bmi-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "bytes-converter",
+   "name": "Bytes Converter",
+   "path": "src/tools/utilities/bytes-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "cagr-calculator",
+   "name": "CAGR Calculator",
+   "path": "src/tools/utilities/cagr-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "calorie-calculator",
+   "name": "Calorie Calculator (TDEE)",
+   "path": "src/tools/utilities/calorie-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "compound-interest",
+   "name": "Compound Interest",
+   "path": "src/tools/utilities/compound-interest",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "countdown-timer",
+   "name": "Countdown",
+   "path": "src/tools/utilities/countdown-timer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "date-difference",
+   "name": "Date Difference",
+   "path": "src/tools/utilities/date-difference",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "dice-roller",
+   "name": "Dice Roller & Coin Flip",
+   "path": "src/tools/utilities/dice-roller",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "duration-calculator",
+   "name": "Duration Calculator",
+   "path": "src/tools/utilities/duration-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "ean-barcode",
+   "name": "EAN-13 Barcode",
+   "path": "src/tools/utilities/ean-barcode",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "electricity-cost-calculator",
+   "name": "Electricity Cost Calculator",
+   "path": "src/tools/utilities/electricity-cost-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "emi-calculator",
+   "name": "EMI Calculator",
+   "path": "src/tools/utilities/emi-calculator",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "exponent-calculator",
+   "name": "Exponent & Root Calculator",
+   "path": "src/tools/utilities/exponent-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "factorial-calculator",
+   "name": "Factorial Calculator",
+   "path": "src/tools/utilities/factorial-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "fraction-calculator",
+   "name": "Fraction Calculator",
+   "path": "src/tools/utilities/fraction-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "freelance-rate-calculator",
+   "name": "Freelance Rate Calculator",
+   "path": "src/tools/utilities/freelance-rate-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "fuel-cost-calculator",
+   "name": "Fuel Cost Calculator",
+   "path": "src/tools/utilities/fuel-cost-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "gcd-lcm",
+   "name": "GCD & LCM Calculator",
+   "path": "src/tools/utilities/gcd-lcm",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "inflation-calculator",
+   "name": "Inflation Calculator",
+   "path": "src/tools/utilities/inflation-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "iso-8601-formatter",
+   "name": "ISO 8601 Formatter",
+   "path": "src/tools/utilities/iso-8601-formatter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "length-converter",
+   "name": "Length Converter",
+   "path": "src/tools/utilities/length-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "loan-calculator",
+   "name": "Loan Calculator",
+   "path": "src/tools/utilities/loan-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "logarithm-calculator",
+   "name": "Logarithm Calculator",
+   "path": "src/tools/utilities/logarithm-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "metronome",
+   "name": "Metronome",
+   "path": "src/tools/utilities/metronome",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "modulo-calculator",
+   "name": "Modulo Calculator",
+   "path": "src/tools/utilities/modulo-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "mortgage-calculator",
+   "name": "Mortgage Calculator",
+   "path": "src/tools/utilities/mortgage-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "noise-generator",
+   "name": "White / Pink / Brown Noise",
+   "path": "src/tools/utilities/noise-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "number-to-words",
+   "name": "Number to Words",
+   "path": "src/tools/utilities/number-to-words",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "pace-calculator",
+   "name": "Running Pace Calculator",
+   "path": "src/tools/utilities/pace-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "percentage-calculator",
+   "name": "Percentage Calculator",
+   "path": "src/tools/utilities/percentage-calculator",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "percentage-change",
+   "name": "Percentage Change",
+   "path": "src/tools/utilities/percentage-change",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "pomodoro-timer",
+   "name": "Pomodoro Timer",
+   "path": "src/tools/utilities/pomodoro-timer",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "prime-checker",
+   "name": "Prime Number Checker",
+   "path": "src/tools/utilities/prime-checker",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "proportion-calculator",
+   "name": "Proportion Calculator",
+   "path": "src/tools/utilities/proportion-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "qr",
+   "name": "QR Code Generator",
+   "path": "src/tools/utilities/qr",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "qr-generator",
+   "name": "QR Generator",
+   "path": "src/tools/utilities/qr-generator",
+   "tier": "planned",
+   "sharesEngineWith": "qr"
+  },
+  {
+   "category": "utilities",
+   "slug": "qr-scanner",
+   "name": "QR Scanner",
+   "path": "src/tools/utilities/qr-scanner",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "quadratic-solver",
+   "name": "Quadratic Equation Solver",
+   "path": "src/tools/utilities/quadratic-solver",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "random-color",
+   "name": "Random Color Generator",
+   "path": "src/tools/utilities/random-color",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "random-name",
+   "name": "Random Name Generator",
+   "path": "src/tools/utilities/random-name",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "random-number",
+   "name": "Random Number Generator",
+   "path": "src/tools/utilities/random-number",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "random-picker",
+   "name": "Random Picker",
+   "path": "src/tools/utilities/random-picker",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "ratio-calculator",
+   "name": "Ratio Calculator",
+   "path": "src/tools/utilities/ratio-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "relative-time",
+   "name": "Relative Time",
+   "path": "src/tools/utilities/relative-time",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "resolution-calculator",
+   "name": "Resolution Calculator",
+   "path": "src/tools/utilities/resolution-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "roi-calculator",
+   "name": "ROI Calculator",
+   "path": "src/tools/utilities/roi-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "roman-numerals",
+   "name": "Roman Numeral Converter",
+   "path": "src/tools/utilities/roman-numerals",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "rule-of-72",
+   "name": "Rule of 72",
+   "path": "src/tools/utilities/rule-of-72",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "salary-calculator",
+   "name": "Hourly ↔ Annual Salary",
+   "path": "src/tools/utilities/salary-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "savings-goal",
+   "name": "Savings Goal Calculator",
+   "path": "src/tools/utilities/savings-goal",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "scientific-calculator",
+   "name": "Scientific Calculator",
+   "path": "src/tools/utilities/scientific-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "simple-interest",
+   "name": "Simple Interest",
+   "path": "src/tools/utilities/simple-interest",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "sip-calculator",
+   "name": "SIP Calculator",
+   "path": "src/tools/utilities/sip-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "speed-converter",
+   "name": "Speed Converter",
+   "path": "src/tools/utilities/speed-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "split-bill",
+   "name": "Split Bill Calculator",
+   "path": "src/tools/utilities/split-bill",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "stopwatch",
+   "name": "Stopwatch",
+   "path": "src/tools/utilities/stopwatch",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "temperature-converter",
+   "name": "Temperature Converter",
+   "path": "src/tools/utilities/temperature-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "time-calculator",
+   "name": "Time Calculator",
+   "path": "src/tools/utilities/time-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "timer",
+   "name": "Countdown Timer",
+   "path": "src/tools/utilities/timer",
+   "tier": "planned",
+   "sharesEngineWith": "countdown-timer"
+  },
+  {
+   "category": "utilities",
+   "slug": "timezone-converter",
+   "name": "Time Zone Converter",
+   "path": "src/tools/utilities/timezone-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "tip-calculator",
+   "name": "Tip Calculator",
+   "path": "src/tools/utilities/tip-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "tone-generator",
+   "name": "Tone Generator",
+   "path": "src/tools/utilities/tone-generator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "unit-price",
+   "name": "Unit Price Comparison",
+   "path": "src/tools/utilities/unit-price",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "units",
+   "name": "Unit Converter",
+   "path": "src/tools/utilities/units",
+   "tier": "v1",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "upc-barcode",
+   "name": "UPC-A Barcode",
+   "path": "src/tools/utilities/upc-barcode",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "vat-calculator",
+   "name": "VAT / GST / Sales Tax",
+   "path": "src/tools/utilities/vat-calculator",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "vcard-qr",
+   "name": "Contact QR Code (vCard)",
+   "path": "src/tools/utilities/vcard-qr",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "volume-converter",
+   "name": "Volume Converter",
+   "path": "src/tools/utilities/volume-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "week-number",
+   "name": "Week Number",
+   "path": "src/tools/utilities/week-number",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "weight-converter",
+   "name": "Weight Converter",
+   "path": "src/tools/utilities/weight-converter",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "weighted-average",
+   "name": "Weighted Average",
+   "path": "src/tools/utilities/weighted-average",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "wifi-qr",
+   "name": "Wi-Fi QR Code",
+   "path": "src/tools/utilities/wifi-qr",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "working-days",
+   "name": "Working Days Calculator",
+   "path": "src/tools/utilities/working-days",
+   "tier": "planned",
+   "sharesEngineWith": null
+  },
+  {
+   "category": "utilities",
+   "slug": "world-clock",
+   "name": "World Clock",
+   "path": "src/tools/utilities/world-clock",
+   "tier": "planned",
+   "sharesEngineWith": null
+  }
+ ]
+}

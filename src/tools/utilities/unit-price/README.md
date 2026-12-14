@@ -1,0 +1,3 @@
+Unit Price Comparison (planned).
+Status: planned — hidden from the default UI and search until implemented.
+Inputs and outputs will follow the standard Toolbox step layout.
