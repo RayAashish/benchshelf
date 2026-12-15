@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Creates a new tool folder by copying src/tools/_template/.
- * Usage: pnpm new-tool <category> <slug>
+ * Usage: pnpm new-tool <category> <slug> [--extra]
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -22,10 +22,13 @@ const VALID_CATEGORIES = new Set([
   "security",
 ]);
 
-const [, , category, slug] = process.argv;
+const args = process.argv.slice(2);
+const isExtra = args.includes("--extra");
+const positional = args.filter((a) => a !== "--extra");
+const [category, slug] = positional;
 
 if (!category || !slug) {
-  console.error("Usage: pnpm new-tool <category> <slug>");
+  console.error("Usage: pnpm new-tool <category> <slug> [--extra]");
   process.exit(1);
 }
 
@@ -80,5 +83,25 @@ fs.writeFileSync(
   render(fs.readFileSync(path.join(templateDir, "README.md"), "utf8")),
   "utf8"
 );
+
+if (isExtra) {
+  const manifestPath = path.join(rootDir, "tools-manifest.json");
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+  if (!manifest.tools.some((t) => t.category === category && t.slug === slug)) {
+    manifest.tools.push({
+      category,
+      slug,
+      name: title,
+      path: `src/tools/${category}/${slug}`,
+      tier: "extra",
+      sharesEngineWith: null,
+    });
+    manifest.total = manifest.tools.length;
+    manifest.readyCount = manifest.tools.filter(
+      (t) => (t.tier === "ready" || t.tier === "v1" || t.tier === "extra") && !t.sharesEngineWith
+    ).length;
+    fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n", "utf8");
+  }
+}
 
 console.log(`Created ${path.relative(rootDir, targetDir)}`);

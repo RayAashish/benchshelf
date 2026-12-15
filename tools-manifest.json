@@ -1,5 +1,5 @@
 {
-  "total": 569,
+  "total": 593,
   "v1Count": 50,
   "tools": [
     {
@@ -4794,8 +4794,200 @@
       "path": "src/tools/images/ocr-image-to-text",
       "tier": "ready",
       "sharesEngineWith": null
+    },
+    {
+      "category": "files",
+      "slug": "checksum-verifier",
+      "name": "File Checksum Verifier",
+      "path": "src/tools/files/checksum-verifier",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "utilities",
+      "slug": "smart-file-converter",
+      "name": "Smart File Converter",
+      "path": "src/tools/utilities/smart-file-converter",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "pdf",
+      "slug": "pdf-form-filler",
+      "name": "PDF Form Filler",
+      "path": "src/tools/pdf/pdf-form-filler",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "media",
+      "slug": "media-metadata-editor",
+      "name": "Media Metadata Editor",
+      "path": "src/tools/media/media-metadata-editor",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "utilities",
+      "slug": "batch-csv-qr",
+      "name": "Batch CSV QR Generator",
+      "path": "src/tools/utilities/batch-csv-qr",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "text",
+      "slug": "batch-text-extract",
+      "name": "Batch Text Extractor",
+      "path": "src/tools/text/batch-text-extract",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "text",
+      "slug": "clipboard-cleaner",
+      "name": "Clipboard Cleaner",
+      "path": "src/tools/text/clipboard-cleaner",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "utilities",
+      "slug": "age-eligibility-calculator",
+      "name": "Age & Eligibility Calculator",
+      "path": "src/tools/utilities/age-eligibility-calculator",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "utilities",
+      "slug": "expense-splitter",
+      "name": "Group Expense Splitter",
+      "path": "src/tools/utilities/expense-splitter",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "utilities",
+      "slug": "reading-pace-planner",
+      "name": "Reading Pace Planner",
+      "path": "src/tools/utilities/reading-pace-planner",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "utilities",
+      "slug": "gpa-calculator",
+      "name": "GPA Calculator",
+      "path": "src/tools/utilities/gpa-calculator",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "utilities",
+      "slug": "sleep-cycle-calculator",
+      "name": "Sleep Cycle Calculator",
+      "path": "src/tools/utilities/sleep-cycle-calculator",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "utilities",
+      "slug": "recipe-scaler",
+      "name": "Recipe Scaler",
+      "path": "src/tools/utilities/recipe-scaler",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "utilities",
+      "slug": "clothing-shoe-size",
+      "name": "Shoe Size Chart",
+      "path": "src/tools/utilities/clothing-shoe-size",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "security",
+      "slug": "secret-scanner",
+      "name": "Secret Leak Scanner",
+      "path": "src/tools/security/secret-scanner",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "security",
+      "slug": "sri-hash-generator",
+      "name": "SRI Integrity Hash Generator",
+      "path": "src/tools/security/sri-hash-generator",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "files",
+      "slug": "file-splitter",
+      "name": "File Splitter",
+      "path": "src/tools/files/file-splitter",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "business",
+      "slug": "meeting-agenda-notes",
+      "name": "Meeting Agenda & Notes PDF",
+      "path": "src/tools/business/meeting-agenda-notes",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "business",
+      "slug": "timesheet-tracker",
+      "name": "Weekly Timesheet Calculator",
+      "path": "src/tools/business/timesheet-tracker",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "images",
+      "slug": "image-tiling-poster",
+      "name": "Poster Tiler",
+      "path": "src/tools/images/image-tiling-poster",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "design",
+      "slug": "css-grid-generator",
+      "name": "CSS Grid Generator",
+      "path": "src/tools/design/css-grid-generator",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "career",
+      "slug": "interview-prep-cards",
+      "name": "Interview STAR Builder",
+      "path": "src/tools/career/interview-prep-cards",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "text",
+      "slug": "readability-checker",
+      "name": "Readability Checker",
+      "path": "src/tools/text/readability-checker",
+      "tier": "extra",
+      "sharesEngineWith": null
+    },
+    {
+      "category": "utilities",
+      "slug": "flashcard-maker",
+      "name": "Study Flashcards",
+      "path": "src/tools/utilities/flashcard-maker",
+      "tier": "extra",
+      "sharesEngineWith": null
     }
   ],
   "v2Count": 10,
-  "readyCount": 555
+  "readyCount": 579
 }

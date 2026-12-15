@@ -64,6 +64,10 @@ pub struct MediaProcessRequest {
     #[serde(default)]
     pub duration_seconds: Option<f64>,
     #[serde(default)]
+    pub metadata_entries: Option<Vec<(String, String)>>,
+    #[serde(default)]
+    pub strip_metadata: Option<bool>,
+    #[serde(default)]
     pub job_id: Option<String>,
 }
 
@@ -827,6 +831,27 @@ pub fn build_ffmpeg_args(req: &MediaProcessRequest) -> Result<Vec<String>, Strin
                 req.output_path.clone(),
             ]);
         }
+        "edit-metadata" => {
+            args.extend(["-i".into(), req.input_path.clone()]);
+            if req.strip_metadata.unwrap_or(false) {
+                args.extend(["-map_metadata".into(), "-1".into()]);
+            } else {
+                args.extend(["-map_metadata".into(), "0".into()]);
+            }
+            if let Some(entries) = &req.metadata_entries {
+                for (k, v) in entries {
+                    let clean_key: String = k
+                        .trim()
+                        .chars()
+                        .filter(|c| c.is_ascii_alphanumeric() || *c == '_' || *c == '-')
+                        .collect();
+                    if !clean_key.is_empty() {
+                        args.extend(["-metadata".into(), format!("{clean_key}={}", v.trim())]);
+                    }
+                }
+            }
+            args.extend(["-c".into(), "copy".into(), req.output_path.clone()]);
+        }
         other => return Err(format!("Unsupported media operation: {other}")),
     }
 
@@ -1171,6 +1196,8 @@ mod tests {
             preserve_pitch: None,
             has_audio: None,
             duration_seconds: None,
+            metadata_entries: None,
+            strip_metadata: None,
             job_id: None,
         }
     }
@@ -1342,5 +1369,24 @@ mod tests {
         .expect("video frames zip");
         assert!(frames_res.output_size > 500);
         assert!(frames_res.frame_count.unwrap_or(0) >= 1);
+
+        let out_meta_mp3 = dir.path().join("tagged.mp3");
+        let mut meta_req = empty_req(
+            "edit-metadata",
+            &mp3.to_string_lossy(),
+            &out_meta_mp3.to_string_lossy(),
+        );
+        meta_req.metadata_entries = Some(vec![("title".into(), "LocalTrack".into())]);
+        assert!(
+            run_media_process(meta_req)
+                .expect("edit metadata")
+                .output_size
+                > 100
+        );
+        let probed_meta = probe_media_path(&out_meta_mp3.to_string_lossy()).expect("probe tagged");
+        assert!(probed_meta
+            .metadata
+            .iter()
+            .any(|(k, v)| k == "title" && v == "LocalTrack"));
     }
 }

@@ -1,6 +1,6 @@
 [package]
 name = "benchshelf"
-version = "0.6.0"
+version = "0.7.0"
 description = "Benchshelf: 100% local, privacy-first desktop app of everyday tools"
 authors = ["Benchshelf Contributors"]
 license = "MIT"

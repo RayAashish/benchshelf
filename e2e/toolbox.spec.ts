@@ -482,4 +482,42 @@ test.describe("Benchshelf Round 2 UX, privacy, pinning, Command Palette, and Sec
 
     expect(blocked).toEqual([]);
   });
+
+  test("Wave F extra offline tools (PDF Form Filler, Expense Splitter, Smart Converter, Flashcards) pass offline with zero axe violations", async ({
+    page,
+  }) => {
+    await page.addInitScript(() => {
+      window.localStorage.setItem("benchshelf.store.welcomeCompleted", "true");
+    });
+    const blocked = await installOfflineGuard(page);
+
+    // Interactive PDF Form Filler using built-in sample AcroForm
+    await page.goto("/#/tool/pdf-form-filler");
+    await page.getByRole("button", { name: "Try a sample form" }).click();
+    await expect(page.getByLabel("full_name")).toBeVisible();
+    await page.getByLabel("full_name").fill("Jordan Patel");
+    await page.getByRole("button", { name: "Apply and prepare PDF" }).click();
+    await expect(page.getByRole("status")).toContainText("Updated 3 field(s)");
+
+    // Currency-free group expense splitter
+    await page.goto("/#/tool/expense-splitter");
+    await page.getByRole("button", { name: "Run locally" }).click();
+    await expect(page.getByRole("status")).toContainText("Equal share: 60 per person");
+
+    // Smart file converter drop/suggest routing
+    await page.goto("/#/tool/smart-file-converter");
+    await page.locator('input[type="file"]').setInputFiles(path.join(fixturesDir, "sample.jpg"));
+    await expect(page.getByText(/Compress image/i)).toBeVisible();
+
+    // Study flashcards interactive card + Axe audit
+    await page.goto("/#/tool/flashcard-maker");
+    await page.getByRole("button", { name: /HTTP 200/i }).click();
+    await expect(
+      page.getByRole("button", { name: /BACK \(ANSWER\).*Request succeeded/i })
+    ).toBeVisible();
+    const flashAxe = await new AxeBuilder({ page }).analyze();
+    expect(flashAxe.violations).toEqual([]);
+
+    expect(blocked).toEqual([]);
+  });
 });

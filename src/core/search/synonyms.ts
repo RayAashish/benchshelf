@@ -946,4 +946,46 @@ export const SEARCH_SYNONYMS: SynonymEntry[] = [
     terms: ["keyword", "match", "resume"],
     preferredIds: ["keyword-match"],
   },
+
+  // Wave F extra offline tools
+  {
+    phrase: "verify sha256 download checksum",
+    terms: ["checksum", "verifier", "sha256", "verify"],
+    preferredIds: ["checksum-verifier"],
+  },
+  {
+    phrase: "convert anything smart router",
+    terms: ["smart", "file", "converter"],
+    preferredIds: ["smart-file-converter"],
+  },
+  {
+    phrase: "fill interactive pdf form",
+    terms: ["pdf", "form", "filler", "acroform"],
+    preferredIds: ["pdf-form-filler"],
+  },
+  {
+    phrase: "edit mp3 video tags metadata",
+    terms: ["media", "metadata", "editor", "id3"],
+    preferredIds: ["media-metadata-editor"],
+  },
+  {
+    phrase: "clean pasted formatting clipboard",
+    terms: ["clipboard", "cleaner", "strip", "plain"],
+    preferredIds: ["clipboard-cleaner"],
+  },
+  {
+    phrase: "split trip expenses group budget",
+    terms: ["expense", "splitter", "budget", "group"],
+    preferredIds: ["expense-splitter"],
+  },
+  {
+    phrase: "check secret api key leaks",
+    terms: ["secret", "scanner", "leak", "token"],
+    preferredIds: ["secret-scanner"],
+  },
+  {
+    phrase: "study flashcards quiz flip",
+    terms: ["flashcard", "maker", "study"],
+    preferredIds: ["flashcard-maker"],
+  },
 ];
