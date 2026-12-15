@@ -1,6 +1,6 @@
 [package]
 name = "benchshelf"
-version = "0.2.0"
+version = "0.3.0"
 description = "Benchshelf: 100% local, privacy-first desktop app of everyday tools"
 authors = ["Benchshelf Contributors"]
 license = "MIT"
@@ -27,3 +27,5 @@ hex = "0.4"
 zip = { version = "2", default-features = false, features = ["deflate"] }
 base64 = "0.22"
 tempfile = "3"
+lopdf = "0.48"
+resvg = "0.51"

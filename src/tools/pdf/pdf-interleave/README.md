@@ -1,3 +1,3 @@
-PDF Interleave (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Interleave alternates pages from two PDFs cleanly (A1, B1, A2, B2) offline.
+Inputs: Two PDF files and optional second-PDF reversal.
+Outputs: Collated PDF document.

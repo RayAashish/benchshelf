@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   getAllTools,
@@ -8,12 +10,22 @@ import {
   searchTools,
 } from "./registry";
 
+const manifest = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), "tools-manifest.json"), "utf8")
+) as {
+  readyCount: number;
+  tools: Array<{ tier: string; sharesEngineWith: string | null }>;
+};
+
 describe("tool registry", () => {
   it("excludes planned, alias, and excluded tools by default and includes planned with includePlanned", () => {
     const ready = getAllTools();
     const withPlanned = getAllTools({ includePlanned: true });
-    expect(ready.length).toBe(60);
-    expect(withPlanned.length).toBe(555);
+    const expectedWithPlanned = manifest.tools.filter(
+      (t) => t.tier !== "excluded" && !t.sharesEngineWith
+    ).length;
+    expect(ready.length).toBe(manifest.readyCount);
+    expect(withPlanned.length).toBe(expectedWithPlanned);
     expect(ready.every((t) => t.status === "ready" && !t.aliasOf)).toBe(true);
     expect(withPlanned.some((t) => t.id === "http-client")).toBe(false);
     expect(resolvePrimaryToolId("qr-generator")).toBe("qr");

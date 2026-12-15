@@ -1,3 +1,3 @@
-AVIF To PNG (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+AVIF To PNG converts AVIF images cleanly into PNG files locally.
+Inputs: AVIF images.
+Outputs: Lossless PNG image.

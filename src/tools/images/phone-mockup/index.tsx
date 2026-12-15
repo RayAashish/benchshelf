@@ -1,18 +1,203 @@
+import { useEffect, useState } from "react";
+import { renderImageInMockup, type MockupFrameKind } from "../../../core/engines/mockupEngine";
+import { useFileTransfer } from "../../../core/runtime/fileContext";
+import {
+  formatBytes,
+  readToolboxFileBytes,
+  replaceExtension,
+  saveOutputFile,
+  type ToolboxFile,
+} from "../../../core/runtime/fileTypes";
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import {
+  BeforeAfterPreview,
+  DropZone,
+  FileCard,
+  MoreOptions,
+  PrimaryButton,
+  ResultBar,
+  StepLabel,
+  ToolLayout,
+} from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Phone Mockup"} />;
+function View() {
+  const { pendingFile, consumePendingFile } = useFileTransfer();
+  const [file, setFile] = useState<ToolboxFile | null>(() => consumePendingFile());
+  const kind: MockupFrameKind = "phone";
+  const title = "Benchshelf App";
+  const url = "localhost";
+  const [backgroundA, setBackgroundA] = useState("#E8EEFF");
+  const [backgroundB, setBackgroundB] = useState("#F7F6F3");
+  const [padding, setPadding] = useState(56);
+  const [darkChrome, setDarkChrome] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [result, setResult] = useState<{
+    beforeBytes: Uint8Array;
+    bytes: Uint8Array;
+    filename: string;
+    width: number;
+    height: number;
+  } | null>(null);
+
+  useEffect(() => {
+    if (pendingFile) {
+      const next = consumePendingFile();
+      if (next) setFile(next);
+    }
+  }, [pendingFile, consumePendingFile]);
+
+  useEffect(() => {
+    setResult(null);
+    setError(null);
+  }, [file, kind, title, url, backgroundA, backgroundB, padding, darkChrome]);
+
+  const handleRender = async () => {
+    if (!file) {
+      setError("Please drop a screenshot first.");
+      return;
+    }
+    setLoading(true);
+    setError(null);
+    try {
+      const raw = await readToolboxFileBytes(file);
+      const out = await renderImageInMockup(raw, file.type || "image/png", {
+        kind,
+        title,
+        url,
+        backgroundA,
+        backgroundB,
+        padding,
+        darkChrome,
+      });
+      setResult({
+        beforeBytes: raw,
+        bytes: out.bytes,
+        filename: replaceExtension(file.name, "png", "-mockup"),
+        width: out.width,
+        height: out.height,
+      });
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Could not render mockup frame.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <ToolLayout title={tool.name} description={tool.description} error={error}>
+      <div className="space-y-6">
+        <div>
+          <StepLabel step={1} label="YOUR SCREENSHOT" />
+          {!file ? (
+            <DropZone
+              compact
+              accept={[".png", ".jpg", ".jpeg", ".webp"]}
+              title="Drop a screenshot here"
+              subtitle="Framed smoothly offline"
+              onFilesSelected={(files) => files[0] && setFile(files[0])}
+            />
+          ) : (
+            <FileCard file={file} accept={[".png", ".jpg", ".jpeg", ".webp"]} onReplace={setFile} />
+          )}
+        </div>
+
+        <div className="space-y-4">
+          <StepLabel step={2} label="FRAME STYLE" />
+
+          <div className="grid grid-cols-2 gap-3">
+            <label className="flex items-center justify-between rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-xs">
+              Backdrop start
+              <input
+                type="color"
+                value={backgroundA}
+                onChange={(e) => setBackgroundA(e.target.value)}
+                className="h-8 w-10 rounded"
+              />
+            </label>
+            <label className="flex items-center justify-between rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-xs">
+              Backdrop end
+              <input
+                type="color"
+                value={backgroundB}
+                onChange={(e) => setBackgroundB(e.target.value)}
+                className="h-8 w-10 rounded"
+              />
+            </label>
+          </div>
+        </div>
+
+        <MoreOptions>
+          <div className="space-y-3">
+            <label className="block text-xs font-medium text-[var(--text)]">
+              Outer padding ({padding}px)
+              <input
+                type="range"
+                min={20}
+                max={140}
+                step={4}
+                value={padding}
+                onChange={(e) => setPadding(Number(e.target.value))}
+                className="mt-1 h-2 w-full accent-[var(--accent)]"
+              />
+            </label>
+            <label className="flex items-center gap-2 text-sm text-[var(--text)]">
+              <input
+                type="checkbox"
+                checked={darkChrome}
+                onChange={(e) => setDarkChrome(e.target.checked)}
+              />
+              Dark window bar / bezel
+            </label>
+          </div>
+        </MoreOptions>
+
+        <PrimaryButton onClick={() => void handleRender()} loading={loading} disabled={!file}>
+          Create mockup
+        </PrimaryButton>
+
+        {result && (
+          <div className="space-y-4">
+            <ResultBar
+              headline="Mockup ready"
+              detail={`${result.width} × ${result.height} PNG · ${formatBytes(result.bytes.byteLength)}`}
+              actionLabel="Save PNG"
+              onAction={() => void saveOutputFile(result.bytes, result.filename, "image/png")}
+            />
+            <BeforeAfterPreview
+              beforeBytes={result.beforeBytes}
+              beforeMime={file?.type || "image/png"}
+              afterBytes={result.bytes}
+              afterMime="image/png"
+              afterMeta={`${result.width} × ${result.height}`}
+            />
+          </div>
+        )}
+      </div>
+    </ToolLayout>
+  );
 }
 
 export const tool: Tool = {
   id: "phone-mockup",
   name: "Phone Mockup",
   category: "images",
-  description: "Phone Mockup is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["phone-mockup", "phone", "mockup", "images", "phone mockup"],
-  component: PlannedView,
+  description: "Wrap mobile app screenshots inside a clean rounded smartphone bezel.",
+  status: "ready",
+  accepts: [".png", ".jpg", ".jpeg", ".webp"],
+  keywords: ["phone mockup", "iphone mockup", "mobile screen frame", "app store preview"],
+  guide: {
+    whatItDoes:
+      "Surrounds portrait captures in a smooth rounded phone frame over a soft customizable backdrop.",
+    steps: [
+      "Drop a vertical mobile screenshot.",
+      "Choose dark or light bezel and gradient backdrop colours.",
+      "Click Create mockup and save.",
+    ],
+    tips: ["Ideal for portfolio showcases and step-by-step mobile help guides."],
+    goodToKnow: "Portrait inputs (taller than wide) match smartphone proportions best.",
+  },
+  component: View,
 };
 
 export default tool;

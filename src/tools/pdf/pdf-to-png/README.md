@@ -1,3 +1,3 @@
-PDF To PNG (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF To PNG renders PDF pages cleanly into lossless PNGs locally.
+Inputs: PDF document.
+Outputs: PNG image or ZIP of PNGs.

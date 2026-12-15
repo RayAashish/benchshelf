@@ -1,3 +1,3 @@
-PDF Color Space (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Color Space inspects DeviceRGB, DeviceCMYK, Grayscale, and ICC profiles locally.
+Inputs: PDF document.
+Outputs: Colour model summary and JSON export.

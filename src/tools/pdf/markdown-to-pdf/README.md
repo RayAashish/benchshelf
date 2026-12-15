@@ -1,3 +1,3 @@
-Markdown to PDF (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Markdown To PDF converts headings, bullet lists, quotes, and code blocks into formatted PDFs.
+Inputs: Markdown text or .md file.
+Outputs: Formatted multi-page PDF.

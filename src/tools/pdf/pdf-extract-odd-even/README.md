@@ -1,3 +1,3 @@
-PDF Extract Odd Even (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Extract Odd Even splits odd or even numbered PDF pages cleanly offline.
+Inputs: Multi-page PDF.
+Outputs: Odd-only or even-only PDF.

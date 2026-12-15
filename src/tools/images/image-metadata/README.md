@@ -1,3 +1,3 @@
-Image Metadata (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Metadata inspects EXIF markers, DPI, bit depth, and size offline.
+Inputs: JPG, PNG, WebP, GIF, or BMP file.
+Outputs: Metadata summary and JSON audit report.

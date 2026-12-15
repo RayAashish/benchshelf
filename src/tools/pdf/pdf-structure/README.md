@@ -1,3 +1,3 @@
-PDF Structure (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Structure examines internal PDF object counts, page trees, and streams locally.
+Inputs: PDF document.
+Outputs: Structural summary and JSON report.

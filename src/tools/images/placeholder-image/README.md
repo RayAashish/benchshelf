@@ -1,3 +1,3 @@
-Placeholder Image Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Placeholder Image Generator creates labelled wireframe SVG or PNG images offline.
+Inputs: Width, height, colours, optional label.
+Outputs: SVG or PNG placeholder graphic.

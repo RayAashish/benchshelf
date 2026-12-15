@@ -1,3 +1,3 @@
-Add Caption (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Add Caption appends a clean footer caption strip beneath images locally.
+Inputs: JPG, PNG, or WebP image + caption text.
+Outputs: Captioned PNG image.

@@ -1,3 +1,3 @@
-PDF Watermark (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Watermark stamps diagonal semi-transparent labels across every PDF page.
+Inputs: PDF document, watermark text, opacity.
+Outputs: Watermarked PDF.

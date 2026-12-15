@@ -1,3 +1,3 @@
-Screenshot Stitch Horizontal (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Screenshot Stitch Horizontal joins multiple screenshots left-to-right cleanly.
+Inputs: Multiple PNG, JPG, or WebP screenshots.
+Outputs: Single horizontal PNG.

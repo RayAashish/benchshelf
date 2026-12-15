@@ -1,3 +1,3 @@
-Invert Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Invert Image flips RGB channels into a colour negative without altering transparency.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Inverted image.

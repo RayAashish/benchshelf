@@ -1,3 +1,3 @@
-PDF Flatten (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Flatten locks interactive AcroForm fields or rasterizes pages permanently offline.
+Inputs: PDF document and flatten mode.
+Outputs: Static flattened PDF.

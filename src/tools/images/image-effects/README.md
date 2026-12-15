@@ -1,3 +1,3 @@
-Image Effects (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Effects blends contrast, colour saturation, vignette, and optional blur cleanly.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Stylized image.

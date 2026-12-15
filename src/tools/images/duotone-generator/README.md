@@ -1,3 +1,3 @@
-Duotone Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Duotone Generator maps image shadows and highlights between two custom colours.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Two-tone poster image.

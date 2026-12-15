@@ -12,19 +12,23 @@ Benchshelf is a Tauri v2 desktop application combining a calm React + TypeScript
 - `src/core/i18n/` — String catalog (`t()`) keeping all UI copy English-ready for future localization.
 - `src/core/theme.ts` & `src/styles/tokens.css` — Light and Dark color tokens verified against WCAG AA (4.5:1+) by `tests/contrast.test.ts`.
 - `src/core/ui/` — Shared primitives (`TopBar` with `"On your computer"` chip, `DropZone`, `FileCard`, `MultiFileList`, `SegmentedChoice`, `PrimaryButton`, `ResultBar` with `"Show in Finder"`, `BeforeAfterPreview`, `PinButton`, `CommandPalette`, `MoreOptions`, `ToolLayout` with collapsible `"How to use this tool"` guide).
-- `src/core/engines/` — Reusable engines (`imageEngine`, `formImageEngine`, `passportPresets`, `ocrEngine`, `pdfEngine`, `mediaEngine`, `zipEngine`, `securityEngine`, `documentPdfEngine`, `calculatorEngine`, `dataConvert`, `codecs`, `textLines`, `caseConvert`, `diffEngine`, `timestamp`, `colorEngine`).
+- `src/core/engines/` — Reusable engines (`imageEngine`, `imageEffectsEngine`, `gifEngine`, `bgRemoveEngine`, `mockupEngine`, `formImageEngine`, `passportPresets`, `ocrEngine`, `pdfEngine`, `pdfAdvancedEngine`, `documentToPdfEngine`, `mediaEngine`, `zipEngine`, `securityEngine`, `documentPdfEngine`, `calculatorEngine`, `dataConvert`, `codecs`, `textLines`, `caseConvert`, `diffEngine`, `timestamp`, `colorEngine`).
 - `src/tools/<category>/<slug>/` — Self-contained tool modules (`index.tsx`, `<slug>.test.ts`, `README.md`), including 13 search-alias folders referencing `aliasOf` and `excluded` stubs listed in `docs/EXCLUDED.md`.
-- `src-tauri/src/commands/` — Rust Tauri command modules (`images.rs`, `files.rs`, `security.rs`, `media.rs`).
+- `src-tauri/src/commands/` — Rust Tauri command modules (`images.rs`, `pdf.rs`, `files.rs`, `security.rs`, `media.rs`).
 
 ## Rust / TypeScript Boundaries & Local Engines
 
 | Workload | Desktop (Tauri) Execution | Browser Fallback (Web/E2E) |
 | --- | --- | --- |
-| Images, exact sizing & target-KB compression | Rust `image` crate (`process_image`, `compress_image_to_size`, `set_image_dpi`) + JFIF `APP0` / PNG `pHYs` DPI writers | HTML5 Canvas API + JS binary DPI writers |
+| Images, exact sizing & target-KB compression | Rust `image` crate (`process_image`, `compress_image_to_size`, `set_image_dpi`, `extract_gif_frames`, `create_gif_from_images`) + JFIF `APP0` / PNG `pHYs` DPI writers | HTML5 Canvas API + JS binary DPI / GIF89a LZW encoders |
+| Vector SVG & AVIF rendering | Rust `resvg` (`render_svg_to_image`) & bundled `ffmpeg` (`convert_avif_image`) | Canvas SVG/AVIF rasterization |
+| Offline background segmentation | Locally bundled `onnxruntime-web` WASM (`public/ort/`) + Apache-2.0 `u2netp.onnx` (`public/models/u2netp.onnx`, ~4.4 MB impact on app size) | Same same-origin local WASM inference (zero CDN) |
 | Apple HEIC / HEIF conversion | Native macOS `sips` via Rust (`convert_heic_to_image`) | Locally bundled `libheif-js` WASM (`public/heif/`) |
-| Offline OCR (image to text) | Locally bundled `tesseract.js` WebAssembly + `public/ocr/eng.traineddata.gz` | Same local same-origin WASM worker (zero CDN) |
+| Offline OCR & PII redaction detection | Locally bundled `tesseract.js` WebAssembly + `public/ocr/eng.traineddata.gz` | Same local same-origin WASM worker (zero CDN) |
 | Video compression, trim, convert & audio extract | Bundled static `ffmpeg` sidecar invoked by Rust (`media.rs`) | Clean structured output metadata preview |
-| PDF merge, split, compress, target-KB & render | `pdf-lib` + locally bundled `pdfjs-dist` worker | Same local WASM/worker libraries |
+| PDF merge, split, compress, impose, annotate & inspect | `pdf-lib`, `lopdf` (`inspect_pdf_structure`, `extract_pdf_attachments`), `pdfjs-dist` worker | Same local WASM/worker & JS engines |
+| PDF encryption, unlock, permissions & password change | Bundled Apache-2.0 `qpdf` v12.4.3 sidecar + `libqpdf.30.dylib` (`qpdf_security`, zero guessing/cracking) | Explicit desktop-required guard |
+| Word (`.docx`) & PowerPoint (`.pptx`) to PDF | Offline OpenXML archive parsing (`fflate` + `pdf-lib` layout for paragraphs, headings, lists, images & slide outlines) | Same offline JS OpenXML layout |
 | Hashing, EXIF strip & ZIP archives | Rust `sha2`, `img-parts` / `image`, and `zip` crate (`files.rs`, `security.rs`) | WebCrypto (`SubtleCrypto`) + `fflate` |
 | File naming & "Show in Finder" | Rust `pick_non_overwriting_path`, `write_file_unique_bytes`, `reveal_in_finder` (`open -R`) | Browser download with non-overwriting suffix |
 
@@ -36,6 +40,6 @@ English (`eng.traineddata.gz`) and the `tesseract.js` WASM core/worker files are
 2. Add the filename copy entry into `scripts/prepare-assets.mjs` and rebuild (`pnpm prepare:assets`).
 3. Benchshelf remains 100% offline: `ocrEngine.ts` reads strictly from same-origin `/ocr/` assets (`cacheMethod: "none"`, `gzip: true`).
 
-## Bundled `ffmpeg` Sidecar
+## Bundled Sidecars (`ffmpeg` and `qpdf`)
 
-`tauri.conf.json` declares `"externalBin": ["binaries/ffmpeg"]`. During build, Tauri embeds `src-tauri/binaries/ffmpeg-<target-triple>` directly inside `Benchshelf.app/Contents/MacOS/ffmpeg`. At runtime, `commands::media::resolve_ffmpeg_binary()` locates the sibling binary next to `std::env::current_exe()` and executes it via `std::process::Command` on a blocking worker thread, exposing zero shell capabilities to the webview.
+`tauri.conf.json` declares `"externalBin": ["binaries/ffmpeg", "binaries/qpdf"]` and bundles `resources/lib/libqpdf.30.dylib` (created as a fat macOS `arm64`/`x86_64` dylib by `scripts/fetch-qpdf.mjs`). During build, Tauri embeds `ffmpeg` and `qpdf` directly inside `Benchshelf.app/Contents/MacOS/` with `@loader_path/../Resources/lib` rpath resolution. At runtime, Rust commands execute them directly via `std::process::Command` on blocking worker threads with zero shell capabilities exposed to the webview.

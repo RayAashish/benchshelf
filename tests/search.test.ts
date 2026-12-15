@@ -84,7 +84,7 @@ const SEARCH_CASES: SearchCase[] = [
   { query: "put pdfs together", expectedTop3: ["pdf-merge"] },
   { query: "cut video clip", expectedTop3: ["video-trim"] },
   { query: "turn sideways photo", expectedTop3: ["image-rotate"] },
-  { query: "flip picture", expectedTop3: ["image-rotate"] },
+  { query: "flip picture", expectedTop3: ["image-flip", "image-rotate"] },
   { query: "picture to text", expectedTop3: ["ocr-image-to-text"] },
   { query: "extract text from image", expectedTop3: ["ocr-image-to-text"] },
   { query: "ocr", expectedTop3: ["ocr-image-to-text"] },
@@ -117,6 +117,20 @@ const SEARCH_CASES: SearchCase[] = [
   // Alias keywords redirect cleanly onto primary tool
   { query: "qr generator", expectedTop3: ["qr"] },
   { query: "timestamp converter", expectedTop3: ["timestamp"] },
+
+  // Wave B image & PDF tools
+  { query: "remove background", expectedTop3: ["remove-background"] },
+  { query: "svg to png", expectedTop3: ["svg-to-png"] },
+  { query: "make animated gif", expectedTop3: ["gif-maker"] },
+  { query: "word to pdf", expectedTop3: ["docx-to-pdf"] },
+  { query: "powerpoint slides to pdf", expectedTop3: ["pptx-to-pdf"] },
+  { query: "password protect pdf", expectedTop3: ["pdf-protect"] },
+  { query: "unlock encrypted pdf", expectedTop3: ["pdf-unlock"] },
+  { query: "redact sensitive text pdf", expectedTop3: ["pdf-redact"] },
+  { query: "censor screenshot email", expectedTop3: ["image-redact"] },
+  { query: "compare two images slider", expectedTop3: ["image-compare"] },
+  { query: "bates numbering", expectedTop3: ["pdf-bates"] },
+  { query: "sign pdf contract", expectedTop3: ["pdf-sign"] },
 ];
 
 describe("search engine & synonym map", () => {

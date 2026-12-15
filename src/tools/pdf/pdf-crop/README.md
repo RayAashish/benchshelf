@@ -1,3 +1,3 @@
-PDF Crop (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Crop trims uniform millimeter borders off PDF pages offline.
+Inputs: PDF document and edge trim in mm.
+Outputs: Cropped PDF document.

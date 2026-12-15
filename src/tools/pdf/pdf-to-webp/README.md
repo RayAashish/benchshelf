@@ -1,3 +1,3 @@
-PDF To WebP (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF To WebP renders PDF pages into modern lightweight WebP files.
+Inputs: PDF document.
+Outputs: WebP image or ZIP of WebPs.

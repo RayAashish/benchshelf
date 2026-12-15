@@ -1,3 +1,3 @@
-Phone Mockup (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Phone Mockup frames tall mobile screenshots in a clean phone bezel.
+Inputs: Portrait mobile screenshot PNG, JPG, or WebP.
+Outputs: Framed PNG image.

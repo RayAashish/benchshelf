@@ -1,3 +1,3 @@
-PDF Sign (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Sign places drawn signatures or PNG signature images onto PDF pages offline.
+Inputs: PDF document and signature pad drawing or PNG image.
+Outputs: Signed PDF document.

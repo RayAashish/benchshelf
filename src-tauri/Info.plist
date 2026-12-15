@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSCameraUsageDescription</key>
+  <string>Benchshelf uses your camera only when you click Capture photo or start recording, and saves files only on your computer.</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Benchshelf uses your microphone only when you press Record, and saves audio only where you choose on your computer.</string>
+</dict>
+</plist>

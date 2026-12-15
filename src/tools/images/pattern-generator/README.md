@@ -1,3 +1,3 @@
-Pattern Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Pattern Generator builds repeating dot, stripe, checker, and grid PNG tiles.
+Inputs: Pattern type, tile spacing, colours.
+Outputs: Repeating texture PNG.

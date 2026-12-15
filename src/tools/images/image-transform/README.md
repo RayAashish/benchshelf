@@ -1,3 +1,3 @@
-Image Transform (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Transform rotates, mirrors, scales by percentage, and converts formats locally.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Transformed image file.

@@ -1,3 +1,3 @@
-PDF Header Footer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Header Footer stamps top headers and bottom footers across all PDF pages.
+Inputs: PDF document and header/footer text.
+Outputs: Stamped PDF document.

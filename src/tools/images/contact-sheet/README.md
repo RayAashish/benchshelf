@@ -1,3 +1,3 @@
-Contact Sheet (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Contact Sheet builds multi-column photo proof sheets locally.
+Inputs: Multiple PNG, JPG, or WebP photos.
+Outputs: Grid proof-sheet PNG.

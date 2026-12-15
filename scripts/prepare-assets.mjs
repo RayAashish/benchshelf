@@ -77,6 +77,21 @@ function stageHeifAssets() {
   }
 }
 
+function stageOrtAssets() {
+  const ortDir = path.join(rootDir, "public", "ort");
+  fs.mkdirSync(ortDir, { recursive: true });
+  const distDir = path.dirname(require.resolve("onnxruntime-web"));
+  for (const file of ["ort-wasm-simd-threaded.wasm", "ort-wasm-simd-threaded.mjs"]) {
+    const src = path.join(distDir, file);
+    if (fs.existsSync(src)) {
+      copyIfChanged(src, path.join(ortDir, file));
+    }
+  }
+}
+
 stageOcrAssets();
 stageHeifAssets();
-console.log("Prepared local offline OCR and HEIF assets under public/ocr and public/heif.");
+stageOrtAssets();
+console.log(
+  "Prepared local offline OCR, HEIF, and ONNX runtime assets under public/ocr, public/heif, and public/ort."
+);

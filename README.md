@@ -11,9 +11,9 @@ A calm, simple desktop app for everyday file, photo, official-form, PDF, video, 
 - **100% private & offline**: Every operation runs locally on your Mac using Rust and locally bundled engines (including offline OCR and HEIC decoding). Nothing ever leaves your computer. See [docs/PRIVACY.md](docs/PRIVACY.md).
 - **Calm, obvious interface**: Drop any file on the home screen to see matching tools, pin up to 20 favourites, or press `⌘K` to search using everyday words and typos.
 - **Plain-language guides inside every tool**: Collapsible step-by-step instructions plus **"Try an example"** buttons on text/data/developer tools.
-- **60 ready tools in v0.2.0** (plus 13 search aliases & 495 upcoming stubs previewable with `?showPlanned=1`):
-  - **Photos & Official Forms (20)**: Resize to exact size (`px`/`mm`/`cm`/`in` + DPI), Compress to target size (`KB`/`MB`), Set DPI, Passport / ID photo maker, Signature resizer, Photo sheet maker (`4×6` / `A4`), Document scan cleanup, HEIC to JPG, Offline Image to Text (OCR), Compress, Resize, Convert, Crop, Rotate, JPG ⇄ PNG, WebP to JPG, Image to Base64, Favicon Generator, PDF to Images.
-  - **PDF (7)**: Merge, Split, Compress, Compress PDF to target size, Rotate, Images to PDF (A4/Letter + margins + target KB limit), PDF to Text.
+- **198 ready tools in v0.3.0** (100% of `images` & `pdf` completed, plus 13 search aliases & 357 upcoming stubs previewable with `?showPlanned=1`):
+  - **Photos & Official Forms (105 ready)**: All 25+ pixel/colour filters (`blur`, `sharpen`, `grayscale`, `sepia`, `invert`, `posterize`, `solarize`, `threshold`, `edge`, `emboss`, `grain`, `gamma`, `hue`, `colorize`, `duotone`, `vignette`, `halftone`, `pixelate`, `pixel-art`, `sketch`, chroma key, white knockout, CVD simulation sheets, tone studio), all format converters (`JPG`, `PNG`, `WebP`, `BMP`, `GIF`, `AVIF`, `HEIC`, vector `SVG`, `.ico`, multi-platform app icons), animated GIF maker/extractor, 6 bulk ZIP batch pipelines, geometry/stitch/contact/sprite sheets, colour extractors, offline OCR redaction, local webcam snapshot, and neural segmentation (`remove-background` via bundled `u2netp.onnx`), plus all official-form tools.
+  - **PDF (60 ready)**: Full `pdf-inspector` / structure / page dimensions / fonts / colour spaces / attachments / word counter, visual thumbnail drag-and-drop organizer, merge/split/extract/delete/blank-page removal/interleave/N-up/booklet imposition, stamps/Bates numbers/watermarks/metadata scrubber, signature pad + secure rasterized redaction, PDF compare diff, offline viewer/presenter, `text`/`Markdown`/`HTML`/`.docx`/`.pptx` converters, and AES-256 `qpdf` password security (`protect`, `unlock`, `restrict`, `change-password`).
   - **Video & Audio (4)**: Compress video, Convert video, Trim video, Extract audio (via bundled `ffmpeg`).
   - **Data (3)**: CSV to JSON, JSON to CSV, YAML ⇄ JSON.
   - **Developer (8)**: JSON Formatter, Base64, URL Encoder/Decoder, UUID Generator, Timestamp Converter, Regex Tester, Diff Checker, JWT Decoder.
@@ -33,10 +33,10 @@ A calm, simple desktop app for everyday file, photo, official-form, PDF, video, 
 
 ## Download
 
-Download the latest macOS installer (`.dmg`) from [GitHub Releases](https://github.com/RayAashish/benchshelf/releases/tag/v0.2.0):
+Download the latest macOS installer (`.dmg`) from [GitHub Releases](https://github.com/RayAashish/benchshelf/releases/tag/v0.3.0):
 
-- **Apple Silicon (M1 / M2 / M3 / M4)**: `Benchshelf_0.2.0_aarch64.dmg`
-- **Intel Mac (x86_64)**: `Benchshelf_0.2.0_x64.dmg`
+- **Apple Silicon (M1 / M2 / M3 / M4)**: `Benchshelf_0.3.0_aarch64.dmg`
+- **Intel Mac (x86_64)**: `Benchshelf_0.3.0_x64.dmg`
 
 Updates are manual downloads from GitHub Releases; Benchshelf never checks the network on its own.
 
@@ -56,6 +56,8 @@ Requirements: Node.js 22+, `pnpm`, and Rust (`cargo` / `rustc`).
 pnpm install
 pnpm prepare:assets
 pnpm fetch:ffmpeg
+pnpm fetch:qpdf
+pnpm fetch:models
 pnpm tauri:dev
 ```
 

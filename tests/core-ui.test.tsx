@@ -4,12 +4,16 @@ import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
 import { ALL_CATEGORIES } from "../src/core/constants";
 import {
+  BatchImageView,
   CategoryIcon,
   DropZone,
   FileCard,
   ImageConvertView,
+  ImageFilterView,
   MoreOptions,
   MultiFileList,
+  PdfInspectView,
+  PdfTransformView,
   PlannedToolPlaceholder,
   PrimaryButton,
   ResultBar,
@@ -213,5 +217,107 @@ describe("core UI components & runtime helpers", () => {
     await openBuyMeACoffee();
     expect(openSpy).toHaveBeenCalled();
     openSpy.mockRestore();
+  });
+
+  it("renders Wave B shared views (ImageFilterView, BatchImageView, PdfInspectView, PdfTransformView)", async () => {
+    const { PDFDocument } = await import("pdf-lib");
+    const pdf = await PDFDocument.create();
+    pdf.addPage([300, 400]);
+    const pdfBytes = new Uint8Array(await pdf.save());
+    const pdfFile = new File([pdfBytes], "sample.pdf", { type: "application/pdf" });
+    if (!pdfFile.arrayBuffer) {
+      Object.defineProperty(pdfFile, "arrayBuffer", {
+        value: async () => pdfBytes.buffer.slice(0),
+      });
+    }
+
+    const pngFile = new File([new Uint8Array([0x89, 0x50, 0x4e, 0x47, 1, 2])], "pic.png", {
+      type: "image/png",
+    });
+    Object.defineProperty(pngFile, "arrayBuffer", {
+      value: async () => new Uint8Array([0x89, 0x50, 0x4e, 0x47, 1, 2]).buffer,
+    });
+
+    const { rerender } = render(
+      <FileTransferProvider>
+        <ImageFilterView
+          title="Filter Test"
+          description="Apply tone"
+          buttonLabel="Run filter"
+          outputSuffix="-flt"
+          controls={[
+            { id: "r", label: "Strength", type: "range", min: 1, max: 10, defaultValue: 3 },
+            { id: "c", label: "Tint", type: "color", defaultValue: "#2F5BEA" },
+            {
+              id: "m",
+              label: "Mode",
+              type: "select",
+              defaultValue: "a",
+              options: [
+                { value: "a", label: "Option A" },
+                { value: "b", label: "Option B" },
+              ],
+            },
+          ]}
+          buildSpec={() => ({ kind: "grayscale" })}
+        />
+      </FileTransferProvider>
+    );
+    fireEvent.change(screen.getByLabelText("Strength"), { target: { value: "7" } });
+    fireEvent.change(screen.getByLabelText("Tint"), { target: { value: "#112233" } });
+    fireEvent.click(screen.getByRole("radio", { name: /Option B/i }));
+    fireEvent.click(screen.getByRole("button", { name: "More options" }));
+    fireEvent.drop(screen.getByTestId("drop-zone"), { dataTransfer: { files: [pngFile] } });
+    fireEvent.click(screen.getByRole("button", { name: "Run filter" }));
+    expect(await screen.findByRole("alert")).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <BatchImageView
+          title="Batch Test"
+          description="Batch process"
+          buttonLabel="Run batch"
+          zipName="out.zip"
+          processOne={async (bytes, name) => ({ name, bytes, mime: "image/png" })}
+        />
+      </FileTransferProvider>
+    );
+    fireEvent.drop(screen.getByTestId("drop-zone"), { dataTransfer: { files: [pngFile] } });
+    fireEvent.click(screen.getByRole("button", { name: /^Run batch/i }));
+    expect(await screen.findByRole("button", { name: /Save ZIP/i })).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <PdfInspectView
+          title="Inspect PDF"
+          description="Inspect fields"
+          buttonLabel="Inspect now"
+          renderReport={(info) => ({
+            headline: `${info.pageCount} page`,
+            detail: info.version,
+            rows: [{ label: "Version", value: info.version }],
+            jsonSummary: info,
+          })}
+        />
+      </FileTransferProvider>
+    );
+    fireEvent.drop(screen.getByTestId("drop-zone"), { dataTransfer: { files: [pdfFile] } });
+    fireEvent.click(screen.getByRole("button", { name: "Inspect now" }));
+    expect(await screen.findByText("1 page")).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <PdfTransformView
+          title="Transform PDF"
+          description="Modify PDF"
+          buttonLabel="Transform now"
+          outputSuffix="-out"
+          transform={async (bytes) => ({ bytes, headline: "Transformed 1 page" })}
+        />
+      </FileTransferProvider>
+    );
+    fireEvent.drop(screen.getByTestId("drop-zone"), { dataTransfer: { files: [pdfFile] } });
+    fireEvent.click(screen.getByRole("button", { name: "Transform now" }));
+    expect(await screen.findByText("Transformed 1 page")).toBeInTheDocument();
   });
 });

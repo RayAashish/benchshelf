@@ -1,3 +1,3 @@
-Hue Shift (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Hue Shift rotates colour hues around the wheel while preserving luminance.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Colour-shifted image.

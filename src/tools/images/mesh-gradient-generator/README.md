@@ -1,3 +1,3 @@
-Mesh Gradient Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Mesh Gradient Generator blends three radial colour anchors into smooth PNG art.
+Inputs: Resolution and three colours.
+Outputs: Abstract mesh gradient PNG.

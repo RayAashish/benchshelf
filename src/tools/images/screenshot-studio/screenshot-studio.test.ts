@@ -1,11 +1,22 @@
 import { describe, expect, it } from "vitest";
+import {
+  buildFramedMockupDimensions,
+  renderImageInMockup,
+} from "../../../core/engines/mockupEngine";
 import { tool } from "./index";
 
-describe("images/screenshot-studio", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("screenshot-studio");
-    expect(tool.category).toBe("images");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Screenshot Studio", () => {
+  it("computes accurate frame dimensions cleanly and validates contract", () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const dims = buildFramedMockupDimensions(800, 600, "studio", 48);
+    expect(dims.canvasW).toBe(896);
+    expect(dims.canvasH).toBeGreaterThanOrEqual(696);
+  });
+
+  it("rejects empty inputs safely when canvas unavailable", async () => {
+    await expect(
+      renderImageInMockup(new Uint8Array([]), "image/png", { kind: "studio" })
+    ).rejects.toThrow();
   });
 });

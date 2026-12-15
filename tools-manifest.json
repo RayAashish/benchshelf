@@ -1655,7 +1655,7 @@
       "slug": "add-caption",
       "name": "Add Caption",
       "path": "src/tools/images/add-caption",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1663,7 +1663,7 @@
       "slug": "add-text-to-image",
       "name": "Add Text To Image",
       "path": "src/tools/images/add-text-to-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1671,7 +1671,7 @@
       "slug": "app-icon-generator",
       "name": "App Icon Generator",
       "path": "src/tools/images/app-icon-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1679,7 +1679,7 @@
       "slug": "avif-to-jpg",
       "name": "AVIF To JPG",
       "path": "src/tools/images/avif-to-jpg",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1687,7 +1687,7 @@
       "slug": "avif-to-png",
       "name": "AVIF To PNG",
       "path": "src/tools/images/avif-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1695,7 +1695,7 @@
       "slug": "background-generator",
       "name": "Background Generator",
       "path": "src/tools/images/background-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1703,7 +1703,7 @@
       "slug": "batch-compress",
       "name": "Batch Compress",
       "path": "src/tools/images/batch-compress",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1711,7 +1711,7 @@
       "slug": "batch-convert",
       "name": "Batch Convert",
       "path": "src/tools/images/batch-convert",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1719,7 +1719,7 @@
       "slug": "batch-crop",
       "name": "Batch Crop",
       "path": "src/tools/images/batch-crop",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1727,7 +1727,7 @@
       "slug": "batch-images",
       "name": "Batch Images",
       "path": "src/tools/images/batch-images",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1735,7 +1735,7 @@
       "slug": "batch-resize",
       "name": "Batch Resize",
       "path": "src/tools/images/batch-resize",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1743,7 +1743,7 @@
       "slug": "batch-rotate",
       "name": "Batch Rotate",
       "path": "src/tools/images/batch-rotate",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1751,7 +1751,7 @@
       "slug": "blur-image",
       "name": "Blur Image",
       "path": "src/tools/images/blur-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1759,7 +1759,7 @@
       "slug": "bmp-to-png",
       "name": "BMP To PNG",
       "path": "src/tools/images/bmp-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1767,7 +1767,7 @@
       "slug": "browser-mockup",
       "name": "Browser Mockup",
       "path": "src/tools/images/browser-mockup",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1775,7 +1775,7 @@
       "slug": "circle-crop",
       "name": "Circle Crop",
       "path": "src/tools/images/circle-crop",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1783,7 +1783,7 @@
       "slug": "color-blindness-simulator",
       "name": "Color Blindness Simulator",
       "path": "src/tools/images/color-blindness-simulator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1791,7 +1791,7 @@
       "slug": "color-extractor",
       "name": "Color Extractor",
       "path": "src/tools/images/color-extractor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1799,7 +1799,7 @@
       "slug": "colorize-image",
       "name": "Colorize Image",
       "path": "src/tools/images/colorize-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1807,7 +1807,7 @@
       "slug": "contact-sheet",
       "name": "Contact Sheet",
       "path": "src/tools/images/contact-sheet",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1815,7 +1815,7 @@
       "slug": "css-pattern-generator",
       "name": "CSS Pattern Generator",
       "path": "src/tools/images/css-pattern-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1823,7 +1823,7 @@
       "slug": "duotone-generator",
       "name": "Duotone Generator",
       "path": "src/tools/images/duotone-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1831,7 +1831,7 @@
       "slug": "edge-detection",
       "name": "Edge Detection",
       "path": "src/tools/images/edge-detection",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1839,7 +1839,7 @@
       "slug": "emboss-image",
       "name": "Emboss Image",
       "path": "src/tools/images/emboss-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1847,7 +1847,7 @@
       "slug": "favicon-generator",
       "name": "Favicon Generator",
       "path": "src/tools/images/favicon-generator",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1855,7 +1855,7 @@
       "slug": "film-grain",
       "name": "Film Grain",
       "path": "src/tools/images/film-grain",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1863,7 +1863,7 @@
       "slug": "gamma-correction",
       "name": "Gamma Correction",
       "path": "src/tools/images/gamma-correction",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1871,7 +1871,7 @@
       "slug": "gif-frames",
       "name": "GIF Frames",
       "path": "src/tools/images/gif-frames",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1879,7 +1879,7 @@
       "slug": "gif-maker",
       "name": "GIF Maker",
       "path": "src/tools/images/gif-maker",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1887,7 +1887,7 @@
       "slug": "gif-to-png",
       "name": "GIF To PNG",
       "path": "src/tools/images/gif-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1895,7 +1895,7 @@
       "slug": "grayscale-image",
       "name": "Grayscale Image",
       "path": "src/tools/images/grayscale-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1903,7 +1903,7 @@
       "slug": "green-screen-remover",
       "name": "Green Screen Remover",
       "path": "src/tools/images/green-screen-remover",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1911,7 +1911,7 @@
       "slug": "halftone-generator",
       "name": "Halftone Generator",
       "path": "src/tools/images/halftone-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1919,7 +1919,7 @@
       "slug": "hue-shift",
       "name": "Hue Shift",
       "path": "src/tools/images/hue-shift",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1927,7 +1927,7 @@
       "slug": "image-border",
       "name": "Image Border",
       "path": "src/tools/images/image-border",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1935,7 +1935,7 @@
       "slug": "image-color-blindness",
       "name": "Image Color Blindness",
       "path": "src/tools/images/image-color-blindness",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1943,7 +1943,7 @@
       "slug": "image-combine",
       "name": "Image Combine",
       "path": "src/tools/images/image-combine",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1951,7 +1951,7 @@
       "slug": "image-compare",
       "name": "Image Compare",
       "path": "src/tools/images/image-compare",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1959,7 +1959,7 @@
       "slug": "image-compress",
       "name": "Image Compressor",
       "path": "src/tools/images/image-compress",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1967,7 +1967,7 @@
       "slug": "image-convert",
       "name": "Image Converter",
       "path": "src/tools/images/image-convert",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1975,7 +1975,7 @@
       "slug": "image-crop",
       "name": "Image Cropper",
       "path": "src/tools/images/image-crop",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1983,7 +1983,7 @@
       "slug": "image-dimensions",
       "name": "Image Dimensions",
       "path": "src/tools/images/image-dimensions",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1991,7 +1991,7 @@
       "slug": "image-effects",
       "name": "Image Effects",
       "path": "src/tools/images/image-effects",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1999,7 +1999,7 @@
       "slug": "image-filters",
       "name": "Image Filters",
       "path": "src/tools/images/image-filters",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2007,7 +2007,7 @@
       "slug": "image-flip",
       "name": "Image Flip",
       "path": "src/tools/images/image-flip",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2015,7 +2015,7 @@
       "slug": "image-metadata",
       "name": "Image Metadata",
       "path": "src/tools/images/image-metadata",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2031,7 +2031,7 @@
       "slug": "image-palette",
       "name": "Image Palette",
       "path": "src/tools/images/image-palette",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2039,7 +2039,7 @@
       "slug": "image-pixelate",
       "name": "Image Pixelate",
       "path": "src/tools/images/image-pixelate",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2047,7 +2047,7 @@
       "slug": "image-redact",
       "name": "Image Redact",
       "path": "src/tools/images/image-redact",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2055,7 +2055,7 @@
       "slug": "image-resize",
       "name": "Image Resizer",
       "path": "src/tools/images/image-resize",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2063,7 +2063,7 @@
       "slug": "image-rotate",
       "name": "Image Rotator",
       "path": "src/tools/images/image-rotate",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2071,7 +2071,7 @@
       "slug": "image-split",
       "name": "Image Split",
       "path": "src/tools/images/image-split",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2079,7 +2079,7 @@
       "slug": "image-to-ascii",
       "name": "Image To ASCII",
       "path": "src/tools/images/image-to-ascii",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2087,7 +2087,7 @@
       "slug": "image-to-base64",
       "name": "Image To Base64",
       "path": "src/tools/images/image-to-base64",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2095,7 +2095,7 @@
       "slug": "image-to-ico",
       "name": "Image to ICO",
       "path": "src/tools/images/image-to-ico",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2103,7 +2103,7 @@
       "slug": "image-transform",
       "name": "Image Transform",
       "path": "src/tools/images/image-transform",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2111,7 +2111,7 @@
       "slug": "image-viewer",
       "name": "Image Viewer",
       "path": "src/tools/images/image-viewer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2119,7 +2119,7 @@
       "slug": "image-watermark",
       "name": "Image Watermark",
       "path": "src/tools/images/image-watermark",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2127,7 +2127,7 @@
       "slug": "invert-image",
       "name": "Invert Image",
       "path": "src/tools/images/invert-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2135,7 +2135,7 @@
       "slug": "jpg-to-png",
       "name": "JPG To PNG",
       "path": "src/tools/images/jpg-to-png",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2143,7 +2143,7 @@
       "slug": "jpg-to-webp",
       "name": "JPG To WebP",
       "path": "src/tools/images/jpg-to-webp",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2151,7 +2151,7 @@
       "slug": "laptop-mockup",
       "name": "Laptop Mockup",
       "path": "src/tools/images/laptop-mockup",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2159,7 +2159,7 @@
       "slug": "macos-window-frame",
       "name": "macOS Window Frame",
       "path": "src/tools/images/macos-window-frame",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2167,7 +2167,7 @@
       "slug": "meme-generator",
       "name": "Meme Generator",
       "path": "src/tools/images/meme-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2175,7 +2175,7 @@
       "slug": "mesh-gradient-generator",
       "name": "Mesh Gradient Generator",
       "path": "src/tools/images/mesh-gradient-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2183,7 +2183,7 @@
       "slug": "noise-texture-generator",
       "name": "Noise Texture Generator",
       "path": "src/tools/images/noise-texture-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2191,7 +2191,7 @@
       "slug": "pattern-generator",
       "name": "Pattern Generator",
       "path": "src/tools/images/pattern-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2207,7 +2207,7 @@
       "slug": "pdf-to-images",
       "name": "PDF to Images",
       "path": "src/tools/images/pdf-to-images",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2215,7 +2215,7 @@
       "slug": "phone-mockup",
       "name": "Phone Mockup",
       "path": "src/tools/images/phone-mockup",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2223,7 +2223,7 @@
       "slug": "photo-editor",
       "name": "Photo Editor",
       "path": "src/tools/images/photo-editor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2231,7 +2231,7 @@
       "slug": "photo-to-sketch",
       "name": "Photo To Sketch",
       "path": "src/tools/images/photo-to-sketch",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2239,7 +2239,7 @@
       "slug": "pixel-art-maker",
       "name": "Pixel Art Maker",
       "path": "src/tools/images/pixel-art-maker",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2247,7 +2247,7 @@
       "slug": "placeholder-image",
       "name": "Placeholder Image Generator",
       "path": "src/tools/images/placeholder-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2255,7 +2255,7 @@
       "slug": "png-to-jpg",
       "name": "PNG To JPG",
       "path": "src/tools/images/png-to-jpg",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2263,7 +2263,7 @@
       "slug": "png-to-webp",
       "name": "PNG To WebP",
       "path": "src/tools/images/png-to-webp",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2271,7 +2271,7 @@
       "slug": "posterize-image",
       "name": "Posterize Image",
       "path": "src/tools/images/posterize-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2279,7 +2279,7 @@
       "slug": "remove-background",
       "name": "Remove Background",
       "path": "src/tools/images/remove-background",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2287,7 +2287,7 @@
       "slug": "remove-metadata",
       "name": "Remove Metadata",
       "path": "src/tools/images/remove-metadata",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2295,7 +2295,7 @@
       "slug": "remove-white-background",
       "name": "Remove White Background",
       "path": "src/tools/images/remove-white-background",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2303,7 +2303,7 @@
       "slug": "rounded-corners",
       "name": "Rounded Corners",
       "path": "src/tools/images/rounded-corners",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2311,7 +2311,7 @@
       "slug": "screenshot-stitch-horizontal",
       "name": "Screenshot Stitch Horizontal",
       "path": "src/tools/images/screenshot-stitch-horizontal",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2319,7 +2319,7 @@
       "slug": "screenshot-stitch-vertical",
       "name": "Screenshot Stitch Vertical",
       "path": "src/tools/images/screenshot-stitch-vertical",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2327,7 +2327,7 @@
       "slug": "screenshot-studio",
       "name": "Screenshot Studio",
       "path": "src/tools/images/screenshot-studio",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2335,7 +2335,7 @@
       "slug": "sepia-filter",
       "name": "Sepia Filter",
       "path": "src/tools/images/sepia-filter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2343,7 +2343,7 @@
       "slug": "sharpen-image",
       "name": "Sharpen Image",
       "path": "src/tools/images/sharpen-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2351,7 +2351,7 @@
       "slug": "signature-extractor",
       "name": "Signature Extractor",
       "path": "src/tools/images/signature-extractor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2359,7 +2359,7 @@
       "slug": "solarize-image",
       "name": "Solarize Image",
       "path": "src/tools/images/solarize-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2367,7 +2367,7 @@
       "slug": "sprite-sheet-generator",
       "name": "Sprite Sheet Generator",
       "path": "src/tools/images/sprite-sheet-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2375,7 +2375,7 @@
       "slug": "svg-to-png",
       "name": "SVG to PNG",
       "path": "src/tools/images/svg-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2383,7 +2383,7 @@
       "slug": "text-favicon",
       "name": "Letter / Emoji Favicon",
       "path": "src/tools/images/text-favicon",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2391,7 +2391,7 @@
       "slug": "threshold-image",
       "name": "Threshold Image",
       "path": "src/tools/images/threshold-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2399,7 +2399,7 @@
       "slug": "vignette-effect",
       "name": "Vignette Effect",
       "path": "src/tools/images/vignette-effect",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2407,7 +2407,7 @@
       "slug": "webcam-photo",
       "name": "Webcam Photo",
       "path": "src/tools/images/webcam-photo",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2415,7 +2415,7 @@
       "slug": "webp-to-jpg",
       "name": "WebP To JPG",
       "path": "src/tools/images/webp-to-jpg",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2423,7 +2423,7 @@
       "slug": "webp-to-png",
       "name": "WebP To PNG",
       "path": "src/tools/images/webp-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2431,7 +2431,7 @@
       "slug": "windows-window-frame",
       "name": "Windows Window Frame",
       "path": "src/tools/images/windows-window-frame",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2735,7 +2735,7 @@
       "slug": "docx-to-pdf",
       "name": "Word to PDF",
       "path": "src/tools/pdf/docx-to-pdf",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2743,7 +2743,7 @@
       "slug": "html-to-pdf",
       "name": "HTML to PDF",
       "path": "src/tools/pdf/html-to-pdf",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2751,7 +2751,7 @@
       "slug": "images-to-pdf",
       "name": "Images to PDF",
       "path": "src/tools/pdf/images-to-pdf",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2759,7 +2759,7 @@
       "slug": "markdown-to-pdf",
       "name": "Markdown to PDF",
       "path": "src/tools/pdf/markdown-to-pdf",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2767,7 +2767,7 @@
       "slug": "pdf-add-date",
       "name": "PDF Add Date",
       "path": "src/tools/pdf/pdf-add-date",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2775,7 +2775,7 @@
       "slug": "pdf-annotate",
       "name": "PDF Annotate",
       "path": "src/tools/pdf/pdf-annotate",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2783,7 +2783,7 @@
       "slug": "pdf-attachments",
       "name": "PDF Attachments",
       "path": "src/tools/pdf/pdf-attachments",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2791,7 +2791,7 @@
       "slug": "pdf-bates",
       "name": "PDF Bates",
       "path": "src/tools/pdf/pdf-bates",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2799,7 +2799,7 @@
       "slug": "pdf-booklet",
       "name": "PDF Booklet",
       "path": "src/tools/pdf/pdf-booklet",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2807,7 +2807,7 @@
       "slug": "pdf-change-password",
       "name": "PDF Change Password",
       "path": "src/tools/pdf/pdf-change-password",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2815,7 +2815,7 @@
       "slug": "pdf-color-space",
       "name": "PDF Color Space",
       "path": "src/tools/pdf/pdf-color-space",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2823,7 +2823,7 @@
       "slug": "pdf-compare",
       "name": "PDF Compare",
       "path": "src/tools/pdf/pdf-compare",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2831,7 +2831,7 @@
       "slug": "pdf-compress",
       "name": "Compress PDF",
       "path": "src/tools/pdf/pdf-compress",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2839,7 +2839,7 @@
       "slug": "pdf-crop",
       "name": "PDF Crop",
       "path": "src/tools/pdf/pdf-crop",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2847,7 +2847,7 @@
       "slug": "pdf-delete-blank",
       "name": "PDF Delete Blank",
       "path": "src/tools/pdf/pdf-delete-blank",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2855,7 +2855,7 @@
       "slug": "pdf-delete-pages",
       "name": "Delete PDF Pages",
       "path": "src/tools/pdf/pdf-delete-pages",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2863,7 +2863,7 @@
       "slug": "pdf-duplicate",
       "name": "PDF Duplicate",
       "path": "src/tools/pdf/pdf-duplicate",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2871,7 +2871,7 @@
       "slug": "pdf-editor",
       "name": "PDF Editor",
       "path": "src/tools/pdf/pdf-editor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2879,7 +2879,7 @@
       "slug": "pdf-extract",
       "name": "PDF Extract",
       "path": "src/tools/pdf/pdf-extract",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2887,7 +2887,7 @@
       "slug": "pdf-extract-odd-even",
       "name": "PDF Extract Odd Even",
       "path": "src/tools/pdf/pdf-extract-odd-even",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2895,7 +2895,7 @@
       "slug": "pdf-flatten",
       "name": "PDF Flatten",
       "path": "src/tools/pdf/pdf-flatten",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2903,7 +2903,7 @@
       "slug": "pdf-fonts",
       "name": "PDF Fonts",
       "path": "src/tools/pdf/pdf-fonts",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2911,7 +2911,7 @@
       "slug": "pdf-header-footer",
       "name": "PDF Header Footer",
       "path": "src/tools/pdf/pdf-header-footer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2919,7 +2919,7 @@
       "slug": "pdf-inspector",
       "name": "PDF Inspector",
       "path": "src/tools/pdf/pdf-inspector",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2927,7 +2927,7 @@
       "slug": "pdf-interleave",
       "name": "PDF Interleave",
       "path": "src/tools/pdf/pdf-interleave",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2935,7 +2935,7 @@
       "slug": "pdf-margins",
       "name": "PDF Margins",
       "path": "src/tools/pdf/pdf-margins",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2943,7 +2943,7 @@
       "slug": "pdf-merge",
       "name": "Merge PDF",
       "path": "src/tools/pdf/pdf-merge",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2951,7 +2951,7 @@
       "slug": "pdf-n-up",
       "name": "PDF N Up",
       "path": "src/tools/pdf/pdf-n-up",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2959,7 +2959,7 @@
       "slug": "pdf-organizer",
       "name": "PDF Organizer",
       "path": "src/tools/pdf/pdf-organizer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2967,7 +2967,7 @@
       "slug": "pdf-page-counter",
       "name": "PDF Page Counter",
       "path": "src/tools/pdf/pdf-page-counter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2975,7 +2975,7 @@
       "slug": "pdf-page-dimensions",
       "name": "PDF Page Dimensions",
       "path": "src/tools/pdf/pdf-page-dimensions",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2983,7 +2983,7 @@
       "slug": "pdf-page-numbers",
       "name": "PDF Page Numbers",
       "path": "src/tools/pdf/pdf-page-numbers",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2991,7 +2991,7 @@
       "slug": "pdf-presentation",
       "name": "PDF Presentation",
       "path": "src/tools/pdf/pdf-presentation",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2999,7 +2999,7 @@
       "slug": "pdf-protect",
       "name": "PDF Protect",
       "path": "src/tools/pdf/pdf-protect",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3007,7 +3007,7 @@
       "slug": "pdf-redact",
       "name": "Redact PDF (secure)",
       "path": "src/tools/pdf/pdf-redact",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3015,7 +3015,7 @@
       "slug": "pdf-remove-metadata",
       "name": "PDF Remove Metadata",
       "path": "src/tools/pdf/pdf-remove-metadata",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3023,7 +3023,7 @@
       "slug": "pdf-reorder",
       "name": "PDF Reorder",
       "path": "src/tools/pdf/pdf-reorder",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3031,7 +3031,7 @@
       "slug": "pdf-resize",
       "name": "PDF Resize",
       "path": "src/tools/pdf/pdf-resize",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3039,7 +3039,7 @@
       "slug": "pdf-restrict",
       "name": "PDF Restrict",
       "path": "src/tools/pdf/pdf-restrict",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3047,7 +3047,7 @@
       "slug": "pdf-reverse",
       "name": "Reverse PDF Pages",
       "path": "src/tools/pdf/pdf-reverse",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3055,7 +3055,7 @@
       "slug": "pdf-rotate",
       "name": "Rotate PDF",
       "path": "src/tools/pdf/pdf-rotate",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3063,7 +3063,7 @@
       "slug": "pdf-screenshot",
       "name": "PDF Screenshot",
       "path": "src/tools/pdf/pdf-screenshot",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3071,7 +3071,7 @@
       "slug": "pdf-sign",
       "name": "PDF Sign",
       "path": "src/tools/pdf/pdf-sign",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3079,7 +3079,7 @@
       "slug": "pdf-size-analyzer",
       "name": "PDF Size Analyzer",
       "path": "src/tools/pdf/pdf-size-analyzer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3087,7 +3087,7 @@
       "slug": "pdf-split",
       "name": "Split PDF",
       "path": "src/tools/pdf/pdf-split",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3095,7 +3095,7 @@
       "slug": "pdf-structure",
       "name": "PDF Structure",
       "path": "src/tools/pdf/pdf-structure",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3103,7 +3103,7 @@
       "slug": "pdf-studio",
       "name": "PDF Studio",
       "path": "src/tools/pdf/pdf-studio",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3111,7 +3111,7 @@
       "slug": "pdf-to-html",
       "name": "PDF To HTML",
       "path": "src/tools/pdf/pdf-to-html",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3119,7 +3119,7 @@
       "slug": "pdf-to-jpg",
       "name": "PDF To JPG",
       "path": "src/tools/pdf/pdf-to-jpg",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3127,7 +3127,7 @@
       "slug": "pdf-to-png",
       "name": "PDF To PNG",
       "path": "src/tools/pdf/pdf-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3135,7 +3135,7 @@
       "slug": "pdf-to-text",
       "name": "PDF To Text",
       "path": "src/tools/pdf/pdf-to-text",
-      "tier": "v1",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3143,7 +3143,7 @@
       "slug": "pdf-to-webp",
       "name": "PDF To WebP",
       "path": "src/tools/pdf/pdf-to-webp",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3151,7 +3151,7 @@
       "slug": "pdf-unlock",
       "name": "Unlock PDF",
       "path": "src/tools/pdf/pdf-unlock",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3159,7 +3159,7 @@
       "slug": "pdf-version",
       "name": "PDF Version",
       "path": "src/tools/pdf/pdf-version",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3167,7 +3167,7 @@
       "slug": "pdf-viewer",
       "name": "PDF Viewer",
       "path": "src/tools/pdf/pdf-viewer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3175,7 +3175,7 @@
       "slug": "pdf-watermark",
       "name": "PDF Watermark",
       "path": "src/tools/pdf/pdf-watermark",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3183,7 +3183,7 @@
       "slug": "pdf-word-counter",
       "name": "PDF Word Counter",
       "path": "src/tools/pdf/pdf-word-counter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3191,7 +3191,7 @@
       "slug": "pptx-to-pdf",
       "name": "PowerPoint to PDF",
       "path": "src/tools/pdf/pptx-to-pdf",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3199,7 +3199,7 @@
       "slug": "text-to-pdf",
       "name": "Text To PDF",
       "path": "src/tools/pdf/text-to-pdf",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4479,7 +4479,7 @@
       "slug": "image-resize-exact",
       "name": "Resize to exact size",
       "path": "src/tools/images/image-resize-exact",
-      "tier": "v2",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4487,7 +4487,7 @@
       "slug": "image-compress-to-size",
       "name": "Compress to target size",
       "path": "src/tools/images/image-compress-to-size",
-      "tier": "v2",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4495,7 +4495,7 @@
       "slug": "set-dpi",
       "name": "Set DPI",
       "path": "src/tools/images/set-dpi",
-      "tier": "v2",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4503,7 +4503,7 @@
       "slug": "passport-photo-maker",
       "name": "Passport / ID photo maker",
       "path": "src/tools/images/passport-photo-maker",
-      "tier": "v2",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4511,7 +4511,7 @@
       "slug": "signature-resizer",
       "name": "Signature resizer",
       "path": "src/tools/images/signature-resizer",
-      "tier": "v2",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4519,7 +4519,7 @@
       "slug": "photo-sheet-print",
       "name": "Photo sheet maker",
       "path": "src/tools/images/photo-sheet-print",
-      "tier": "v2",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4527,7 +4527,7 @@
       "slug": "pdf-compress-to-size",
       "name": "Compress PDF to size",
       "path": "src/tools/pdf/pdf-compress-to-size",
-      "tier": "v2",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4535,7 +4535,7 @@
       "slug": "document-scan-cleanup",
       "name": "Document scan cleanup",
       "path": "src/tools/images/document-scan-cleanup",
-      "tier": "v2",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4543,7 +4543,7 @@
       "slug": "heic-to-jpg",
       "name": "HEIC to JPG",
       "path": "src/tools/images/heic-to-jpg",
-      "tier": "v2",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4551,10 +4551,10 @@
       "slug": "ocr-image-to-text",
       "name": "Image to text (OCR)",
       "path": "src/tools/images/ocr-image-to-text",
-      "tier": "v2",
+      "tier": "ready",
       "sharesEngineWith": null
     }
   ],
   "v2Count": 10,
-  "readyCount": 60
+  "readyCount": 198
 }

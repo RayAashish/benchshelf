@@ -1,3 +1,3 @@
-Vignette Effect (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Vignette Effect applies a smooth radial corner darkening falloff.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Vignetted image.

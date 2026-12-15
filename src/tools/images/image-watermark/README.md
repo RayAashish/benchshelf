@@ -1,3 +1,3 @@
-Image Watermark (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Watermark applies single-corner or diagonal tiled draft watermarks offline.
+Inputs: JPG, PNG, or WebP image.
+Outputs: Watermarked PNG image.

@@ -1,3 +1,3 @@
-JPG To WebP (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+JPG To WebP converts JPEG photos into compact WebP files offline.
+Inputs: JPG or JPEG images.
+Outputs: Compressed WebP image.

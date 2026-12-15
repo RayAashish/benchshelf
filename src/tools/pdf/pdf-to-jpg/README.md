@@ -1,3 +1,3 @@
-PDF To JPG (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF To JPG converts PDF pages locally into JPG files or a multi-page ZIP.
+Inputs: PDF document.
+Outputs: JPG image or ZIP of JPGs.

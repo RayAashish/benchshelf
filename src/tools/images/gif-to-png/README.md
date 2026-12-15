@@ -1,3 +1,3 @@
-GIF To PNG (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+GIF To PNG converts a GIF image cleanly to a PNG file offline.
+Inputs: GIF images.
+Outputs: PNG image.

@@ -1,3 +1,3 @@
-Image Flip (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Flip mirrors photos horizontally or vertically on your computer.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Mirrored photo file.

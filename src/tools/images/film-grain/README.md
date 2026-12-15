@@ -1,3 +1,3 @@
-Film Grain (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Film Grain adds organic analog grain noise locally with adjustable strength.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Grained image.

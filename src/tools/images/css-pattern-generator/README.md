@@ -1,3 +1,3 @@
-CSS Pattern Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+CSS Pattern Generator outputs pure CSS background rules alongside fallback PNG tiles.
+Inputs: Pattern style, scale, colours.
+Outputs: CSS code + PNG tile.

@@ -1,3 +1,3 @@
-PDF Annotate (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Annotate stamps vector text notes and yellow highlights onto PDF pages locally.
+Inputs: PDF document and note/highlight settings.
+Outputs: Annotated PDF document.

@@ -1,3 +1,3 @@
-PDF Presentation (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Presentation shows any PDF slide deck fullscreen with keyboard slide navigation offline.
+Inputs: PDF slide deck.
+Outputs: Fullscreen local slideshow presentation.

@@ -1,3 +1,3 @@
-PDF Page Counter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Page Counter counts pages and reports sheet size uniformity locally.
+Inputs: PDF document.
+Outputs: Page count, size range, JSON report.

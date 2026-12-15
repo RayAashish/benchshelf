@@ -1,3 +1,3 @@
-Add Text To Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Add Text To Image stamps crisp readable text over images at chosen coordinates.
+Inputs: JPG, PNG, or WebP image + overlay label.
+Outputs: Labelled PNG image.

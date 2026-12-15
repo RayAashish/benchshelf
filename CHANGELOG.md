@@ -3,6 +3,25 @@
 All notable changes to Benchshelf are documented in this file.
 This project uses [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] - 2026-12-15
+
+### Added
+- **Wave B complete (`images` + `pdf` suites — 138 new tools, 198 ready total)**:
+  - **Images (85 new tools -> 105 ready)**:
+    - 25+ pixel/colour filters (`blur-image`, `sharpen-image`, `grayscale-image`, `sepia-filter`, `invert-image`, `posterize-image`, `solarize-image`, `threshold-image`, `edge-detection`, `emboss-image`, `film-grain`, `gamma-correction`, `hue-shift`, `colorize-image`, `duotone-generator`, `vignette-effect`, `halftone-generator`, `image-pixelate`, `pixel-art-maker`, `photo-to-sketch`, chroma key & white-background knockout, CVD vision simulation & 2×2 comparison sheets, tone presets, and multi-control **Photo Editor**).
+    - Full format converters (`jpg-to-webp`, `png-to-webp`, `webp-to-png`, `bmp-to-png`, `gif-to-png`, `avif-to-jpg`, `avif-to-png`, Rust `resvg` `svg-to-png`, `image-to-ico`, `app-icon-generator`, `text-favicon`), animated GIF creation & frame splitting (`gif-maker`, `gif-frames`), and 6 bulk ZIP pipelines (`batch-compress`, `batch-convert`, `batch-resize`, `batch-crop`, `batch-rotate`, `batch-images`).
+    - Geometry/layout/inspection/privacy tools (`circle-crop`, `rounded-corners`, `image-flip`, `image-transform`, `image-border`, `image-split`, `image-combine`, horizontal/vertical stitchers, `contact-sheet`, `sprite-sheet-generator` with `atlas.json`, `color-extractor`, `image-palette`, `image-to-ascii`, `image-dimensions`, `image-metadata`, `remove-metadata`, `image-viewer`, split-slider `image-compare`, `signature-extractor`, and `image-redact` with offline OCR email/number detection).
+    - 6 device/window mockup studios, 4 text/meme/watermark tools, `placeholder-image`, 5 procedural gradient/mesh/pattern/noise generators, offline neural background removal (`remove-background` via bundled `u2netp.onnx`), and explicit permission-gated `webcam-photo`.
+  - **PDF (53 new tools -> 60 ready)**:
+    - Deep Rust `lopdf` & JS structural inspectors (`pdf-page-counter`, `pdf-page-dimensions`, `pdf-size-analyzer`, `pdf-inspector`, `pdf-structure`, `pdf-version`, `pdf-fonts`, `pdf-color-space`, `pdf-attachments`, `pdf-word-counter`).
+    - Visual thumbnail drag-and-drop `pdf-organizer` plus transform/imposition suite (`pdf-reverse`, `pdf-delete-pages`, `pdf-delete-blank`, `pdf-extract`, `pdf-extract-odd-even`, `pdf-duplicate`, `pdf-interleave`, `pdf-crop`, `pdf-margins`, `pdf-resize`, `pdf-n-up`, `pdf-booklet`, `pdf-reorder`, `pdf-remove-metadata`).
+    - Stamps, editing, comparison & viewing (`pdf-page-numbers`, `pdf-header-footer`, `pdf-add-date`, `pdf-bates`, `pdf-watermark`, `pdf-flatten`, `pdf-annotate`, drawing-pad `pdf-sign`, rasterized `pdf-redact`, `pdf-editor`, `pdf-studio`, `pdf-compare`, `pdf-viewer`, `pdf-presentation`, `pdf-screenshot`, `pdf-to-jpg`, `pdf-to-png`, `pdf-to-webp`, `pdf-to-html`).
+    - Bundled `qpdf` v12.4.3 AES-256 security (`pdf-protect`, `pdf-unlock`, `pdf-restrict`, `pdf-change-password`) and offline document converters (`text-to-pdf`, `markdown-to-pdf`, `html-to-pdf`, `docx-to-pdf`, `pptx-to-pdf`).
+- **Search upgrade**: Added Damerau-Levenshtein transposition distance (catching short swap typos like `jgp` and `mrege`) and non-contiguous multi-word synonym phrase expansion (`src/core/search/searchEngine.ts`).
+
+### Fixed
+- Automatically ensured empty/blank PDF pages generate a valid invisible content stream before `pdf-lib` page embedding (`cropOrResizePdfPages`, `arrangePdfNUp`, `createPdfBooklet`).
+
 ## [0.2.0] - 2026-12-15
 
 ### Added

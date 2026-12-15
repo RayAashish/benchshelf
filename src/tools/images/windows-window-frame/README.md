@@ -1,3 +1,3 @@
-Windows Window Frame (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Windows Window Frame adds a Windows-style title bar and shadow frame offline.
+Inputs: PNG, JPG, or WebP screenshot.
+Outputs: Framed PNG image.

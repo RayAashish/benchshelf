@@ -59,10 +59,12 @@ jobs:
       - name: Install frontend dependencies
         run: pnpm install --frozen-lockfile || pnpm install
 
-      - name: Stage local offline runtime assets and ffmpeg sidecar
+      - name: Stage local offline runtime assets and sidecars
         run: |
           pnpm prepare:assets
           pnpm fetch:ffmpeg
+          pnpm fetch:qpdf
+          pnpm fetch:models
 
       - name: Run typecheck, lint, format check, and privacy check
         run: |

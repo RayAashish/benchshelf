@@ -1,3 +1,3 @@
-Photo To Sketch (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Photo To Sketch turns photos into shaded black-on-white pencil line art.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Sketch image.

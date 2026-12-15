@@ -1,3 +1,3 @@
-Rounded Corners (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Rounded Corners applies anti-aliased corner radius masking locally.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Rounded transparent PNG.

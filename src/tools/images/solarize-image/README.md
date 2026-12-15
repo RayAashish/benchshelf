@@ -1,3 +1,3 @@
-Solarize Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Solarize Image simulates classic darkroom solarization on highlights.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Solarized image.

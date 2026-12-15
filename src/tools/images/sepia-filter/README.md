@@ -1,3 +1,3 @@
-Sepia Filter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Sepia Filter applies warm vintage toning locally with adjustable intensity.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Sepia-toned image.

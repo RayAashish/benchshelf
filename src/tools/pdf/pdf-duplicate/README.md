@@ -1,3 +1,3 @@
-PDF Duplicate (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Duplicate repeats individual PDF pages or entire documents cleanly offline.
+Inputs: PDF document and repeat count.
+Outputs: Expanded PDF document.

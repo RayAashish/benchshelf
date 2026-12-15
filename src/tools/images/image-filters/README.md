@@ -1,3 +1,3 @@
-Image Filters (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Filters applies curated warm, cool, vivid, film, and monochrome looks locally.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Colour-graded image file.

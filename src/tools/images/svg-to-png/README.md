@@ -1,3 +1,3 @@
-SVG to PNG (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+SVG to PNG rasterizes vector SVG files or snippets locally at custom pixel widths.
+Inputs: SVG file or SVG XML code.
+Outputs: PNG or JPG image.

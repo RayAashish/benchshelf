@@ -1,3 +1,3 @@
-PDF Booklet (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Booklet imposes PDF pages for saddle-stitch double-sided folding offline.
+Inputs: Multi-page PDF.
+Outputs: 2-up landscape signature booklet PDF.

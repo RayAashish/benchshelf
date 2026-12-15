@@ -1,3 +1,3 @@
-Pixel Art Maker (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Pixel Art Maker downsamples into chunky tiles and quantizes palettes.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Retro pixel-art image.

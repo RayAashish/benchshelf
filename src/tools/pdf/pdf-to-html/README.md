@@ -1,3 +1,3 @@
-PDF To HTML (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF To HTML extracts per-page PDF text into semantic escaped HTML5 sections.
+Inputs: PDF document.
+Outputs: Standalone HTML5 file.

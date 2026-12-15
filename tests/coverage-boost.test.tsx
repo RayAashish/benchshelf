@@ -138,4 +138,83 @@ describe("core UI & runtime coverage helpers", () => {
     unsub();
     setSavePreferences({ defaultOutputDir: null, askBeforeSaving: true });
   });
+
+  it("exercises Wave B Tauri IPC paths cleanly for PDF, SVG, AVIF, and GIF engines", async () => {
+    const { extractPdfAttachmentsNative, inspectPdfDeep, runPdfSecurityWithQpdf } =
+      await import("../src/core/engines/pdfAdvancedEngine");
+    const { convertAvifImage, convertSvgBytesToImage } =
+      await import("../src/core/engines/imageEffectsEngine");
+    const { createAnimatedGif, extractGifFrames } = await import("../src/core/engines/gifEngine");
+
+    (window as unknown as Record<string, unknown>).__TAURI_INTERNALS__ = {};
+    const validPdf = new Uint8Array([0x25, 0x50, 0x44, 0x46, 0x2d, 0x31, 0x2e, 0x37]);
+
+    mockInvoke.mockResolvedValueOnce({
+      version: "1.7",
+      pageCount: 2,
+      objectCount: 10,
+      isEncrypted: false,
+      fonts: ["Helvetica"],
+      colorSpaces: ["DeviceRGB"],
+      attachments: [],
+      contentStreamBytes: 200,
+      totalBytes: 1024,
+      pageSizes: [{ page: 1, widthPt: 595, heightPt: 842 }],
+    });
+    const deep = await inspectPdfDeep(validPdf);
+    expect(deep.pageCount).toBe(2);
+
+    mockInvoke.mockResolvedValueOnce([{ name: "doc.txt", bytes: [104, 105] }]);
+    const atts = await extractPdfAttachmentsNative(validPdf);
+    expect(atts[0].name).toBe("doc.txt");
+
+    mockInvoke.mockResolvedValueOnce(Array.from(validPdf));
+    const secOut = await runPdfSecurityWithQpdf(validPdf, {
+      action: "protect",
+      userPassword: "pw",
+      ownerPassword: "pw",
+    });
+    expect(secOut.byteLength).toBe(validPdf.byteLength);
+
+    mockInvoke.mockResolvedValueOnce({
+      bytes: [137, 80, 78, 71],
+      width: 64,
+      height: 64,
+      format: "png",
+    });
+    const svgOut = await convertSvgBytesToImage('<svg width="64" height="64"></svg>', {
+      width: 64,
+      format: "png",
+    });
+    expect(svgOut.width).toBe(64);
+
+    mockInvoke.mockResolvedValueOnce({
+      bytes: [255, 216, 255],
+      width: 32,
+      height: 32,
+      format: "jpg",
+    });
+    const avifOut = await convertAvifImage(new Uint8Array(16).fill(1), "a.avif", "jpg");
+    expect(avifOut.format).toBe("jpg");
+
+    mockInvoke.mockResolvedValueOnce({
+      bytes: [71, 73, 70, 56],
+      frameCount: 2,
+      width: 16,
+      height: 16,
+    });
+    const gifBuilt = await createAnimatedGif(
+      [{ name: "a.png", bytes: new Uint8Array([1, 2]) }],
+      250
+    );
+    expect(gifBuilt.frameCount).toBe(2);
+
+    mockInvoke.mockResolvedValueOnce([
+      { index: 1, bytes: [137, 80, 78, 71], width: 16, height: 16 },
+    ]);
+    const frames = await extractGifFrames(
+      new Uint8Array([0x47, 0x49, 0x46, 0x38, 0x39, 0x61, 0, 0, 0, 0])
+    );
+    expect(frames).toHaveLength(1);
+  });
 });

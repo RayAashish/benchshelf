@@ -1,3 +1,3 @@
-PDF Extract (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Extract copies selected page numbers or ranges into a new PDF locally.
+Inputs: PDF document and range string.
+Outputs: Extracted PDF.

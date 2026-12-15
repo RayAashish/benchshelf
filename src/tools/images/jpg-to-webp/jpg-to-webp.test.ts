@@ -1,11 +1,27 @@
+import fs from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
+import { detectImageFormat, processImage } from "../../../core/engines/imageEngine";
 import { tool } from "./index";
 
-describe("images/jpg-to-webp", () => {
-  it("exports planned tool contract matching manifest", () => {
+describe("JPG To WebP", () => {
+  it("registers cleanly and recognizes fixture input format", () => {
     expect(tool.id).toBe("jpg-to-webp");
-    expect(tool.category).toBe("images");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const bytes = fs.readFileSync(path.join(process.cwd(), "tests/fixtures", "sample.jpg"));
+    expect(detectImageFormat(bytes, "sample.jpg")).toBe("jpg");
+  });
+
+  it("rejects empty or corrupt bytes safely", async () => {
+    await expect(
+      processImage(new Uint8Array([]), "sample.jpg", { operation: "convert", format: "webp" })
+    ).rejects.toThrow();
+    await expect(
+      processImage(new Uint8Array([0, 1, 2]), "broken.bin", {
+        operation: "convert",
+        format: "webp",
+      })
+    ).rejects.toThrow();
   });
 });

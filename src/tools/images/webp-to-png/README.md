@@ -1,3 +1,3 @@
-WebP To PNG (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+WebP To PNG converts WebP images into lossless PNG files offline.
+Inputs: WebP images.
+Outputs: PNG image.

@@ -1,6 +1,11 @@
+import fs from "node:fs";
 import path from "node:path";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
+
+const manifest = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), "tools-manifest.json"), "utf8")
+) as { readyCount: number };
 
 const fixturesDir = path.join(process.cwd(), "tests", "fixtures");
 
@@ -230,7 +235,7 @@ test.describe("Benchshelf Round 2 UX, privacy, pinning, Command Palette, and Sec
     await expect(page.getByTestId("welcome-modal")).not.toBeVisible();
 
     await expect(page.getByTestId("home-tool-count")).toContainText(
-      "60 tools, all on your computer"
+      `${manifest.readyCount} tools, all on your computer`
     );
     await expect(page.getByTestId("header-privacy-chip")).toContainText("On your computer");
 
@@ -317,6 +322,48 @@ test.describe("Benchshelf Round 2 UX, privacy, pinning, Command Palette, and Sec
     // Verify pinned tool shows on Home screen
     await page.goto("/#/");
     await expect(page.getByTestId("pinned-row")).toContainText("Resize to exact size");
+
+    expect(blocked).toEqual([]);
+  });
+
+  test("Wave B SVG, image filter, PDF organizer, and Markdown-to-PDF work offline with zero axe violations", async ({
+    page,
+  }) => {
+    await page.addInitScript(() => {
+      window.localStorage.setItem("benchshelf.store.welcomeCompleted", "true");
+    });
+    const blocked = await installOfflineGuard(page);
+    await page.goto("/#/");
+    await expect(
+      page.getByText(`${manifest.readyCount} tools, all on your computer`)
+    ).toBeVisible();
+
+    // SVG to PNG via Try an example
+    await page.goto("/#/tool/svg-to-png");
+    await page.getByRole("button", { name: "Try an example" }).click();
+    await page.getByRole("button", { name: "Render PNG" }).click();
+    await expect(page.getByRole("status")).toContainText("Rendered SVG");
+
+    // Image blur filter on real PNG fixture + Before/After preview
+    await page.goto("/#/tool/blur-image");
+    await page.locator('input[type="file"]').setInputFiles(path.join(fixturesDir, "sample.png"));
+    await page.getByRole("button", { name: "Blur image", exact: true }).click();
+    await expect(page.getByRole("status")).toContainText("Done. 64 × 64 px");
+
+    // PDF Organizer thumbnail rotation and rebuild + axe audit
+    await page.goto("/#/tool/pdf-organizer");
+    await page.locator('input[type="file"]').setInputFiles(path.join(fixturesDir, "sample.pdf"));
+    await page.getByRole("button", { name: "Rotate page 1" }).click();
+    await page.getByRole("button", { name: "Save organized PDF" }).click();
+    await expect(page.getByRole("status")).toContainText("Organized 2 pages");
+    const orgAxe = await new AxeBuilder({ page }).analyze();
+    expect(orgAxe.violations).toEqual([]);
+
+    // Markdown to PDF via Try an example
+    await page.goto("/#/tool/markdown-to-pdf");
+    await page.getByRole("button", { name: "Try an example" }).click();
+    await page.getByRole("button", { name: "Create PDF" }).click();
+    await expect(page.getByRole("status")).toContainText("Created 1-page PDF");
 
     expect(blocked).toEqual([]);
   });

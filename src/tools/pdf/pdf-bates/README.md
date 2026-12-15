@@ -1,3 +1,3 @@
-PDF Bates (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Bates stamps sequential zero-padded prefixes onto PDF pages for legal/audit indexing.
+Inputs: PDF document, prefix, starting number, digit width.
+Outputs: Bates-numbered PDF.

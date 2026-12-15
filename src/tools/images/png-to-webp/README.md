@@ -1,3 +1,3 @@
-PNG To WebP (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PNG To WebP converts PNG images to WebP locally while retaining transparency.
+Inputs: PNG images.
+Outputs: WebP image.

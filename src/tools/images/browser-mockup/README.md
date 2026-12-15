@@ -1,3 +1,3 @@
-Browser Mockup (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Browser Mockup wraps screenshots in a browser address-bar window on a soft backdrop.
+Inputs: PNG, JPG, or WebP screenshot.
+Outputs: Framed PNG mockup.

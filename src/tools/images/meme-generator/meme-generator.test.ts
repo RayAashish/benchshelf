@@ -1,11 +1,16 @@
 import { describe, expect, it } from "vitest";
+import { renderTextOverlayOnImage } from "../../../core/engines/mockupEngine";
 import { tool } from "./index";
 
-describe("images/meme-generator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("meme-generator");
-    expect(tool.category).toBe("images");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Meme Generator", () => {
+  it("registers as ready with required guide", () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+  });
+
+  it("rejects empty or invalid bytes cleanly in non-canvas environments", async () => {
+    await expect(
+      renderTextOverlayOnImage(new Uint8Array([]), "image/png", { mode: "meme" })
+    ).rejects.toThrow();
   });
 });
