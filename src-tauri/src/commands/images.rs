@@ -1,7 +1,10 @@
+use image::codecs::gif::{GifDecoder, GifEncoder, Repeat};
 use image::codecs::jpeg::JpegEncoder;
 use image::codecs::png::{CompressionType, FilterType as PngFilterType, PngEncoder};
 use image::imageops::FilterType;
-use image::{DynamicImage, ImageEncoder, ImageFormat, Rgb, RgbImage};
+use image::{
+    AnimationDecoder, Delay, DynamicImage, Frame, ImageEncoder, ImageFormat, Rgb, RgbImage,
+};
 use serde::{Deserialize, Serialize};
 use std::io::Cursor;
 
@@ -708,6 +711,227 @@ pub fn convert_heic_to_image(
     run_convert_heic(&bytes, &format, quality)
 }
 
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct RenderSvgRequest {
+    pub svg: String,
+    pub width: Option<u32>,
+    pub height: Option<u32>,
+    pub format: Option<String>,
+    pub background: Option<String>,
+}
+
+pub fn run_render_svg(req: RenderSvgRequest) -> Result<ImageProcessResult, String> {
+    if req.svg.trim().is_empty() {
+        return Err("SVG markup is empty.".to_string());
+    }
+    let opt = resvg::usvg::Options::default();
+    let resolvers = resvg::usvg::Resolvers::default();
+    let tree = resvg::usvg::Tree::from_str(&req.svg, &opt, &resolvers)
+        .map_err(|_| "Could not parse that SVG vector image.".to_string())?;
+    let orig = tree.size();
+    let tw = req
+        .width
+        .unwrap_or_else(|| orig.width().round().max(16.0) as u32)
+        .clamp(16, 8192);
+    let th = req
+        .height
+        .unwrap_or_else(|| orig.height().round().max(16.0) as u32)
+        .clamp(16, 8192);
+
+    let mut pixmap = resvg::tiny_skia::Pixmap::new(tw, th)
+        .ok_or_else(|| "Could not allocate canvas for SVG rendering.".to_string())?;
+    if let Some(bg) = req.background.as_deref() {
+        let [r, g, b] = parse_hex_rgb(Some(bg));
+        pixmap.fill(resvg::tiny_skia::Color::from_rgba8(r, g, b, 255));
+    }
+    let sx = tw as f32 / orig.width().max(1.0);
+    let sy = th as f32 / orig.height().max(1.0);
+    resvg::render(
+        &tree,
+        resvg::tiny_skia::Transform::from_scale(sx, sy),
+        &mut pixmap.as_mut(),
+    );
+
+    let rgba = image::RgbaImage::from_raw(tw, th, pixmap.take())
+        .ok_or_else(|| "Could not read rendered SVG pixels.".to_string())?;
+    let dyn_img = DynamicImage::ImageRgba8(rgba);
+    let is_jpg = req.format.as_deref() == Some("jpg");
+    let fmt = if is_jpg {
+        ImageFormat::Jpeg
+    } else {
+        ImageFormat::Png
+    };
+    let encoded = encode_image(&dyn_img, fmt, 92, req.background.as_deref())?;
+    Ok(ImageProcessResult {
+        bytes: encoded,
+        width: tw,
+        height: th,
+        format: if is_jpg { "jpg" } else { "png" }.to_string(),
+    })
+}
+
+#[derive(Debug, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct GifFrameOutput {
+    pub index: usize,
+    pub bytes: Vec<u8>,
+    pub width: u32,
+    pub height: u32,
+}
+
+pub fn run_extract_gif_frames(bytes: &[u8]) -> Result<Vec<GifFrameOutput>, String> {
+    if bytes.is_empty() {
+        return Err("That GIF file is empty.".to_string());
+    }
+    let decoder = GifDecoder::new(Cursor::new(bytes))
+        .map_err(|_| "That file does not look like a valid GIF.".to_string())?;
+    let frames = decoder
+        .into_frames()
+        .collect_frames()
+        .map_err(|_| "Could not decode frames from that GIF.".to_string())?;
+    if frames.is_empty() {
+        return Err("No frames were found inside that GIF.".to_string());
+    }
+    let mut out = Vec::with_capacity(frames.len());
+    for (idx, frame) in frames.into_iter().enumerate() {
+        let buf = frame.into_buffer();
+        let w = buf.width();
+        let h = buf.height();
+        let encoded = encode_image(&DynamicImage::ImageRgba8(buf), ImageFormat::Png, 90, None)?;
+        out.push(GifFrameOutput {
+            index: idx + 1,
+            bytes: encoded,
+            width: w,
+            height: h,
+        });
+    }
+    Ok(out)
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct CreateGifRequest {
+    pub images: Vec<Vec<u8>>,
+    pub delay_ms: u32,
+}
+
+#[derive(Debug, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct CreateGifResult {
+    pub bytes: Vec<u8>,
+    pub frame_count: usize,
+    pub width: u32,
+    pub height: u32,
+}
+
+pub fn run_create_gif(req: CreateGifRequest) -> Result<CreateGifResult, String> {
+    if req.images.is_empty() {
+        return Err("Please select at least one image to build a GIF.".to_string());
+    }
+    let first = image::load_from_memory(&req.images[0])
+        .map_err(|_| "Could not decode the first frame image.".to_string())?;
+    let target_w = first.width().clamp(8, 1920);
+    let target_h = first.height().clamp(8, 1920);
+    let delay = Delay::from_numer_denom_ms(req.delay_ms.clamp(20, 5000), 1);
+
+    let mut buf = Vec::new();
+    {
+        let mut encoder = GifEncoder::new_with_speed(&mut buf, 10);
+        encoder
+            .set_repeat(Repeat::Infinite)
+            .map_err(|e| format!("Could not configure GIF repeat: {e}"))?;
+        for raw in &req.images {
+            let img = image::load_from_memory(raw)
+                .map_err(|_| "One of the selected frame files could not be decoded.".to_string())?;
+            let resized = if img.width() == target_w && img.height() == target_h {
+                img
+            } else {
+                img.resize_exact(target_w, target_h, FilterType::Lanczos3)
+            };
+            let frame = Frame::from_parts(resized.to_rgba8(), 0, 0, delay);
+            encoder
+                .encode_frame(frame)
+                .map_err(|e| format!("Failed encoding GIF frame: {e}"))?;
+        }
+    }
+
+    Ok(CreateGifResult {
+        bytes: buf,
+        frame_count: req.images.len(),
+        width: target_w,
+        height: target_h,
+    })
+}
+
+pub fn run_convert_avif(bytes: &[u8], format: &str) -> Result<ImageProcessResult, String> {
+    if bytes.is_empty() {
+        return Err("That AVIF file is empty.".to_string());
+    }
+    let ext = if format.eq_ignore_ascii_case("png") {
+        "png"
+    } else {
+        "jpg"
+    };
+    let ffmpeg = super::media::resolve_ffmpeg_binary()?;
+    let tmp_dir = tempfile::tempdir().map_err(|e| format!("Could not prepare temp folder: {e}"))?;
+    let in_path = tmp_dir.path().join("input.avif");
+    let out_path = tmp_dir.path().join(format!("output.{ext}"));
+    std::fs::write(&in_path, bytes).map_err(|e| format!("Could not write AVIF input: {e}"))?;
+
+    let mut args = vec![
+        "-y".to_string(),
+        "-v".to_string(),
+        "error".to_string(),
+        "-i".to_string(),
+        in_path.to_string_lossy().to_string(),
+    ];
+    if ext == "jpg" {
+        args.push("-q:v".to_string());
+        args.push("2".to_string());
+    }
+    args.push(out_path.to_string_lossy().to_string());
+
+    let output = std::process::Command::new(ffmpeg)
+        .args(&args)
+        .output()
+        .map_err(|e| format!("Could not launch bundled ffmpeg: {e}"))?;
+    if !output.status.success() || !out_path.exists() {
+        return Err("Could not decode that AVIF image.".to_string());
+    }
+    let out_bytes =
+        std::fs::read(&out_path).map_err(|e| format!("Could not read converted image: {e}"))?;
+    let dims = image::load_from_memory(&out_bytes)
+        .map(|i| (i.width(), i.height()))
+        .unwrap_or((0, 0));
+    Ok(ImageProcessResult {
+        bytes: out_bytes,
+        width: dims.0,
+        height: dims.1,
+        format: ext.to_string(),
+    })
+}
+
+#[tauri::command]
+pub fn render_svg_to_image(req: RenderSvgRequest) -> Result<ImageProcessResult, String> {
+    run_render_svg(req)
+}
+
+#[tauri::command]
+pub fn extract_gif_frames(bytes: Vec<u8>) -> Result<Vec<GifFrameOutput>, String> {
+    run_extract_gif_frames(&bytes)
+}
+
+#[tauri::command]
+pub fn create_gif_from_images(req: CreateGifRequest) -> Result<CreateGifResult, String> {
+    run_create_gif(req)
+}
+
+#[tauri::command]
+pub fn convert_avif_image(bytes: Vec<u8>, format: String) -> Result<ImageProcessResult, String> {
+    run_convert_avif(&bytes, &format)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -912,5 +1136,32 @@ mod tests {
         assert_eq!(converted.format, "jpg");
         assert_eq!(&converted.bytes[0..2], &[0xFF, 0xD8]);
         assert_eq!((converted.width, converted.height), (64, 64));
+    }
+
+    #[test]
+    fn renders_svg_and_roundtrips_animated_gif() {
+        let svg = r##"<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><rect width="64" height="64" fill="#2F5BEA"/></svg>"##;
+        let rendered = run_render_svg(RenderSvgRequest {
+            svg: svg.to_string(),
+            width: Some(96),
+            height: Some(96),
+            format: Some("png".to_string()),
+            background: Some("#FFFFFF".to_string()),
+        })
+        .unwrap();
+        assert_eq!((rendered.width, rendered.height), (96, 96));
+        assert_eq!(&rendered.bytes[0..4], &[0x89, 0x50, 0x4E, 0x47]);
+
+        let gif = run_create_gif(CreateGifRequest {
+            images: vec![rendered.bytes.clone(), rendered.bytes],
+            delay_ms: 150,
+        })
+        .unwrap();
+        assert_eq!(gif.frame_count, 2);
+        assert_eq!(&gif.bytes[0..3], b"GIF");
+
+        let frames = run_extract_gif_frames(&gif.bytes).unwrap();
+        assert_eq!(frames.len(), 2);
+        assert_eq!((frames[0].width, frames[0].height), (96, 96));
     }
 }

@@ -12,9 +12,13 @@ src-tauri/gen/
 
 # Sidecar binaries & copied local runtime assets downloaded/staged at build/setup time
 src-tauri/binaries/ffmpeg-*
+src-tauri/binaries/qpdf-*
+src-tauri/resources/
 !src-tauri/binaries/README.md
 public/ocr/
 public/heif/
+public/ort/
+public/models/
 
 # Local / OS / editor artifacts
 .DS_Store

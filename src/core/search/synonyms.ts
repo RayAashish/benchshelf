@@ -603,4 +603,96 @@ export const SEARCH_SYNONYMS: SynonymEntry[] = [
   },
   { phrase: "4x6 sheet", terms: ["photo", "sheet", "print"], preferredIds: ["photo-sheet-print"] },
   { phrase: "a4 sheet", terms: ["photo", "sheet", "print"], preferredIds: ["photo-sheet-print"] },
+
+  // Wave B additions: images & PDFs
+  {
+    phrase: "remove background",
+    terms: ["remove", "background", "cutout", "transparent"],
+    preferredIds: ["remove-background", "remove-white-background", "green-screen-remover"],
+  },
+  {
+    phrase: "cut out subject",
+    terms: ["remove", "background", "transparent"],
+    preferredIds: ["remove-background"],
+  },
+  {
+    phrase: "take webcam photo",
+    terms: ["webcam", "camera", "photo"],
+    preferredIds: ["webcam-photo"],
+  },
+  {
+    phrase: "camera snapshot",
+    terms: ["webcam", "photo"],
+    preferredIds: ["webcam-photo"],
+  },
+  {
+    phrase: "svg to image",
+    terms: ["svg", "png", "vector"],
+    preferredIds: ["svg-to-png"],
+  },
+  {
+    phrase: "make gif",
+    terms: ["gif", "maker", "animated"],
+    preferredIds: ["gif-maker"],
+  },
+  {
+    phrase: "split gif",
+    terms: ["gif", "frames", "extract"],
+    preferredIds: ["gif-frames"],
+  },
+  {
+    phrase: "word to pdf",
+    terms: ["docx", "word", "pdf"],
+    preferredIds: ["docx-to-pdf"],
+  },
+  {
+    phrase: "powerpoint to pdf",
+    terms: ["pptx", "powerpoint", "slides", "pdf"],
+    preferredIds: ["pptx-to-pdf"],
+  },
+  {
+    phrase: "password lock pdf",
+    terms: ["pdf", "protect", "encrypt", "password"],
+    preferredIds: ["pdf-protect"],
+  },
+  {
+    phrase: "unlock pdf",
+    terms: ["pdf", "unlock", "decrypt", "password"],
+    preferredIds: ["pdf-unlock"],
+  },
+  {
+    phrase: "black out pdf",
+    terms: ["pdf", "redact", "secure"],
+    preferredIds: ["pdf-redact", "image-redact"],
+  },
+  {
+    phrase: "censor screenshot",
+    terms: ["image", "redact", "pixelate"],
+    preferredIds: ["image-redact", "image-pixelate"],
+  },
+  {
+    phrase: "sign pdf",
+    terms: ["pdf", "sign", "signature"],
+    preferredIds: ["pdf-sign"],
+  },
+  {
+    phrase: "compare images",
+    terms: ["image", "compare", "slider"],
+    preferredIds: ["image-compare"],
+  },
+  {
+    phrase: "compare pdfs",
+    terms: ["pdf", "compare", "diff"],
+    preferredIds: ["pdf-compare"],
+  },
+  {
+    phrase: "bates stamp",
+    terms: ["pdf", "bates", "legal"],
+    preferredIds: ["pdf-bates"],
+  },
+  {
+    phrase: "booklet print",
+    terms: ["pdf", "booklet", "n-up"],
+    preferredIds: ["pdf-booklet", "pdf-n-up"],
+  },
 ];

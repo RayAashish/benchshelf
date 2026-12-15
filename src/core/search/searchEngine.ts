@@ -112,6 +112,64 @@ interface IndexedDoc {
   category: string;
 }
 
+interface PreparedTool {
+  nameNorm: string;
+  idNorm: string;
+  idSpaced: string;
+  aliasesNorm: string[];
+  nameTokens: string[];
+  keyTokens: string[];
+  descTokens: string[];
+  guideTokens: string[];
+  searchTokens: string[];
+}
+
+const preparedToolCache = new WeakMap<Tool, PreparedTool>();
+const miniSearchCache = new Map<string, MiniSearch<IndexedDoc>>();
+
+function getPreparedTool(tool: Tool): PreparedTool {
+  const hit = preparedToolCache.get(tool);
+  if (hit) return hit;
+  const nameTokens = tokenizeNormalized(tool.name);
+  const keyTokens = tokenizeNormalized(
+    [tool.id, ...tool.keywords, ...(tool.aliases ?? [])].join(" ")
+  );
+  const descTokens = tokenizeNormalized(tool.description);
+  const guideTokens = tool.guide
+    ? tokenizeNormalized(
+        [
+          tool.guide.whatItDoes,
+          ...tool.guide.steps,
+          ...tool.guide.tips,
+          tool.guide.goodToKnow,
+        ].join(" ")
+      )
+    : [];
+  const prep: PreparedTool = {
+    nameNorm: normalizeSearchText(tool.name),
+    idNorm: normalizeSearchText(tool.id),
+    idSpaced: normalizeSearchText(tool.id).replace(/-/g, " "),
+    aliasesNorm: (tool.aliases ?? []).map((a) => normalizeSearchText(a)),
+    nameTokens,
+    keyTokens,
+    descTokens,
+    guideTokens,
+    searchTokens: [...nameTokens, ...keyTokens],
+  };
+  preparedToolCache.set(tool, prep);
+  return prep;
+}
+
+function getSearchIndex(tools: Tool[]): MiniSearch<IndexedDoc> {
+  const sig = `${tools.length}:${tools[0]?.id ?? ""}:${tools[Math.floor(tools.length / 2)]?.id ?? ""}:${tools[tools.length - 1]?.id ?? ""}`;
+  const cached = miniSearchCache.get(sig);
+  if (cached) return cached;
+  const built = buildSearchIndex(tools);
+  if (miniSearchCache.size > 6) miniSearchCache.clear();
+  miniSearchCache.set(sig, built);
+  return built;
+}
+
 function buildSearchIndex(tools: Tool[]): MiniSearch<IndexedDoc> {
   const ms = new MiniSearch<IndexedDoc>({
     fields: ["name", "aliasesText", "keywordsText", "description", "guideText", "category"],
@@ -213,7 +271,7 @@ export function rankTools(
   const queryTokens = tokenizeNormalized(trimmed);
   const { expandedTerms, preferredToolIds } = expandSynonyms(trimmed, queryTokens);
 
-  const ms = buildSearchIndex(tools);
+  const ms = getSearchIndex(tools);
   const miniScores = new Map<string, number>();
 
   for (const hit of ms.search(normQuery, { combineWith: "OR" })) {
@@ -230,25 +288,18 @@ export function rankTools(
   const scored: SearchMatch[] = [];
 
   for (const tool of tools) {
-    const nameNorm = normalizeSearchText(tool.name);
-    const idNorm = normalizeSearchText(tool.id);
-    const idSpaced = idNorm.replace(/-/g, " ");
-    const aliasesNorm = (tool.aliases ?? []).map((a) => normalizeSearchText(a));
-    const nameTokens = tokenizeNormalized(tool.name);
-    const keyTokens = tokenizeNormalized(
-      [tool.id, ...tool.keywords, ...(tool.aliases ?? [])].join(" ")
-    );
-    const descTokens = tokenizeNormalized(tool.description);
-    const guideTokens = tool.guide
-      ? tokenizeNormalized(
-          [
-            tool.guide.whatItDoes,
-            ...tool.guide.steps,
-            ...tool.guide.tips,
-            tool.guide.goodToKnow,
-          ].join(" ")
-        )
-      : [];
+    const prep = getPreparedTool(tool);
+    const {
+      nameNorm,
+      idNorm,
+      idSpaced,
+      aliasesNorm,
+      nameTokens,
+      keyTokens,
+      descTokens,
+      guideTokens,
+      searchTokens,
+    } = prep;
 
     let score = 0;
 
@@ -290,7 +341,7 @@ export function rankTools(
         score += 75;
       } else if (
         (qt.length >= 4 || qt.length === 3) &&
-        [...nameTokens, ...keyTokens].some((cand) =>
+        searchTokens.some((cand) =>
           qt.length === 3
             ? cand.length === 3 && damerauLevenshtein(qt, cand) <= 1
             : damerauLevenshtein(qt, cand) <= (qt.length >= 7 ? 2 : 1)

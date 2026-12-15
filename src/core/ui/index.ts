@@ -1,8 +1,10 @@
+export { BatchImageView } from "./BatchImageView";
 export { BeforeAfterPreview } from "./BeforeAfterPreview";
 export { BrandLogo } from "./BrandLogo";
 export { CommandPalette, HighlightedText } from "./CommandPalette";
 export { DropZone } from "./DropZone";
 export { FileCard } from "./FileCard";
+export { ImageFilterView, type FilterControlDef } from "./ImageFilterView";
 export {
   ArrowDownIcon,
   ArrowLeftIcon,
@@ -23,6 +25,8 @@ export {
 export { ImageConvertView } from "./ImageConvertView";
 export { MoreOptions } from "./MoreOptions";
 export { MultiFileList } from "./MultiFileList";
+export { PdfInspectView } from "./PdfInspectView";
+export { PdfTransformView } from "./PdfTransformView";
 export { PinButton } from "./PinButton";
 export { PlannedToolPlaceholder } from "./PlannedToolPlaceholder";
 export { PrimaryButton } from "./PrimaryButton";

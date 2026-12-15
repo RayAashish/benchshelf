@@ -72,10 +72,12 @@ jobs:
       - name: Install frontend dependencies
         run: pnpm install --frozen-lockfile || pnpm install
 
-      - name: Stage local offline runtime assets and static ffmpeg sidecars (arm64 + x64)
+      - name: Stage local offline runtime assets and sidecars (arm64 + x64)
         run: |
           pnpm prepare:assets
           node scripts/fetch-ffmpeg.mjs --all-macos
+          pnpm fetch:qpdf
+          pnpm fetch:models
 
       - name: Run privacy check before bundling
         run: pnpm test:privacy

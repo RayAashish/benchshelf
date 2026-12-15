@@ -199,6 +199,79 @@ if (fs.existsSync(ffmpegPath)) {
     ],
     { stdio: "inherit" }
   );
+  execFileSync(
+    ffmpegPath,
+    [
+      "-y",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-i",
+      path.join(outDir, "sample.png"),
+      path.join(outDir, "sample.avif"),
+    ],
+    { stdio: "inherit" }
+  );
+  execFileSync(
+    ffmpegPath,
+    [
+      "-y",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-i",
+      path.join(outDir, "sample.mp4"),
+      "-vf",
+      "fps=2,scale=64:64",
+      path.join(outDir, "sample.gif"),
+    ],
+    { stdio: "inherit" }
+  );
+  execFileSync(
+    ffmpegPath,
+    [
+      "-y",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-i",
+      path.join(outDir, "sample.png"),
+      path.join(outDir, "sample.bmp"),
+    ],
+    { stdio: "inherit" }
+  );
 }
+
+// 7. Wave B vector & Office OpenXML fixtures (sample.svg, sample.html, sample.docx, sample.pptx)
+fs.writeFileSync(
+  path.join(outDir, "sample.svg"),
+  '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#2F5BEA"/><circle cx="32" cy="32" r="18" fill="#FFFFFF"/></svg>\n',
+  "utf8"
+);
+fs.writeFileSync(
+  path.join(outDir, "sample.html"),
+  "<!doctype html><html><body><h1>Benchshelf Report</h1><p>Processed <strong>100% locally</strong> on macOS.</p><ul><li>Offline</li><li>Zero telemetry</li></ul></body></html>\n",
+  "utf8"
+);
+
+const docxZip = zipSync({
+  "[Content_Types].xml": new TextEncoder().encode(
+    '<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="xml" ContentType="application/xml"/></Types>'
+  ),
+  "word/document.xml": new TextEncoder().encode(
+    '<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body><w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>Benchshelf Sample Doc</w:t></w:r></w:p><w:p><w:r><w:t>Everything stays on your computer.</w:t></w:r></w:p></w:body></w:document>'
+  ),
+});
+fs.writeFileSync(path.join(outDir, "sample.docx"), Buffer.from(docxZip));
+
+const pptxZip = zipSync({
+  "[Content_Types].xml": new TextEncoder().encode(
+    '<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="xml" ContentType="application/xml"/></Types>'
+  ),
+  "ppt/slides/slide1.xml": new TextEncoder().encode(
+    '<?xml version="1.0" encoding="UTF-8"?><p:sld xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><p:cSld><p:spTree><p:sp><p:nvSpPr><p:nvPr><p:ph type="ctrTitle"/></p:nvPr></p:nvSpPr><p:txBody><a:p><a:r><a:t>Benchshelf Slides</a:t></a:r></a:p></p:txBody></p:sp><p:sp><p:txBody><a:p><a:r><a:t>Local presentation deck conversion</a:t></a:r></a:p></p:txBody></p:sp></p:spTree></p:cSld></p:sld>'
+  ),
+});
+fs.writeFileSync(path.join(outDir, "sample.pptx"), Buffer.from(pptxZip));
 
 console.log("Generated fixtures:", fs.readdirSync(outDir).sort().join(", "));
