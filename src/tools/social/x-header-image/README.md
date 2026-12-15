@@ -1,3 +1,4 @@
-X Header Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# X Header Image
+
+Resize cover banners to 1500×500 for X / Twitter profile headers.
+Inputs: Local photo. Outputs: Exact-pixel PNG/JPG.

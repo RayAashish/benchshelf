@@ -1,11 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/barcode-generator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("barcode-generator");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { encodeCode39Svg } from "../../../core/engines/barcodeQrEngine";
+describe("barcode-generator", () => {
+  it("runs local engine logic cleanly", async () => {
+    expect(encodeCode39Svg("SKU-104").svg).toContain("<svg");
+    expect(() => encodeCode39Svg("")).toThrow();
   });
 });

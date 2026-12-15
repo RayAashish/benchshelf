@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("security/passphrase", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("passphrase");
-    expect(tool.category).toBe("security");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { generatePassphrase } from "../../../core/engines/securityToolsEngine";
+describe("passphrase", () => {
+  it("creates requested number of random words and entropy calculation", () => {
+    const res = generatePassphrase({
+      words: 6,
+      separator: "-",
+      capitalize: true,
+      includeNumber: false,
+    });
+    expect(res.passphrase.split("-").length).toBe(6);
+    expect(res.entropyBits).toBeGreaterThan(45);
   });
 });

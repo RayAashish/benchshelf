@@ -1,3 +1,4 @@
-Neumorphism Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Neumorphism Generator
+
+Calculate matching light and dark soft-UI shadow pairs for any surface color.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

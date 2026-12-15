@@ -1,3 +1,4 @@
-Length Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Length Converter
+
+Convert meters, kilometers, miles, feet, yards, inches, and centimeters.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

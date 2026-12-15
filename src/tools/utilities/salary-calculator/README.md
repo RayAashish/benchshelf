@@ -1,3 +1,4 @@
-Hourly ↔ Annual Salary (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Hourly ↔ Annual Salary
+
+Convert between hourly, daily, weekly, monthly, and annual pay schedules.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

@@ -1,11 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/scientific-calculator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("scientific-calculator");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { evaluateScientificExpression } from "../../../core/engines/utilitiesMathEngine";
+describe("scientific-calculator", () => {
+  it("runs local engine logic cleanly", async () => {
+    expect(evaluateScientificExpression("sqrt(144) + 2^3")).toBe(20);
+    expect(() => evaluateScientificExpression("1 / 0")).toThrow();
   });
 });

@@ -1,3 +1,4 @@
-SVG Viewer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# SVG Viewer
+
+Preview vector SVGs cleanly and render crisp 1x, 2x, or 4x PNG exports offline.
+Inputs: Settings or files. Outputs: CSS, preview, or vector/image export.

@@ -661,4 +661,314 @@ describe("core UI components & runtime helpers", () => {
     );
     expect(await screen.findByText(/2FA Code:/i)).toBeInTheDocument();
   });
+
+  it("renders Wave E shared workbench views cleanly", async () => {
+    const {
+      DesignWorkbenchView,
+      FilesToolView,
+      CoverLetterView,
+      KeywordMatchView,
+      BusinessToolView,
+      SocialToolView,
+      UtilitiesToolView,
+      UtilitiesInteractiveView,
+    } = await import("../src/core/ui");
+
+    const { rerender } = render(
+      <FileTransferProvider>
+        <DesignWorkbenchView
+          toolId="contrast-checker"
+          title="Contrast Checker"
+          description="Check contrast"
+        />
+      </FileTransferProvider>
+    );
+    expect(screen.getByText(/Contrast Ratio:/i)).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <DesignWorkbenchView toolId="border-radius" title="Radius" description="Corner radius" />
+      </FileTransferProvider>
+    );
+    expect(screen.getByText(/border-radius:/i)).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <FilesToolView toolId="encrypt-file" title="Encrypt File" description="AES-256-GCM" />
+      </FileTransferProvider>
+    );
+    expect(screen.getByText(/Lost passwords cannot be recovered/i)).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <CoverLetterView toolId="cover-letter" title="Cover Letter" description="PDF letter" />
+      </FileTransferProvider>
+    );
+    fireEvent.click(screen.getByRole("button", { name: "Try an example" }));
+    expect(screen.getAllByText(/Northwind Studio/i).length).toBeGreaterThanOrEqual(1);
+
+    rerender(
+      <FileTransferProvider>
+        <KeywordMatchView toolId="keyword-match" title="Keywords" description="ATS check" />
+      </FileTransferProvider>
+    );
+    fireEvent.click(screen.getByRole("button", { name: "Try an example" }));
+    fireEvent.click(screen.getByRole("button", { name: "Compare keywords" }));
+    expect(await screen.findByText(/keyword overlap/i)).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <BusinessToolView
+          toolId="break-even-calculator"
+          title="Break-even"
+          description="Units to break even"
+        />
+      </FileTransferProvider>
+    );
+    expect(screen.getByText(/Break-even at 80 units/i)).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <BusinessToolView toolId="quote" title="Price Quote" description="Quote PDF" />
+      </FileTransferProvider>
+    );
+    fireEvent.click(screen.getByRole("button", { name: "+ Add line" }));
+    expect(screen.getByText(/PRICE QUOTE #1001/i)).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <SocialToolView
+          toolId="thread-splitter"
+          title="Thread Splitter"
+          description="Split thread"
+        />
+      </FileTransferProvider>
+    );
+    fireEvent.click(screen.getByRole("button", { name: "Try an example" }));
+    expect(screen.getByText(/THREAD POSTS/i)).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <UtilitiesToolView toolId="world-clock" title="World Clock" description="World times" />
+      </FileTransferProvider>
+    );
+    expect(screen.getByText(/Tokyo \(JST\)/i)).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <UtilitiesToolView toolId="length-converter" title="Length" description="Convert length" />
+      </FileTransferProvider>
+    );
+    expect(screen.getByText(/10 m = 0.01 km/i)).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <UtilitiesInteractiveView
+          toolId="scientific-calculator"
+          title="Scientific"
+          description="Math parser"
+        />
+      </FileTransferProvider>
+    );
+    expect(screen.getByText(/Result: 21.4247779608/i)).toBeInTheDocument();
+  });
+
+  it("covers Wave E UI modes across Design, Files, Business, Social, and Utilities", async () => {
+    const {
+      DesignWorkbenchView,
+      FilesToolView,
+      BusinessToolView,
+      SocialToolView,
+      UtilitiesToolView,
+      UtilitiesInteractiveView,
+    } = await import("../src/core/ui");
+
+    const { rerender } = render(
+      <FileTransferProvider>
+        <div />
+      </FileTransferProvider>
+    );
+
+    for (const d of [
+      "css-shadow",
+      "text-shadow-generator",
+      "glassmorphism-generator",
+      "neumorphism-generator",
+      "neo-brutalism-generator",
+      "css-button-generator",
+      "css-blob-generator",
+      "css-noise-generator",
+      "palette-generator",
+      "type-scale",
+      "spacing-calculator",
+      "responsive-font-calculator",
+      "dpi-calculator",
+      "font-pairing",
+      "font-inspector",
+      "svg-inspector",
+      "svg-optimizer",
+      "svg-tools",
+    ] as const) {
+      rerender(
+        <FileTransferProvider>
+          <DesignWorkbenchView toolId={d} title={d} description={d} />
+        </FileTransferProvider>
+      );
+    }
+
+    for (const b of [
+      "commission-calculator",
+      "conversion-rate",
+      "cpc-calculator",
+      "cpm-calculator",
+      "ctr-calculator",
+      "discount",
+      "margin",
+      "markup-calculator",
+      "profit-margin",
+      "revenue-calculator",
+      "roas-calculator",
+      "packing-slip",
+    ] as const) {
+      rerender(
+        <FileTransferProvider>
+          <BusinessToolView toolId={b} title={b} description={b} />
+        </FileTransferProvider>
+      );
+    }
+
+    for (const f of [
+      "file-info",
+      "file-type-detector",
+      "file-compare",
+      "batch-rename",
+      "exif-viewer",
+    ] as const) {
+      rerender(
+        <FileTransferProvider>
+          <FilesToolView toolId={f} title={f} description={f} />
+        </FileTransferProvider>
+      );
+    }
+
+    for (const s of [
+      "share-link",
+      "caption-formatter",
+      "hashtag-formatter",
+      "hashtags",
+      "line-break-formatter",
+      "social-count",
+      "social-image-maker",
+      "instagram-post-image",
+    ] as const) {
+      rerender(
+        <FileTransferProvider>
+          <SocialToolView toolId={s} title={s} description={s} />
+        </FileTransferProvider>
+      );
+      if (s === "social-image-maker") {
+        fireEvent.click(screen.getByRole("button", { name: "Create graphic PNG" }));
+      }
+    }
+
+    for (const u of [
+      "cagr-calculator",
+      "compound-interest",
+      "simple-interest",
+      "sip-calculator",
+      "loan-calculator",
+      "mortgage-calculator",
+      "roi-calculator",
+      "rule-of-72",
+      "savings-goal",
+      "inflation-calculator",
+      "salary-calculator",
+      "freelance-rate-calculator",
+      "tip-calculator",
+      "split-bill",
+      "unit-price",
+      "vat-calculator",
+      "electricity-cost-calculator",
+      "fuel-cost-calculator",
+      "age-calculator",
+      "date-difference",
+      "add-days",
+      "working-days",
+      "week-number",
+      "duration-calculator",
+      "time-calculator",
+      "iso-8601-formatter",
+      "relative-time",
+      "timezone-converter",
+      "bmi-calculator",
+      "calorie-calculator",
+      "pace-calculator",
+      "average-calculator",
+      "weighted-average",
+      "percentage-change",
+      "proportion-calculator",
+      "ratio-calculator",
+      "resolution-calculator",
+      "exponent-calculator",
+      "factorial-calculator",
+      "fraction-calculator",
+      "gcd-lcm",
+      "logarithm-calculator",
+      "modulo-calculator",
+      "prime-checker",
+      "quadratic-solver",
+      "roman-numerals",
+      "number-to-words",
+      "amount-in-words",
+    ]) {
+      rerender(
+        <FileTransferProvider>
+          <UtilitiesToolView toolId={u} title={u} description={u} />
+        </FileTransferProvider>
+      );
+    }
+
+    for (const ui of [
+      "barcode-generator",
+      "ean-barcode",
+      "upc-barcode",
+      "wifi-qr",
+      "vcard-qr",
+      "qr-scanner",
+      "dice-roller",
+      "random-number",
+      "random-name",
+      "random-color",
+      "random-picker",
+      "countdown-timer",
+      "pomodoro-timer",
+      "stopwatch",
+      "metronome",
+      "tone-generator",
+      "noise-generator",
+    ] as const) {
+      rerender(
+        <FileTransferProvider>
+          <UtilitiesInteractiveView toolId={ui} title={ui} description={ui} />
+        </FileTransferProvider>
+      );
+      if (ui === "wifi-qr" || ui === "vcard-qr") {
+        fireEvent.click(screen.getByRole("button", { name: "Generate QR code" }));
+      } else if (ui === "dice-roller") {
+        fireEvent.click(screen.getByRole("button", { name: "Roll dice" }));
+      } else if (ui === "random-number") {
+        fireEvent.click(screen.getByRole("button", { name: "Pick random numbers" }));
+      } else if (ui === "random-name") {
+        fireEvent.click(screen.getByRole("button", { name: "Generate 6 names" }));
+      } else if (ui === "random-color") {
+        fireEvent.click(screen.getByRole("button", { name: "Roll fresh colors" }));
+      } else if (ui === "random-picker") {
+        fireEvent.click(screen.getByRole("button", { name: "Pick one at random" }));
+      } else if (ui === "metronome") {
+        fireEvent.click(screen.getByRole("button", { name: "Start metronome" }));
+      }
+    }
+    fireEvent.click(screen.getByRole("button", { name: "Generate clean WAV file" }));
+    expect(await screen.findByText("Ready (215 KB WAV)")).toBeInTheDocument();
+  });
 });

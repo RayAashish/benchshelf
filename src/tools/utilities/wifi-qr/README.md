@@ -1,3 +1,4 @@
-Wi-Fi QR Code (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Wi-Fi QR Code
+
+Create a scannable Wi-Fi QR code so guests can join your network offline.
+Inputs: Settings or local image. Outputs: Vector SVG, WAV, decoded text, or live view.

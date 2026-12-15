@@ -1,3 +1,4 @@
-Encrypt File (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Encrypt File
+
+Lock any file with strong AES-256-GCM encryption and a password on your computer.
+Inputs: One or more local files. Outputs: Processed file, ZIP, or local report.

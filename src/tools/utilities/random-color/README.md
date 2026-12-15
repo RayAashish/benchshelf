@@ -1,3 +1,4 @@
-Random Color Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Random Color Generator
+
+Roll fresh random hex colors and copy hex codes in one click.
+Inputs: Settings or local image. Outputs: Vector SVG, WAV, decoded text, or live view.

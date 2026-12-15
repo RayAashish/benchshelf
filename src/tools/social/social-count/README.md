@@ -1,3 +1,4 @@
-Social Text Counter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Social Text Counter
+
+Count characters, words, and hashtags against X, Bluesky, Instagram, YouTube, and LinkedIn limits.
+Inputs: Post draft or link text. Outputs: Formatted copy, split posts, or character limits.

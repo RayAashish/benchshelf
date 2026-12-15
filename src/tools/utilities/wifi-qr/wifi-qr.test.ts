@@ -1,11 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/wifi-qr", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("wifi-qr");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { generateWifiQrSvg } from "../../../core/engines/barcodeQrEngine";
+describe("wifi-qr", () => {
+  it("runs local engine logic cleanly", async () => {
+    const out = await generateWifiQrSvg({ ssid: "StudioNet", password: "secret", security: "WPA" });
+    expect(out.payload).toContain("WIFI:T:WPA;S:StudioNet;");
+    expect(out.pngBytes.byteLength).toBeGreaterThan(100);
   });
 });

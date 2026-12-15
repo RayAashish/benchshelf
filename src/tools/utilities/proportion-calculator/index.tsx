@@ -1,24 +1,38 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { UtilitiesToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Proportion Calculator"} />;
+const GUIDE = {
+  whatItDoes: "Solve missing ratios of the form A / B = C / D accurately.",
+  steps: [
+    "Enter or adjust your numbers, dates, or units in step 1.",
+    "Review the computed breakdown cards immediately below.",
+    "Click Save result if you want a plain-text copy.",
+  ],
+  tips: [
+    "Update any value to compare options side by side.",
+    "Works smoothly offline with Wi-Fi turned off.",
+  ],
+  goodToKnow:
+    "Uses standard deterministic formulas on your computer; zero external rate feeds or telemetry.",
+};
+
+export function Component() {
+  return (
+    <UtilitiesToolView
+      toolId="proportion-calculator"
+      title="Proportion Calculator"
+      description="Solve missing ratios of the form A / B = C / D accurately."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "proportion-calculator",
   name: "Proportion Calculator",
   category: "utilities",
-  description: "Proportion Calculator is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: [
-    "proportion-calculator",
-    "proportion",
-    "calculator",
-    "utilities",
-    "proportion calculator",
-  ],
-  component: PlannedView,
+  description: "Solve missing ratios of the form A / B = C / D accurately.",
+  status: "ready",
+  keywords: ["proportion", "cross multiply", "ratio solver"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

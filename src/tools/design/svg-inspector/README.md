@@ -1,3 +1,4 @@
-SVG Inspector (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# SVG Inspector
+
+Inspect local SVG structure, dimensions, colors, and inline script safety warnings.
+Inputs: Settings or files. Outputs: CSS, preview, or vector/image export.

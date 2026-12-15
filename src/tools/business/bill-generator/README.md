@@ -1,3 +1,4 @@
-Simple Bill Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Simple Bill Generator
+
+Create a clean itemized bill offline with tax, discounts, and printable PDF export.
+Inputs: Document metadata and line items. Outputs: Plain-text copy and Letter PDF.

@@ -1,18 +1,40 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { DesignWorkbenchView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"DPI & Print Size"} />;
+const GUIDE = {
+  whatItDoes: "Convert pixel dimensions to physical display density and print inches/cm.",
+  steps: [
+    "Enter width, height, screen diagonal, and print DPI.",
+    "Inspect PPI density, aspect ratio, and print size automatically.",
+    "Adjust Print DPI (300 for photos, 72–150 for posters).",
+  ],
+  tips: [
+    "Retina/HiDPI displays typically sit above 210 PPI.",
+    "300 DPI is standard for crisp photo prints.",
+  ],
+  goodToKnow: "All calculations run instantaneously offline.",
+};
+
+export function Component() {
+  return (
+    <DesignWorkbenchView
+      toolId="dpi-calculator"
+      title="DPI & Print Size"
+      description="Compute screen PPI, aspect ratio, megapixels, and physical print dimensions at any DPI."
+      accepts={undefined}
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "dpi-calculator",
   name: "DPI & Print Size",
   category: "design",
-  description: "DPI & Print Size is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["dpi-calculator", "dpi", "calculator", "design", "dpi & print size"],
-  component: PlannedView,
-};
+  description:
+    "Compute screen PPI, aspect ratio, megapixels, and physical print dimensions at any DPI.",
+  status: "ready",
 
-export default tool;
+  keywords: ["dpi", "ppi", "print size", "resolution", "aspect ratio", "megapixels"],
+  guide: GUIDE,
+  component: Component,
+};

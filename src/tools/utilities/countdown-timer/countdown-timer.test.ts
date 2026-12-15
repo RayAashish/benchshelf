@@ -1,11 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/countdown-timer", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("countdown-timer");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { formatSecondsToDuration } from "../../../core/engines/dateTimeEngine";
+describe("countdown-timer", () => {
+  it("runs local engine logic cleanly", async () => {
+    expect(formatSecondsToDuration(300)).toBe("00:05:00");
   });
 });

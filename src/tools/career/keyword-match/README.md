@@ -1,3 +1,4 @@
-Job Keyword Matcher (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Job Keyword Matcher
+
+Offline resume-to-job keyword comparison.
+Inputs: Resume text and job posting text. Outputs: Match % plus matched and missing skill chips.

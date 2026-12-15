@@ -1,11 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/upc-barcode", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("upc-barcode");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { encodeUpcASvg } from "../../../core/engines/barcodeQrEngine";
+describe("upc-barcode", () => {
+  it("runs local engine logic cleanly", async () => {
+    const res = encodeUpcASvg("03600029145");
+    expect(res.code).toBe("036000291452");
+    expect(res.svg).toContain("<svg");
   });
 });

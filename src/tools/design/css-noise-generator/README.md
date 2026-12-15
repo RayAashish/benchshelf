@@ -1,3 +1,4 @@
-CSS Noise Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSS Noise Generator
+
+Generate a crisp, tiled SVG noise overlay CSS rule for subtle surface texture.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

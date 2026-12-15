@@ -1,3 +1,4 @@
-ROAS Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# ROAS Calculator
+
+Calculate Return on Ad Spend (ROAS multiple and net revenue over spend).
+Inputs: Business metrics. Outputs: Live summary KPI cards and plain-text export.

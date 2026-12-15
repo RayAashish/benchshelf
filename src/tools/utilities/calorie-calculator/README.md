@@ -1,3 +1,4 @@
-Calorie Calculator (TDEE) (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Calorie Calculator (TDEE)
+
+Estimate daily BMR and maintenance calorie targets (TDEE) with the Mifflin-St Jeor equation.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

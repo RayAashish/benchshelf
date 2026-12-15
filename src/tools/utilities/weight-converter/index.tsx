@@ -1,18 +1,38 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { UtilitiesToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Weight Converter"} />;
+const GUIDE = {
+  whatItDoes: "Convert kilograms, grams, milligrams, pounds, and ounces.",
+  steps: [
+    "Enter or adjust your numbers, dates, or units in step 1.",
+    "Review the computed breakdown cards immediately below.",
+    "Click Save result if you want a plain-text copy.",
+  ],
+  tips: [
+    "Update any value to compare options side by side.",
+    "Works smoothly offline with Wi-Fi turned off.",
+  ],
+  goodToKnow:
+    "Uses standard deterministic formulas on your computer; zero external rate feeds or telemetry.",
+};
+
+export function Component() {
+  return (
+    <UtilitiesToolView
+      toolId="weight-converter"
+      title="Weight Converter"
+      description="Convert kilograms, grams, milligrams, pounds, and ounces."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "weight-converter",
   name: "Weight Converter",
   category: "utilities",
-  description: "Weight Converter is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["weight-converter", "weight", "converter", "utilities", "weight converter"],
-  component: PlannedView,
+  description: "Convert kilograms, grams, milligrams, pounds, and ounces.",
+  status: "ready",
+  keywords: ["weight converter", "kg", "pounds", "grams", "ounces"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

@@ -1,3 +1,4 @@
-Youtube Banner Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Youtube Banner Image
+
+Resize channel art to 2560×1440 with safe-center guidance for desktop and mobile.
+Inputs: Local photo. Outputs: Exact-pixel PNG/JPG.

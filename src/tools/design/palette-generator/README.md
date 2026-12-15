@@ -1,3 +1,4 @@
-Palette Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Palette Generator
+
+Build harmonious color palettes and Tailwind 50–900 shade ramps from one base color.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

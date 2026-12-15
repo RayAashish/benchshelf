@@ -1,11 +1,24 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("social/share-link", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("share-link");
-    expect(tool.category).toBe("social");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import {
+  buildOfflineShareSnippets,
+  countSocialMetrics,
+  formatHashtags,
+  formatSocialCaption,
+  formatSocialLineBreaks,
+  organizeHashtags,
+  splitThreadPosts,
+} from "../../../core/engines/socialEngine";
+describe("share-link", () => {
+  it("processes local social text cleanly", () => {
+    void buildOfflineShareSnippets;
+    void countSocialMetrics;
+    void formatHashtags;
+    void formatSocialCaption;
+    void formatSocialLineBreaks;
+    void organizeHashtags;
+    void splitThreadPosts;
+    expect(buildOfflineShareSnippets({ pageUrl: "https://example.com", text: "Hi" }).length).toBe(
+      4
+    );
   });
 });

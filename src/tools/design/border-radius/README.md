@@ -1,3 +1,4 @@
-Border Radius (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Border Radius
+
+Round any card or box corners individually with a live CSS preview.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

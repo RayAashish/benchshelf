@@ -1,18 +1,37 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { BusinessToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Credit Note"} />;
+const GUIDE = {
+  whatItDoes: "Generate a structured credit note locally and save a clean PDF.",
+  steps: [
+    "Fill in document number, dates, and sender/recipient names.",
+    "Add or edit line items and optional discount/tax percentages.",
+    "Click Build printable PDF and save your document.",
+  ],
+  tips: [
+    "Click + Add line for extra rows and × to delete unwanted rows.",
+    "Everything generates directly into PDF with zero remote servers.",
+  ],
+  goodToKnow: "No invoice or customer details leave your computer.",
+};
+
+export function Component() {
+  return (
+    <BusinessToolView
+      toolId="credit-note"
+      title="Credit Note"
+      description="Issue a clear credit note referencing an original invoice and save it as PDF."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "credit-note",
   name: "Credit Note",
   category: "business",
-  description: "Credit Note is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["credit-note", "credit", "note", "business", "credit note"],
-  component: PlannedView,
+  description: "Issue a clear credit note referencing an original invoice and save it as PDF.",
+  status: "ready",
+  keywords: ["credit note", "refund", "credit memo", "accounting"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

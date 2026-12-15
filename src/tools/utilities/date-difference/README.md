@@ -1,3 +1,4 @@
-Date Difference (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Date Difference
+
+Count exact days, weeks, and approximate months between any two calendar dates.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

@@ -1,3 +1,4 @@
-UPC-A Barcode (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# UPC-A Barcode
+
+Generate valid 12-digit UPC-A product barcodes with automatic check digits.
+Inputs: Settings or local image. Outputs: Vector SVG, WAV, decoded text, or live view.

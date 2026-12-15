@@ -1,11 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/random-color", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("random-color");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { generateRandomColors } from "../../../core/engines/utilitiesInteractiveEngine";
+describe("random-color", () => {
+  it("runs local engine logic cleanly", async () => {
+    const cols = generateRandomColors(4);
+    expect(cols.length).toBe(4);
+    expect(cols[0].hex).toMatch(/^#[0-9A-F]{6}$/);
   });
 });

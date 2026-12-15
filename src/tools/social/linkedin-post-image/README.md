@@ -1,3 +1,4 @@
-Linkedin Post Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Linkedin Post Image
+
+Crop photos to LinkedIn 1200×627 wide or 1200×1200 square feed posts.
+Inputs: Local photo. Outputs: Exact-pixel PNG/JPG.

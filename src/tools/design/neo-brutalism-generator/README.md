@@ -1,3 +1,4 @@
-Neo-Brutalism Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Neo-Brutalism Generator
+
+Generate high-contrast neo-brutalist CSS cards with thick borders and hard shadows.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

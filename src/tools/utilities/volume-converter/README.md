@@ -1,3 +1,4 @@
-Volume Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Volume Converter
+
+Convert liters, milliliters, gallons, cups, and fluid ounces.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

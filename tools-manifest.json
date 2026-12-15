@@ -7,80 +7,90 @@
       "slug": "bill-generator",
       "name": "Simple Bill Generator",
       "path": "src/tools/business/bill-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Create a clean itemized bill offline with tax, discounts, and printable PDF export."
     },
     {
       "category": "business",
       "slug": "break-even-calculator",
       "name": "Break-even Calculator",
       "path": "src/tools/business/break-even-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Find how many units you need to sell to cover fixed and variable costs."
     },
     {
       "category": "business",
       "slug": "commission-calculator",
       "name": "Commission Calculator",
       "path": "src/tools/business/commission-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate sales commission payout and total pay including base salary."
     },
     {
       "category": "business",
       "slug": "conversion-rate",
       "name": "Conversion Rate Calculator",
       "path": "src/tools/business/conversion-rate",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compute conversion percentage and average visitors per order or sign-up."
     },
     {
       "category": "business",
       "slug": "cpc-calculator",
       "name": "CPC Calculator",
       "path": "src/tools/business/cpc-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate Cost Per Click (CPC) from your advertising spend and click volume."
     },
     {
       "category": "business",
       "slug": "cpm-calculator",
       "name": "CPM Calculator",
       "path": "src/tools/business/cpm-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate Cost Per Mille (CPM, cost per 1,000 impressions) offline."
     },
     {
       "category": "business",
       "slug": "credit-note",
       "name": "Credit Note",
       "path": "src/tools/business/credit-note",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Issue a clear credit note referencing an original invoice and save it as PDF."
     },
     {
       "category": "business",
       "slug": "ctr-calculator",
       "name": "CTR Calculator",
       "path": "src/tools/business/ctr-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate Click-Through Rate (CTR) percentage from clicks and impressions."
     },
     {
       "category": "business",
       "slug": "discount",
       "name": "Discount Calculator",
       "path": "src/tools/business/discount",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compute sale price, stacked discounts, savings, and optional sales tax."
     },
     {
       "category": "business",
       "slug": "expense-report",
       "name": "Expense Report",
       "path": "src/tools/business/expense-report",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Total itemized travel or project expenses and save a clean PDF summary."
     },
     {
       "category": "business",
@@ -95,104 +105,117 @@
       "slug": "invoice-hours",
       "name": "Timesheet to Invoice",
       "path": "src/tools/business/invoice-hours",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Turn tracked hours and hourly rates into a clean printable invoice PDF."
     },
     {
       "category": "business",
       "slug": "margin",
       "name": "Margin Calculator",
       "path": "src/tools/business/margin",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate gross profit, gross margin percentage, and equivalent markup."
     },
     {
       "category": "business",
       "slug": "markup-calculator",
       "name": "Markup Calculator",
       "path": "src/tools/business/markup-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Set a target markup percentage over cost to find selling price and margin."
     },
     {
       "category": "business",
       "slug": "packing-slip",
       "name": "Packing Slip",
       "path": "src/tools/business/packing-slip",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate a price-free packing slip listing items and quantities for shipments."
     },
     {
       "category": "business",
       "slug": "profit-margin",
       "name": "Profit Margin Calculator",
       "path": "src/tools/business/profit-margin",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compute gross and net profit margin after cost of goods and operating expenses."
     },
     {
       "category": "business",
       "slug": "proforma-invoice",
       "name": "Proforma Invoice",
       "path": "src/tools/business/proforma-invoice",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Prepare a proforma invoice quote with validity date and totals as PDF."
     },
     {
       "category": "business",
       "slug": "purchase-order",
       "name": "Purchase Order Generator",
       "path": "src/tools/business/purchase-order",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Build a numbered purchase order for vendors and save a printable PDF."
     },
     {
       "category": "business",
       "slug": "quote",
       "name": "Quote Generator",
       "path": "src/tools/business/quote",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Write a clear customer price quote with optional discount, tax, and valid-until date."
     },
     {
       "category": "business",
       "slug": "receipt-generator",
       "name": "Receipt Generator",
       "path": "src/tools/business/receipt-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate a clean payment receipt for clients or customers and export PDF."
     },
     {
       "category": "business",
       "slug": "revenue-calculator",
       "name": "Revenue Calculator",
       "path": "src/tools/business/revenue-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Project gross revenue, refunds, net revenue, and annualized run rate."
     },
     {
       "category": "business",
       "slug": "roas-calculator",
       "name": "ROAS Calculator",
       "path": "src/tools/business/roas-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate Return on Ad Spend (ROAS multiple and net revenue over spend)."
     },
     {
       "category": "career",
       "slug": "cover-letter",
       "name": "Cover Letter Layout",
       "path": "src/tools/career/cover-letter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Write a clean cover letter locally with live formatting and PDF export."
     },
     {
       "category": "career",
       "slug": "keyword-match",
       "name": "Job Keyword Matcher",
       "path": "src/tools/career/keyword-match",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compare your resume against a job description to spot matched and missing keywords."
     },
     {
       "category": "career",
@@ -511,8 +534,9 @@
       "slug": "border-radius",
       "name": "Border Radius",
       "path": "src/tools/design/border-radius",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Round any card or box corners individually with a live CSS preview."
     },
     {
       "category": "design",
@@ -527,72 +551,87 @@
       "slug": "contrast-checker",
       "name": "Contrast Checker",
       "path": "src/tools/design/contrast-checker",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Check text and background color contrast against WCAG AA and AAA readability rules."
     },
     {
       "category": "design",
       "slug": "css-blob-generator",
       "name": "CSS Blob Generator",
       "path": "src/tools/design/css-blob-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Create organic SVG blobs and soft CSS shapes you can copy or save as SVG."
     },
     {
       "category": "design",
       "slug": "css-button-generator",
       "name": "CSS Button Generator",
       "path": "src/tools/design/css-button-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Style a clean button with live padding, color, and hover states in ready HTML and CSS."
     },
     {
       "category": "design",
       "slug": "css-noise-generator",
       "name": "CSS Noise Generator",
       "path": "src/tools/design/css-noise-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate a crisp, tiled SVG noise overlay CSS rule for subtle surface texture."
     },
     {
       "category": "design",
       "slug": "css-shadow",
       "name": "CSS Shadow",
       "path": "src/tools/design/css-shadow",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Design soft, crisp box shadows with offset, blur, spread, and inset controls."
     },
     {
       "category": "design",
       "slug": "dpi-calculator",
       "name": "DPI & Print Size",
       "path": "src/tools/design/dpi-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compute screen PPI, aspect ratio, megapixels, and physical print dimensions at any DPI."
     },
     {
       "category": "design",
       "slug": "font-inspector",
       "name": "Font Inspector",
       "path": "src/tools/design/font-inspector",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Inspect TTF, OTF, WOFF, and WOFF2 font files locally for family name, weight, and glyph count.",
+      "accepts": [
+        ".ttf",
+        ".otf",
+        ".woff",
+        ".woff2"
+      ]
     },
     {
       "category": "design",
       "slug": "font-pairing",
       "name": "Font Pairing",
       "path": "src/tools/design/font-pairing",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Preview curated offline heading and body font combinations and copy CSS stacks."
     },
     {
       "category": "design",
       "slug": "glassmorphism-generator",
       "name": "Glassmorphism Generator",
       "path": "src/tools/design/glassmorphism-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Create frosted-glass CSS cards using backdrop-filter blur and translucent borders."
     },
     {
       "category": "design",
@@ -607,88 +646,108 @@
       "slug": "neo-brutalism-generator",
       "name": "Neo-Brutalism Generator",
       "path": "src/tools/design/neo-brutalism-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate high-contrast neo-brutalist CSS cards with thick borders and hard shadows."
     },
     {
       "category": "design",
       "slug": "neumorphism-generator",
       "name": "Neumorphism Generator",
       "path": "src/tools/design/neumorphism-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate matching light and dark soft-UI shadow pairs for any surface color."
     },
     {
       "category": "design",
       "slug": "palette-generator",
       "name": "Palette Generator",
       "path": "src/tools/design/palette-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Build harmonious color palettes and Tailwind 50–900 shade ramps from one base color."
     },
     {
       "category": "design",
       "slug": "responsive-font-calculator",
       "name": "Responsive Font Calculator",
       "path": "src/tools/design/responsive-font-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate fluid CSS clamp() font-size rules that scale smoothly between mobile and desktop."
     },
     {
       "category": "design",
       "slug": "shadow",
       "name": "Shadow Generator",
       "path": "src/tools/design/shadow",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Build layered elevation shadows visually and copy clean CSS rules."
     },
     {
       "category": "design",
       "slug": "spacing-calculator",
       "name": "Spacing Calculator",
       "path": "src/tools/design/spacing-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate consistent 4px or 8px spatial scales as CSS custom properties."
     },
     {
       "category": "design",
       "slug": "svg-inspector",
       "name": "SVG Inspector",
       "path": "src/tools/design/svg-inspector",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Inspect local SVG structure, dimensions, colors, and inline script safety warnings.",
+      "accepts": [
+        ".svg"
+      ]
     },
     {
       "category": "design",
       "slug": "svg-optimizer",
       "name": "SVG Optimizer",
       "path": "src/tools/design/svg-optimizer",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Strip comments, editor metadata, and redundant whitespace to shrink SVG files offline.",
+      "accepts": [
+        ".svg"
+      ]
     },
     {
       "category": "design",
       "slug": "svg-tools",
       "name": "SVG Viewer",
       "path": "src/tools/design/svg-tools",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Preview vector SVGs cleanly and render crisp 1x, 2x, or 4x PNG exports offline.",
+      "accepts": [
+        ".svg"
+      ]
     },
     {
       "category": "design",
       "slug": "text-shadow-generator",
       "name": "Text Shadow Generator",
       "path": "src/tools/design/text-shadow-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Preview CSS text shadows live with offset, blur, opacity, and color controls."
     },
     {
       "category": "design",
       "slug": "type-scale",
       "name": "Type Scale",
       "path": "src/tools/design/type-scale",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate modular heading-to-body typography scales using classic typographic ratios."
     },
     {
       "category": "developer",
@@ -1551,72 +1610,84 @@
       "slug": "batch-rename",
       "name": "Batch Rename",
       "path": "src/tools/files/batch-rename",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Rename many files at once with live preview rules, prefixes, case cleanup, and ZIP export."
     },
     {
       "category": "files",
       "slug": "decrypt-file",
       "name": "Decrypt File",
       "path": "src/tools/files/decrypt-file",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Unlock a .benchshelf-enc file locally using the password you encrypted it with.",
+      "accepts": [
+        ".benchshelf-enc"
+      ]
     },
     {
       "category": "files",
       "slug": "duplicate-files",
       "name": "Duplicate File Finder",
       "path": "src/tools/files/duplicate-files",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Scan multiple files or a folder locally to group exact byte-identical duplicates."
     },
     {
       "category": "files",
       "slug": "encrypt-file",
       "name": "Encrypt File",
       "path": "src/tools/files/encrypt-file",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Lock any file with strong AES-256-GCM encryption and a password on your computer."
     },
     {
       "category": "files",
       "slug": "file-compare",
       "name": "File Compare",
       "path": "src/tools/files/file-compare",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compare two local files byte-for-byte with SHA-256 checksums and text diff preview."
     },
     {
       "category": "files",
       "slug": "file-info",
       "name": "File Inspector",
       "path": "src/tools/files/file-info",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Check exact byte size, detected format, extension match, and SHA-256 checksum locally."
     },
     {
       "category": "files",
       "slug": "file-size-analyzer",
       "name": "File Size Analyzer",
       "path": "src/tools/files/file-size-analyzer",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "See largest files and storage breakdown by file type across a batch or folder."
     },
     {
       "category": "files",
       "slug": "file-type-detector",
       "name": "File Type Detector",
       "path": "src/tools/files/file-type-detector",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Identify the true format of a file from its binary signature even if renamed."
     },
     {
       "category": "files",
       "slug": "folder-inspector",
       "name": "Folder Overview",
       "path": "src/tools/files/folder-inspector",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Summarize file count, extension mix, empty files, and top items inside any folder."
     },
     {
       "category": "files",
@@ -3215,8 +3286,15 @@
       "slug": "exif-viewer",
       "name": "EXIF Viewer",
       "path": "src/tools/security/exif-viewer",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Inspect hidden camera, software, and GPS location tags inside JPEG, PNG, and WebP photos.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "security",
@@ -3231,8 +3309,9 @@
       "slug": "passphrase",
       "name": "Passphrase Generator",
       "path": "src/tools/security/passphrase",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate memorable multi-word diceware passphrases with offline entropy estimates."
     },
     {
       "category": "security",
@@ -3247,24 +3326,27 @@
       "slug": "pin-generator",
       "name": "PIN Generator",
       "path": "src/tools/security/pin-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate random numeric PIN codes while optionally avoiding sequences or repeated digits."
     },
     {
       "category": "security",
       "slug": "random-base64",
       "name": "Random Base64 Key",
       "path": "src/tools/security/random-base64",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate cryptographic random byte keys formatted in standard or URL-safe Base64."
     },
     {
       "category": "security",
       "slug": "random-hex",
       "name": "Random Hex Generator",
       "path": "src/tools/security/random-hex",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate cryptographic hexadecimal keys and tokens for encryption, salts, or IDs."
     },
     {
       "category": "security",
@@ -3279,144 +3361,222 @@
       "slug": "caption-formatter",
       "name": "Caption Formatter",
       "path": "src/tools/social/caption-formatter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Clean trailing spaces and preserve clean paragraph breaks in social captions."
     },
     {
       "category": "social",
       "slug": "hashtag-formatter",
       "name": "Hashtag Formatter",
       "path": "src/tools/social/hashtag-formatter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert topic lists into clean #CamelCase or #lowercase hashtag blocks offline."
     },
     {
       "category": "social",
       "slug": "hashtags",
       "name": "Hashtag Organizer",
       "path": "src/tools/social/hashtags",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Deduplicate and group hashtag lists into short, medium, and descriptive sets."
     },
     {
       "category": "social",
       "slug": "instagram-post-image",
       "name": "Instagram Post Image",
       "path": "src/tools/social/instagram-post-image",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Resize photos cleanly to Instagram square (1080×1080), portrait (4:5), or landscape sizes.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "social",
       "slug": "instagram-story-image",
       "name": "Instagram Story Image",
       "path": "src/tools/social/instagram-story-image",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Fit or fill photos for 1080×1920 Stories and Reels offline.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "social",
       "slug": "line-break-formatter",
       "name": "Line Break Formatter",
       "path": "src/tools/social/line-break-formatter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Keep clean blank paragraph spacing intact when pasting captions into social apps."
     },
     {
       "category": "social",
       "slug": "linkedin-banner-image",
       "name": "Linkedin Banner Image",
       "path": "src/tools/social/linkedin-banner-image",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Resize cover banners cleanly to LinkedIn 1584×396 profile or company sizes.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "social",
       "slug": "linkedin-post-image",
       "name": "Linkedin Post Image",
       "path": "src/tools/social/linkedin-post-image",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Crop photos to LinkedIn 1200×627 wide or 1200×1200 square feed posts.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "social",
       "slug": "profile-picture-maker",
       "name": "Profile Picture Maker",
       "path": "src/tools/social/profile-picture-maker",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Crop any headshot to a crisp circular avatar with an optional colored accent ring.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "social",
       "slug": "share-link",
       "name": "Share Link Generator",
       "path": "src/tools/social/share-link",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Build offline share URLs and HTML links for email, LinkedIn, X, and Reddit."
     },
     {
       "category": "social",
       "slug": "social-count",
       "name": "Social Text Counter",
       "path": "src/tools/social/social-count",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Count characters, words, and hashtags against X, Bluesky, Instagram, YouTube, and LinkedIn limits."
     },
     {
       "category": "social",
       "slug": "social-image-maker",
       "name": "Social Image Maker",
       "path": "src/tools/social/social-image-maker",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Create clean gradient announcement or quote graphics for posts in seconds."
     },
     {
       "category": "social",
       "slug": "social-image-resizer",
       "name": "Social Image Resizer",
       "path": "src/tools/social/social-image-resizer",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Export one photo into all major Instagram, LinkedIn, and YouTube sizes inside one ZIP.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "social",
       "slug": "thread-splitter",
       "name": "Thread Splitter",
       "path": "src/tools/social/thread-splitter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Split long drafts into numbered posts (1/N) cleanly along word boundaries."
     },
     {
       "category": "social",
       "slug": "x-header-image",
       "name": "X Header Image",
       "path": "src/tools/social/x-header-image",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Resize cover banners to 1500×500 for X / Twitter profile headers.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "social",
       "slug": "x-post-image",
       "name": "X Post Image",
       "path": "src/tools/social/x-post-image",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Prepare crisp 1600×900 wide or 1200×1200 square images for X timeline posts.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "social",
       "slug": "youtube-banner-image",
       "name": "Youtube Banner Image",
       "path": "src/tools/social/youtube-banner-image",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Resize channel art to 2560×1440 with safe-center guidance for desktop and mobile.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "social",
       "slug": "youtube-thumbnail-image",
       "name": "Youtube Thumbnail Image",
       "path": "src/tools/social/youtube-thumbnail-image",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Resize and format crisp 1280×720 HD YouTube video thumbnails offline.",
+      "accepts": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp"
+      ]
     },
     {
       "category": "text",
@@ -3831,144 +3991,162 @@
       "slug": "add-days",
       "name": "Add / Subtract Days",
       "path": "src/tools/utilities/add-days",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Add or subtract days, weeks, months, or years from any starting date."
     },
     {
       "category": "utilities",
       "slug": "age-calculator",
       "name": "Age Calculator",
       "path": "src/tools/utilities/age-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Find exact age in years, months, days, total days lived, and next birthday countdown."
     },
     {
       "category": "utilities",
       "slug": "amount-in-words",
       "name": "Amount in Words (Cheque Writer)",
       "path": "src/tools/utilities/amount-in-words",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Write monetary amounts cleanly in words for cheques and formal payment forms."
     },
     {
       "category": "utilities",
       "slug": "area-converter",
       "name": "Area Converter",
       "path": "src/tools/utilities/area-converter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert square meters, square feet, acres, hectares, and square kilometers."
     },
     {
       "category": "utilities",
       "slug": "aspect-ratio",
       "name": "Aspect Ratio Calculator",
       "path": "src/tools/utilities/aspect-ratio",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate screen or photo aspect ratios and corresponding scaled dimensions."
     },
     {
       "category": "utilities",
       "slug": "average-calculator",
       "name": "Average Calculator",
       "path": "src/tools/utilities/average-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Find mean, median, mode, min, max, sum, and range for any list of numbers."
     },
     {
       "category": "utilities",
       "slug": "barcode-generator",
       "name": "Barcode Generator",
       "path": "src/tools/utilities/barcode-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate crisp Code 39 vector barcodes for labels, inventory, and tags."
     },
     {
       "category": "utilities",
       "slug": "bmi-calculator",
       "name": "BMI Calculator",
       "path": "src/tools/utilities/bmi-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate Body Mass Index (BMI) and healthy reference weight bounds from height and weight."
     },
     {
       "category": "utilities",
       "slug": "bytes-converter",
       "name": "Bytes Converter",
       "path": "src/tools/utilities/bytes-converter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert Bytes, KB, MB, GB, and TB clearly using standard 1,024 steps."
     },
     {
       "category": "utilities",
       "slug": "cagr-calculator",
       "name": "CAGR Calculator",
       "path": "src/tools/utilities/cagr-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate Compound Annual Growth Rate (CAGR) over any multi-year span."
     },
     {
       "category": "utilities",
       "slug": "calorie-calculator",
       "name": "Calorie Calculator (TDEE)",
       "path": "src/tools/utilities/calorie-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Estimate daily BMR and maintenance calorie targets (TDEE) with the Mifflin-St Jeor equation."
     },
     {
       "category": "utilities",
       "slug": "compound-interest",
       "name": "Compound Interest",
       "path": "src/tools/utilities/compound-interest",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Project investment growth with customizable compounding frequency."
     },
     {
       "category": "utilities",
       "slug": "countdown-timer",
       "name": "Countdown",
       "path": "src/tools/utilities/countdown-timer",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Run a quiet local countdown timer for cooking, study, or presentations."
     },
     {
       "category": "utilities",
       "slug": "date-difference",
       "name": "Date Difference",
       "path": "src/tools/utilities/date-difference",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Count exact days, weeks, and approximate months between any two calendar dates."
     },
     {
       "category": "utilities",
       "slug": "dice-roller",
       "name": "Dice Roller & Coin Flip",
       "path": "src/tools/utilities/dice-roller",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Roll fair d4, d6, d12, d20, or flip a coin using cryptographic randomness."
     },
     {
       "category": "utilities",
       "slug": "duration-calculator",
       "name": "Duration Calculator",
       "path": "src/tools/utilities/duration-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Add or subtract HH:MM:SS video, audio, or time-log durations cleanly."
     },
     {
       "category": "utilities",
       "slug": "ean-barcode",
       "name": "EAN-13 Barcode",
       "path": "src/tools/utilities/ean-barcode",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Create valid EAN-13 retail barcodes with automatic check-digit calculation."
     },
     {
       "category": "utilities",
       "slug": "electricity-cost-calculator",
       "name": "Electricity Cost Calculator",
       "path": "src/tools/utilities/electricity-cost-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Estimate appliance power usage in kWh and electricity cost per day, month, and year."
     },
     {
       "category": "utilities",
@@ -3983,136 +4161,153 @@
       "slug": "exponent-calculator",
       "name": "Exponent & Root Calculator",
       "path": "src/tools/utilities/exponent-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate arbitrary powers, square roots, and cube roots offline."
     },
     {
       "category": "utilities",
       "slug": "factorial-calculator",
       "name": "Factorial Calculator",
       "path": "src/tools/utilities/factorial-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compute exact whole-number factorials (0! through 500!) without precision loss."
     },
     {
       "category": "utilities",
       "slug": "fraction-calculator",
       "name": "Fraction Calculator",
       "path": "src/tools/utilities/fraction-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Add, subtract, multiply, and divide fractions and reduce results to lowest terms."
     },
     {
       "category": "utilities",
       "slug": "freelance-rate-calculator",
       "name": "Freelance Rate Calculator",
       "path": "src/tools/utilities/freelance-rate-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate sustainable freelance hourly and day rates accounting for overhead and taxes."
     },
     {
       "category": "utilities",
       "slug": "fuel-cost-calculator",
       "name": "Fuel Cost Calculator",
       "path": "src/tools/utilities/fuel-cost-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Estimate trip fuel needed and cost from distance, consumption, and local fuel price."
     },
     {
       "category": "utilities",
       "slug": "gcd-lcm",
       "name": "GCD & LCM Calculator",
       "path": "src/tools/utilities/gcd-lcm",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Find the Greatest Common Divisor (GCD) and Least Common Multiple (LCM) of multiple numbers."
     },
     {
       "category": "utilities",
       "slug": "inflation-calculator",
       "name": "Inflation Calculator",
       "path": "src/tools/utilities/inflation-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Estimate future equivalent costs and purchasing power using your chosen inflation rate."
     },
     {
       "category": "utilities",
       "slug": "iso-8601-formatter",
       "name": "ISO 8601 Formatter",
       "path": "src/tools/utilities/iso-8601-formatter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert dates and timestamps to strict ISO 8601 UTC, RFC 2822, and Unix time."
     },
     {
       "category": "utilities",
       "slug": "length-converter",
       "name": "Length Converter",
       "path": "src/tools/utilities/length-converter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert meters, kilometers, miles, feet, yards, inches, and centimeters."
     },
     {
       "category": "utilities",
       "slug": "loan-calculator",
       "name": "Loan Calculator",
       "path": "src/tools/utilities/loan-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate monthly loan payments, total interest, and total repayment."
     },
     {
       "category": "utilities",
       "slug": "logarithm-calculator",
       "name": "Logarithm Calculator",
       "path": "src/tools/utilities/logarithm-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compute natural log (ln), log base 10, log base 2, and custom-base logarithms."
     },
     {
       "category": "utilities",
       "slug": "metronome",
       "name": "Metronome",
       "path": "src/tools/utilities/metronome",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Keep steady tempo beats visually between 40 and 220 BPM offline."
     },
     {
       "category": "utilities",
       "slug": "modulo-calculator",
       "name": "Modulo Calculator",
       "path": "src/tools/utilities/modulo-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compute exact Euclidean modulo, remainder, and integer quotient."
     },
     {
       "category": "utilities",
       "slug": "mortgage-calculator",
       "name": "Mortgage Calculator",
       "path": "src/tools/utilities/mortgage-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Estimate monthly home loan principal & interest from price and down payment."
     },
     {
       "category": "utilities",
       "slug": "noise-generator",
       "name": "White / Pink / Brown Noise",
       "path": "src/tools/utilities/noise-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate smooth white, pink, or brown background noise as local WAV audio."
     },
     {
       "category": "utilities",
       "slug": "number-to-words",
       "name": "Number to Words",
       "path": "src/tools/utilities/number-to-words",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Spell whole integers clearly in plain English words."
     },
     {
       "category": "utilities",
       "slug": "pace-calculator",
       "name": "Running Pace Calculator",
       "path": "src/tools/utilities/pace-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compute running pace per kilometer and per mile plus half/marathon finish projections."
     },
     {
       "category": "utilities",
@@ -4127,32 +4322,36 @@
       "slug": "percentage-change",
       "name": "Percentage Change",
       "path": "src/tools/utilities/percentage-change",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Find percentage increase or decrease between an original and new value."
     },
     {
       "category": "utilities",
       "slug": "pomodoro-timer",
       "name": "Pomodoro Timer",
       "path": "src/tools/utilities/pomodoro-timer",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Switch cleanly between 25-minute focus blocks and 5-minute rest breaks."
     },
     {
       "category": "utilities",
       "slug": "prime-checker",
       "name": "Prime Number Checker",
       "path": "src/tools/utilities/prime-checker",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Test primality, compute prime factorization, and find the next prime number."
     },
     {
       "category": "utilities",
       "slug": "proportion-calculator",
       "name": "Proportion Calculator",
       "path": "src/tools/utilities/proportion-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Solve missing ratios of the form A / B = C / D accurately."
     },
     {
       "category": "utilities",
@@ -4175,176 +4374,204 @@
       "slug": "qr-scanner",
       "name": "QR Scanner",
       "path": "src/tools/utilities/qr-scanner",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Decode QR code images locally without opening links automatically or uploading photos.",
+      "accepts": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".webp"
+      ]
     },
     {
       "category": "utilities",
       "slug": "quadratic-solver",
       "name": "Quadratic Equation Solver",
       "path": "src/tools/utilities/quadratic-solver",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Solve ax² + bx + c = 0 for real or complex roots along with vertex coordinates."
     },
     {
       "category": "utilities",
       "slug": "random-color",
       "name": "Random Color Generator",
       "path": "src/tools/utilities/random-color",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Roll fresh random hex colors and copy hex codes in one click."
     },
     {
       "category": "utilities",
       "slug": "random-name",
       "name": "Random Name Generator",
       "path": "src/tools/utilities/random-name",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate diverse placeholder names offline for testing forms and mockups."
     },
     {
       "category": "utilities",
       "slug": "random-number",
       "name": "Random Number Generator",
       "path": "src/tools/utilities/random-number",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Pick random whole integers within any range on your computer."
     },
     {
       "category": "utilities",
       "slug": "random-picker",
       "name": "Random Picker",
       "path": "src/tools/utilities/random-picker",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Pick a fair random winner or decision from any list of options."
     },
     {
       "category": "utilities",
       "slug": "ratio-calculator",
       "name": "Ratio Calculator",
       "path": "src/tools/utilities/ratio-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Simplify any A:B ratio and scale it proportionally to a new width."
     },
     {
       "category": "utilities",
       "slug": "relative-time",
       "name": "Relative Time",
       "path": "src/tools/utilities/relative-time",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Describe how far apart two timestamps are in plain words such as 'in 17 days'."
     },
     {
       "category": "utilities",
       "slug": "resolution-calculator",
       "name": "Resolution Calculator",
       "path": "src/tools/utilities/resolution-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Inspect pixel count, megapixels, aspect ratio, and HD/4K tier from width and height."
     },
     {
       "category": "utilities",
       "slug": "roi-calculator",
       "name": "ROI Calculator",
       "path": "src/tools/utilities/roi-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Measure net profit and Return on Investment (ROI) percentage."
     },
     {
       "category": "utilities",
       "slug": "roman-numerals",
       "name": "Roman Numeral Converter",
       "path": "src/tools/utilities/roman-numerals",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert integers (1–3999) to Roman numerals and canonical Roman strings back to numbers."
     },
     {
       "category": "utilities",
       "slug": "rule-of-72",
       "name": "Rule of 72",
       "path": "src/tools/utilities/rule-of-72",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Estimate how many years it takes to double an amount at any interest rate."
     },
     {
       "category": "utilities",
       "slug": "salary-calculator",
       "name": "Hourly ↔ Annual Salary",
       "path": "src/tools/utilities/salary-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert between hourly, daily, weekly, monthly, and annual pay schedules."
     },
     {
       "category": "utilities",
       "slug": "savings-goal",
       "name": "Savings Goal Calculator",
       "path": "src/tools/utilities/savings-goal",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Find how much to set aside each month to reach a savings target on schedule."
     },
     {
       "category": "utilities",
       "slug": "scientific-calculator",
       "name": "Scientific Calculator",
       "path": "src/tools/utilities/scientific-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Evaluate trigonometry, roots, logarithms, and powers with a safe offline parser."
     },
     {
       "category": "utilities",
       "slug": "simple-interest",
       "name": "Simple Interest",
       "path": "src/tools/utilities/simple-interest",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compute simple flat interest and total repayment over time."
     },
     {
       "category": "utilities",
       "slug": "sip-calculator",
       "name": "SIP Calculator",
       "path": "src/tools/utilities/sip-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Estimate systematic monthly investment plan returns offline."
     },
     {
       "category": "utilities",
       "slug": "speed-converter",
       "name": "Speed Converter",
       "path": "src/tools/utilities/speed-converter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert km/h, mph, m/s, and knots cleanly."
     },
     {
       "category": "utilities",
       "slug": "split-bill",
       "name": "Split Bill Calculator",
       "path": "src/tools/utilities/split-bill",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Split a restaurant or group bill evenly with tax and tip included."
     },
     {
       "category": "utilities",
       "slug": "stopwatch",
       "name": "Stopwatch",
       "path": "src/tools/utilities/stopwatch",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Track elapsed time and record split laps cleanly offline."
     },
     {
       "category": "utilities",
       "slug": "temperature-converter",
       "name": "Temperature Converter",
       "path": "src/tools/utilities/temperature-converter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert Celsius, Fahrenheit, and Kelvin instantaneously."
     },
     {
       "category": "utilities",
       "slug": "time-calculator",
       "name": "Time Calculator",
       "path": "src/tools/utilities/time-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Add hours and minutes to a clock time and see any day rollover clearly."
     },
     {
       "category": "utilities",
@@ -4359,32 +4586,36 @@
       "slug": "timezone-converter",
       "name": "Time Zone Converter",
       "path": "src/tools/utilities/timezone-converter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert meeting times offline across world IANA time zones built into your system."
     },
     {
       "category": "utilities",
       "slug": "tip-calculator",
       "name": "Tip Calculator",
       "path": "src/tools/utilities/tip-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate restaurant tips and even per-person splits quickly."
     },
     {
       "category": "utilities",
       "slug": "tone-generator",
       "name": "Tone Generator",
       "path": "src/tools/utilities/tone-generator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Synthesize clean sine, square, or triangle test tones as downloadable WAV audio."
     },
     {
       "category": "utilities",
       "slug": "unit-price",
       "name": "Unit Price Comparison",
       "path": "src/tools/utilities/unit-price",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Compare two package sizes by unit price to see which one costs less per gram, ml, or item."
     },
     {
       "category": "utilities",
@@ -4399,80 +4630,90 @@
       "slug": "upc-barcode",
       "name": "UPC-A Barcode",
       "path": "src/tools/utilities/upc-barcode",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Generate valid 12-digit UPC-A product barcodes with automatic check digits."
     },
     {
       "category": "utilities",
       "slug": "vat-calculator",
       "name": "VAT / GST / Sales Tax",
       "path": "src/tools/utilities/vat-calculator",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Add VAT/GST/sales tax to a net price or extract the pre-tax price from a gross total."
     },
     {
       "category": "utilities",
       "slug": "vcard-qr",
       "name": "Contact QR Code (vCard)",
       "path": "src/tools/utilities/vcard-qr",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Build a scannable vCard contact QR code for business cards and badges."
     },
     {
       "category": "utilities",
       "slug": "volume-converter",
       "name": "Volume Converter",
       "path": "src/tools/utilities/volume-converter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert liters, milliliters, gallons, cups, and fluid ounces."
     },
     {
       "category": "utilities",
       "slug": "week-number",
       "name": "Week Number",
       "path": "src/tools/utilities/week-number",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Look up ISO 8601 week number, day of year, and leap-year status for any date."
     },
     {
       "category": "utilities",
       "slug": "weight-converter",
       "name": "Weight Converter",
       "path": "src/tools/utilities/weight-converter",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Convert kilograms, grams, milligrams, pounds, and ounces."
     },
     {
       "category": "utilities",
       "slug": "weighted-average",
       "name": "Weighted Average",
       "path": "src/tools/utilities/weighted-average",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Calculate a weighted average for grades, ratings, or portfolio weights."
     },
     {
       "category": "utilities",
       "slug": "wifi-qr",
       "name": "Wi-Fi QR Code",
       "path": "src/tools/utilities/wifi-qr",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Create a scannable Wi-Fi QR code so guests can join your network offline."
     },
     {
       "category": "utilities",
       "slug": "working-days",
       "name": "Working Days Calculator",
       "path": "src/tools/utilities/working-days",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "Count business weekdays between two dates while optionally skipping custom holidays."
     },
     {
       "category": "utilities",
       "slug": "world-clock",
       "name": "World Clock",
       "path": "src/tools/utilities/world-clock",
-      "tier": "planned",
-      "sharesEngineWith": null
+      "tier": "ready",
+      "sharesEngineWith": null,
+      "description": "View live local times across major global cities offline using your computer's clock."
     },
     {
       "category": "images",
@@ -4556,5 +4797,5 @@
     }
   ],
   "v2Count": 10,
-  "readyCount": 404
+  "readyCount": 555
 }

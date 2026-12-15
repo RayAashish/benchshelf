@@ -1,24 +1,38 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { UtilitiesToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Temperature Converter"} />;
+const GUIDE = {
+  whatItDoes: "Convert Celsius, Fahrenheit, and Kelvin instantaneously.",
+  steps: [
+    "Enter or adjust your numbers, dates, or units in step 1.",
+    "Review the computed breakdown cards immediately below.",
+    "Click Save result if you want a plain-text copy.",
+  ],
+  tips: [
+    "Update any value to compare options side by side.",
+    "Works smoothly offline with Wi-Fi turned off.",
+  ],
+  goodToKnow:
+    "Uses standard deterministic formulas on your computer; zero external rate feeds or telemetry.",
+};
+
+export function Component() {
+  return (
+    <UtilitiesToolView
+      toolId="temperature-converter"
+      title="Temperature Converter"
+      description="Convert Celsius, Fahrenheit, and Kelvin instantaneously."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "temperature-converter",
   name: "Temperature Converter",
   category: "utilities",
-  description: "Temperature Converter is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: [
-    "temperature-converter",
-    "temperature",
-    "converter",
-    "utilities",
-    "temperature converter",
-  ],
-  component: PlannedView,
+  description: "Convert Celsius, Fahrenheit, and Kelvin instantaneously.",
+  status: "ready",
+  keywords: ["temperature", "celsius", "fahrenheit", "kelvin"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

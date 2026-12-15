@@ -3,6 +3,19 @@
 All notable changes to Benchshelf are documented in this file.
 This project uses [Semantic Versioning](https://semver.org/).
 
+## [0.6.0] - 2026-12-15
+
+### Added
+
+- **Wave E complete (`design` + `files` + `security` + `utilities` + `business` + `social` + `career` — 151 new tools -> `555` primary ready tools across all 13 categories, `0` remaining planned primary tools)**:
+  - **Design (`21` new -> `23` ready)**: `border-radius`, `contrast-checker`, `css-blob-generator`, `css-button-generator`, `css-noise-generator`, `css-shadow`, `shadow`, `text-shadow-generator`, `glassmorphism-generator`, `neumorphism-generator`, `neo-brutalism-generator`, `palette-generator`, `type-scale`, `spacing-calculator`, `responsive-font-calculator`, `dpi-calculator`, local `font-pairing`, binary SFNT `font-inspector`, `svg-inspector`, `svg-optimizer`, and `svg-tools`.
+  - **Files (`9` new -> `11` ready)**: AES-256-GCM `encrypt-file` & `decrypt-file`, `file-info`, magic-byte `file-type-detector`, byte/text `file-compare`, SHA-256 `duplicate-files`, `file-size-analyzer`, `folder-inspector`, and collision-safe `batch-rename` ZIP packager.
+  - **Security (`5` new -> `8` ready)**: Binary JPEG/PNG/WebP `exif-viewer` with GPS privacy warning, diceware `passphrase`, `pin-generator`, `random-base64`, and `random-hex`.
+  - **Utilities (`75` new -> `79` ready)**: Offline `jsqr` `qr-scanner`, `wifi-qr`, `vcard-qr`, vector `ean-barcode`/`upc-barcode`/`barcode-generator`, CSP-safe recursive-descent `scientific-calculator`, 7 unit converters, 18 financial/loan/mortgage/salary/VAT/energy/unit-price calculators, 11 date/working-day/duration/time-zone/live `world-clock` tools (built-in IANA `Intl`), BMI/TDEE/pace calculators, 18 math/fraction/prime/factorial/quadratic/Roman/cheque-words tools, CSPRNG randomizers, timers/stopwatch/metronome, and synthesized WAV tone/noise generators.
+  - **Business (`21` new -> `22` ready)**: Letter PDF `bill-generator`, `credit-note`, `expense-report`, `invoice-hours`, `packing-slip`, `proforma-invoice`, `purchase-order`, `quote`, and `receipt-generator`, plus 12 business & ad calculators (`break-even`, `margin`, `markup`, `profit-margin`, `commission`, `discount`, `revenue`, `roas`, `conversion-rate`, `cpc`, `cpm`, `ctr`).
+  - **Social (`18` new -> `18` ready)**: `instagram-post-image`, `instagram-story-image`, `linkedin-banner-image`, `linkedin-post-image`, `x-header-image`, `x-post-image`, `youtube-banner-image`, `youtube-thumbnail-image`, circular `profile-picture-maker`, multi-size ZIP `social-image-resizer`, gradient `social-image-maker`, `caption-formatter`, `hashtag-formatter`, `hashtags`, `line-break-formatter`, `thread-splitter`, `social-count`, and offline `share-link` builder.
+  - **Career (`2` new -> `3` ready)**: `cover-letter` (PDF export) and offline ATS `keyword-match`.
+
 ## [0.5.0] - 2026-12-15
 
 ### Added

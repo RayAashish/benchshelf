@@ -1,18 +1,35 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { UtilitiesInteractiveView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"EAN-13 Barcode"} />;
+const GUIDE = {
+  whatItDoes: "Create valid EAN-13 retail barcodes with automatic check-digit calculation.",
+  steps: [
+    "Enter or adjust your inputs in step 1.",
+    "Review the live preview or run the action.",
+    "Copy or save your result locally.",
+  ],
+  tips: ["Everything works with Wi-Fi turned off.", "Original files remain untouched."],
+  goodToKnow: "All generation, decoding, timers, and randomness execute strictly on your computer.",
+};
+
+export function Component() {
+  return (
+    <UtilitiesInteractiveView
+      toolId="ean-barcode"
+      title="EAN-13 Barcode"
+      description="Create valid EAN-13 retail barcodes with automatic check-digit calculation."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "ean-barcode",
   name: "EAN-13 Barcode",
   category: "utilities",
-  description: "EAN-13 Barcode is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["ean-barcode", "ean", "barcode", "utilities", "ean-13 barcode"],
-  component: PlannedView,
-};
+  description: "Create valid EAN-13 retail barcodes with automatic check-digit calculation.",
+  status: "ready",
 
-export default tool;
+  keywords: ["ean13", "ean barcode", "retail barcode", "isbn"],
+  guide: GUIDE,
+  component: Component,
+};

@@ -1,3 +1,4 @@
-Responsive Font Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Responsive Font Calculator
+
+Generate fluid CSS clamp() font-size rules that scale smoothly between mobile and desktop.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

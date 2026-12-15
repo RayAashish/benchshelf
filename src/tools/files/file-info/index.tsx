@@ -1,18 +1,40 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { FilesToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"File Inspector"} />;
+const GUIDE = {
+  whatItDoes: "Inspect any file's real format, byte size, and SHA-256 fingerprint.",
+  steps: [
+    "Drop or pick any file.",
+    "Click Analyze to compute format signature and SHA-256 hash.",
+    "Save the report if needed.",
+  ],
+  tips: [
+    "Great for verifying downloads against published SHA-256 checksums.",
+    "Spots renamed files whose extension disagrees with file content.",
+  ],
+  goodToKnow: "Reads file bytes locally with zero upload.",
+};
+
+export function Component() {
+  return (
+    <FilesToolView
+      toolId="file-info"
+      title="File Inspector"
+      description="Check exact byte size, detected format, extension match, and SHA-256 checksum locally."
+      accepts={[]}
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "file-info",
   name: "File Inspector",
   category: "files",
-  description: "File Inspector is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["file-info", "file", "info", "files", "file inspector"],
-  component: PlannedView,
-};
+  description:
+    "Check exact byte size, detected format, extension match, and SHA-256 checksum locally.",
+  status: "ready",
 
-export default tool;
+  keywords: ["file info", "file properties", "sha256", "size", "magic bytes", "inspector"],
+  guide: GUIDE,
+  component: Component,
+};

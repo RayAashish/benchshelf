@@ -1,25 +1,39 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { DesignWorkbenchView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Text Shadow Generator"} />;
+const GUIDE = {
+  whatItDoes: "Tune crisp or soft text-shadow declarations visually.",
+  steps: [
+    "Adjust X/Y offset, blur radius, and shadow opacity.",
+    "Pick the shadow color.",
+    "Copy or save the text-shadow CSS line.",
+  ],
+  tips: [
+    "A 1px vertical dark shadow with low opacity subtly sharpens white text on photos.",
+    "Avoid large blur behind body paragraphs to protect legibility.",
+  ],
+  goodToKnow: "Live CSS preview runs locally.",
+};
+
+export function Component() {
+  return (
+    <DesignWorkbenchView
+      toolId="text-shadow-generator"
+      title="Text Shadow Generator"
+      description="Preview CSS text shadows live with offset, blur, opacity, and color controls."
+      accepts={undefined}
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "text-shadow-generator",
   name: "Text Shadow Generator",
   category: "design",
-  description: "Text Shadow Generator is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: [
-    "text-shadow-generator",
-    "text",
-    "shadow",
-    "generator",
-    "design",
-    "text shadow generator",
-  ],
-  component: PlannedView,
-};
+  description: "Preview CSS text shadows live with offset, blur, opacity, and color controls.",
+  status: "ready",
 
-export default tool;
+  keywords: ["text shadow", "css text shadow", "headline effect", "typography"],
+  guide: GUIDE,
+  component: Component,
+};

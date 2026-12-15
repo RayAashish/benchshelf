@@ -1,3 +1,4 @@
-Cover Letter Layout (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Cover Letter Layout
+
+Write and format a clean cover letter locally.
+Inputs: Contact, role, paragraphs. Outputs: Live formatted text and Letter PDF.

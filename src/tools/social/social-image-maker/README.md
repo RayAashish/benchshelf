@@ -1,3 +1,4 @@
-Social Image Maker (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Social Image Maker
+
+Create clean gradient announcement or quote graphics for posts in seconds.
+Inputs: Headline and colors. Outputs: Exact-pixel PNG/JPG.

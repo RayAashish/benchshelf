@@ -1,3 +1,4 @@
-Random Base64 Key (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Random Base64 Key
+
+Generate cryptographic random byte keys formatted in standard or URL-safe Base64.
+Inputs: Strength and formatting options. Outputs: Generated secure tokens.

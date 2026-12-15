@@ -1,3 +1,4 @@
-VAT / GST / Sales Tax (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# VAT / GST / Sales Tax
+
+Add VAT/GST/sales tax to a net price or extract the pre-tax price from a gross total.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

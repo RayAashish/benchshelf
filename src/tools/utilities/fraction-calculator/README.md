@@ -1,3 +1,4 @@
-Fraction Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Fraction Calculator
+
+Add, subtract, multiply, and divide fractions and reduce results to lowest terms.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

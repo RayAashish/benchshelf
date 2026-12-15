@@ -1,3 +1,4 @@
-Linkedin Banner Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Linkedin Banner Image
+
+Resize cover banners cleanly to LinkedIn 1584×396 profile or company sizes.
+Inputs: Local photo. Outputs: Exact-pixel PNG/JPG.

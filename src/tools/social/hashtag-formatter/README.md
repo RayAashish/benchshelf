@@ -1,3 +1,4 @@
-Hashtag Formatter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Hashtag Formatter
+
+Convert topic lists into clean #CamelCase or #lowercase hashtag blocks offline.
+Inputs: Post draft or link text. Outputs: Formatted copy, split posts, or character limits.

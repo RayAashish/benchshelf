@@ -159,6 +159,18 @@ const SEARCH_CASES: SearchCase[] = [
   { query: "html to markdown", expectedTop3: ["html-to-markdown"] },
   { query: "extract emails from logs", expectedTop3: ["extract-emails"] },
   { query: "standard deviation calculator", expectedTop3: ["standard-deviation"] },
+  { query: "check text contrast wcag", expectedTop3: ["contrast-checker"] },
+  { query: "frosted glass css", expectedTop3: ["glassmorphism-generator"] },
+  { query: "lock file with password", expectedTop3: ["encrypt-file"] },
+  { query: "rename many files at once", expectedTop3: ["batch-rename"] },
+  { query: "find duplicate files in folder", expectedTop3: ["duplicate-files"] },
+  { query: "share wifi qr code", expectedTop3: ["wifi-qr"] },
+  { query: "read qr code from png", expectedTop3: ["qr-scanner"] },
+  { query: "dice roller or coin flip", expectedTop3: ["dice-roller"] },
+  { query: "compound interest calculator", expectedTop3: ["compound-interest"] },
+  { query: "split twitter thread", expectedTop3: ["thread-splitter"] },
+  { query: "write cover letter pdf", expectedTop3: ["cover-letter"] },
+  { query: "ats resume keyword match", expectedTop3: ["keyword-match"] },
 ];
 
 describe("search engine & synonym map", () => {

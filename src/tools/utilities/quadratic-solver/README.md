@@ -1,3 +1,4 @@
-Quadratic Equation Solver (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Quadratic Equation Solver
+
+Solve ax² + bx + c = 0 for real or complex roots along with vertex coordinates.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

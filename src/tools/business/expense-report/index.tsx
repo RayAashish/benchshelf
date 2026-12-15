@@ -1,18 +1,37 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { BusinessToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Expense Report"} />;
+const GUIDE = {
+  whatItDoes: "Generate a structured expense report locally and save a clean PDF.",
+  steps: [
+    "Fill in document number, dates, and sender/recipient names.",
+    "Add or edit line items and optional discount/tax percentages.",
+    "Click Build printable PDF and save your document.",
+  ],
+  tips: [
+    "Click + Add line for extra rows and × to delete unwanted rows.",
+    "Everything generates directly into PDF with zero remote servers.",
+  ],
+  goodToKnow: "No invoice or customer details leave your computer.",
+};
+
+export function Component() {
+  return (
+    <BusinessToolView
+      toolId="expense-report"
+      title="Expense Report"
+      description="Total itemized travel or project expenses and save a clean PDF summary."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "expense-report",
   name: "Expense Report",
   category: "business",
-  description: "Expense Report is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["expense-report", "expense", "report", "business", "expense report"],
-  component: PlannedView,
+  description: "Total itemized travel or project expenses and save a clean PDF summary.",
+  status: "ready",
+  keywords: ["expense report", "reimbursement", "expenses", "receipts"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

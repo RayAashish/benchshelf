@@ -1,11 +1,15 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("design/responsive-font-calculator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("responsive-font-calculator");
-    expect(tool.category).toBe("design");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { calculateResponsiveFontClamp } from "../../../core/engines/designEngine";
+describe("responsive-font-calculator", () => {
+  it("computes accurate clamp(minRem, intercept + vw, maxRem)", () => {
+    const res = calculateResponsiveFontClamp({
+      minFontPx: 16,
+      maxFontPx: 32,
+      minViewportPx: 400,
+      maxViewportPx: 1200,
+    });
+    expect(res.css).toContain("clamp(1rem,");
+    expect(res.css).toContain(", 2rem)");
+    expect(res.slopeVw).toBe(2);
   });
 });

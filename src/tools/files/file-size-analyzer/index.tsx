@@ -1,18 +1,39 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { FilesToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"File Size Analyzer"} />;
+const GUIDE = {
+  whatItDoes: "Quickly find what is taking up space in a folder or batch of files.",
+  steps: [
+    "Drop files or choose a local folder.",
+    "Click Analyze to sort largest files and extension percentages.",
+    "Export the breakdown report.",
+  ],
+  tips: [
+    "Great for trimming email attachments or archive folders.",
+    "Highlights 0-byte empty files automatically.",
+  ],
+  goodToKnow: "Nothing leaves your computer.",
+};
+
+export function Component() {
+  return (
+    <FilesToolView
+      toolId="file-size-analyzer"
+      title="File Size Analyzer"
+      description="See largest files and storage breakdown by file type across a batch or folder."
+      accepts={[]}
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "file-size-analyzer",
   name: "File Size Analyzer",
   category: "files",
-  description: "File Size Analyzer is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["file-size-analyzer", "file", "size", "analyzer", "files", "file size analyzer"],
-  component: PlannedView,
-};
+  description: "See largest files and storage breakdown by file type across a batch or folder.",
+  status: "ready",
 
-export default tool;
+  keywords: ["file size", "disk usage", "folder size", "largest files", "extension breakdown"],
+  guide: GUIDE,
+  component: Component,
+};

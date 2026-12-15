@@ -1,3 +1,4 @@
-Random Picker (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Random Picker
+
+Pick a fair random winner or decision from any list of options.
+Inputs: Settings or local image. Outputs: Vector SVG, WAV, decoded text, or live view.

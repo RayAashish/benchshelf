@@ -1,3 +1,4 @@
-File Size Analyzer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# File Size Analyzer
+
+See largest files and storage breakdown by file type across a batch or folder.
+Inputs: One or more local files. Outputs: Processed file, ZIP, or local report.

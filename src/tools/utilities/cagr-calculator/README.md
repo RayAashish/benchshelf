@@ -1,3 +1,4 @@
-CAGR Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CAGR Calculator
+
+Calculate Compound Annual Growth Rate (CAGR) over any multi-year span.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

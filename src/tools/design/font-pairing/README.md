@@ -1,3 +1,4 @@
-Font Pairing (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Font Pairing
+
+Preview curated offline heading and body font combinations and copy CSS stacks.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

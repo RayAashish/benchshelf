@@ -1,3 +1,4 @@
-X Post Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# X Post Image
+
+Prepare crisp 1600×900 wide or 1200×1200 square images for X timeline posts.
+Inputs: Local photo. Outputs: Exact-pixel PNG/JPG.

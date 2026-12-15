@@ -1,3 +1,4 @@
-EAN-13 Barcode (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# EAN-13 Barcode
+
+Create valid EAN-13 retail barcodes with automatic check-digit calculation.
+Inputs: Settings or local image. Outputs: Vector SVG, WAV, decoded text, or live view.

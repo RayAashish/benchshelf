@@ -1,3 +1,4 @@
-Random Hex Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Random Hex Generator
+
+Generate cryptographic hexadecimal keys and tokens for encryption, salts, or IDs.
+Inputs: Strength and formatting options. Outputs: Generated secure tokens.

@@ -1,3 +1,4 @@
-Timesheet to Invoice (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Timesheet to Invoice
+
+Turn tracked hours and hourly rates into a clean printable invoice PDF.
+Inputs: Document metadata and line items. Outputs: Plain-text copy and Letter PDF.
