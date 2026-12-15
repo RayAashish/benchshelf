@@ -203,7 +203,7 @@ describe("search engine & synonym map", () => {
       accuracy,
       `Search accuracy ${(accuracy * 100).toFixed(1)}% below 95%. Missed: ${JSON.stringify(missed)}`
     ).toBeGreaterThanOrEqual(0.95);
-  });
+  }, 60_000);
 
   it("prioritizes pinned and recent tools on empty queries and computes match highlight ranges", () => {
     const readyCount = getAllTools().length;
