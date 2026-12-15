@@ -1,3 +1,3 @@
-Delete PDF Pages (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Delete PDF Pages removes chosen page numbers or ranges cleanly offline.
+Inputs: PDF document and comma-separated pages/ranges.
+Outputs: Trimmed PDF document.

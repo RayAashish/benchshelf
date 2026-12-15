@@ -4,7 +4,7 @@ import { createZipArchive } from "./zipEngine";
 
 let workerConfigured = false;
 
-async function getPdfJs() {
+export async function getPdfJs() {
   if (typeof window !== "undefined") {
     const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
     if (!workerConfigured) {
@@ -17,7 +17,7 @@ async function getPdfJs() {
   return import("pdfjs-dist/legacy/build/pdf.mjs");
 }
 
-function assertPdfBytes(bytes: Uint8Array): void {
+export function assertPdfBytes(bytes: Uint8Array): void {
   if (bytes.byteLength === 0) {
     throw new Error("That file is empty.");
   }
@@ -281,7 +281,7 @@ export async function extractPdfText(
 
 export async function renderPdfToImages(
   bytes: Uint8Array,
-  format: "png" | "jpg",
+  format: "png" | "jpg" | "webp",
   scale = 1.5
 ): Promise<{
   outputBytes: Uint8Array;
@@ -302,7 +302,7 @@ export async function renderPdfToImages(
     useWorkerFetch: false,
   }).promise;
 
-  const mime = format === "jpg" ? "image/jpeg" : "image/png";
+  const mime = format === "jpg" ? "image/jpeg" : format === "webp" ? "image/webp" : "image/png";
   const rendered: Array<{ name: string; bytes: Uint8Array }> = [];
   let previewDataUrl: string | undefined;
 

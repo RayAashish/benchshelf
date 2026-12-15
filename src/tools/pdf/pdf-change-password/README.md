@@ -1,3 +1,3 @@
-PDF Change Password (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Change Password rotates an existing PDF password under AES-256 locally via qpdf.
+Inputs: PDF, current password, new password.
+Outputs: Re-encrypted PDF.

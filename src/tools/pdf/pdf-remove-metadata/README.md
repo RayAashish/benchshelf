@@ -1,3 +1,3 @@
-PDF Remove Metadata (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Remove Metadata strips Title, Author, Keywords, and software tags from PDFs.
+Inputs: PDF document.
+Outputs: Clean metadata-free PDF.

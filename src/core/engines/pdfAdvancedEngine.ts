@@ -1,4 +1,4 @@
-import { PDFDocument, StandardFonts, degrees, rgb } from "pdf-lib";
+import { PDFDocument, PDFName, StandardFonts, degrees, rgb } from "pdf-lib";
 import { isTauri } from "../runtime/env";
 import { assertPdfBytes, getPdfJs, loadPdfDocument, parsePageRanges } from "./pdfEngine";
 
@@ -263,6 +263,14 @@ export async function interleaveTwoPdfs(
   };
 }
 
+function ensureEmbeddableContents(doc: PDFDocument): void {
+  for (const p of doc.getPages()) {
+    if (!p.node.get(PDFName.of("Contents"))) {
+      p.drawRectangle({ x: 0, y: 0, width: 0.01, height: 0.01, opacity: 0 });
+    }
+  }
+}
+
 export async function cropOrResizePdfPages(
   bytes: Uint8Array,
   options:
@@ -299,6 +307,7 @@ export async function cropOrResizePdfPages(
     };
   }
 
+  ensureEmbeddableContents(doc);
   const out = await PDFDocument.create();
   out.setProducer("Benchshelf");
   const embeddedPages = await out.embedPdf(doc, doc.getPageIndices());
@@ -336,6 +345,7 @@ export async function arrangePdfNUp(
   perSheet: 2 | 4 | 6 = 2
 ): Promise<{ bytes: Uint8Array; pageCount: number }> {
   const doc = await loadPdfDocument(bytes);
+  ensureEmbeddableContents(doc);
   const out = await PDFDocument.create();
   out.setProducer("Benchshelf");
   const embedded = await out.embedPdf(doc, doc.getPageIndices());
@@ -388,6 +398,7 @@ export async function createPdfBooklet(
   bytes: Uint8Array
 ): Promise<{ bytes: Uint8Array; pageCount: number }> {
   const doc = await loadPdfDocument(bytes);
+  ensureEmbeddableContents(doc);
   const out = await PDFDocument.create();
   out.setProducer("Benchshelf");
   const embedded = await out.embedPdf(doc, doc.getPageIndices());

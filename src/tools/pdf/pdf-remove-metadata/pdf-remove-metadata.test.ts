@@ -1,11 +1,23 @@
+import { PDFDocument } from "pdf-lib";
 import { describe, expect, it } from "vitest";
+import { stripPdfMetadata } from "../../../core/engines/pdfAdvancedEngine";
 import { tool } from "./index";
 
-describe("pdf/pdf-remove-metadata", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("pdf-remove-metadata");
-    expect(tool.category).toBe("pdf");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("PDF Remove Metadata", () => {
+  it("strips author, title, and software creator fields cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const doc = await PDFDocument.create();
+    doc.addPage([200, 200]);
+    doc.setAuthor("Alice");
+    doc.setTitle("Secret Plan");
+    const out = await stripPdfMetadata(new Uint8Array(await doc.save()));
+    const reloaded = await PDFDocument.load(out.bytes);
+    expect(reloaded.getAuthor() || "").toBe("");
+    expect(reloaded.getTitle() || "").toBe("");
+  });
+
+  it("rejects empty files cleanly", async () => {
+    await expect(stripPdfMetadata(new Uint8Array([]))).rejects.toThrow();
   });
 });

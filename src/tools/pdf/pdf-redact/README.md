@@ -1,3 +1,3 @@
-Redact PDF (secure) (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Redact PDF permanently covers sensitive areas and flattens pages to destroy hidden text.
+Inputs: PDF document and blackout rectangle coordinates.
+Outputs: Redacted static PDF.

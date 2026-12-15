@@ -1,3 +1,3 @@
-PDF Viewer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Viewer displays local PDF files safely offline with page controls and zoom.
+Inputs: PDF document.
+Outputs: Offline rendered pages.

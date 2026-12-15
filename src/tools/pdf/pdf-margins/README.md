@@ -1,3 +1,3 @@
-PDF Margins (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Margins adds extra clean padding around every PDF page locally.
+Inputs: PDF document and margin size in mm.
+Outputs: Expanded PDF document.

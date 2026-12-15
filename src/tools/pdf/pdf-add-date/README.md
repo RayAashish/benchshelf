@@ -1,3 +1,3 @@
-PDF Add Date (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Add Date stamps a date string in the top-right margin across PDF pages.
+Inputs: PDF document and date string.
+Outputs: Dated PDF document.

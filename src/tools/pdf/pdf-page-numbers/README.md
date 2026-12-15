@@ -1,3 +1,3 @@
-PDF Page Numbers (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Page Numbers stamps page numbers onto bottom margins across PDF pages.
+Inputs: PDF document.
+Outputs: Page-numbered PDF document.

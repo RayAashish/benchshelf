@@ -1,3 +1,3 @@
-PDF Reorder (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Reorder arranges PDF pages into any custom order via page lists or ranges.
+Inputs: PDF document and desired sequence.
+Outputs: Reordered PDF document.

@@ -1,3 +1,3 @@
-PDF Fonts (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Fonts extracts referenced `/BaseFont` PostScript font names offline.
+Inputs: PDF document.
+Outputs: Font list and JSON summary.

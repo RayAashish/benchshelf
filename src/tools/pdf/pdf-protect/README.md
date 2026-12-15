@@ -1,3 +1,3 @@
-PDF Protect (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Protect encrypts PDF documents with AES-256 passwords offline via bundled qpdf.
+Inputs: PDF document and password.
+Outputs: Password-protected PDF.

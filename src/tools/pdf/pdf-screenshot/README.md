@@ -1,3 +1,3 @@
-PDF Screenshot (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Screenshot captures any chosen single PDF page as a high-DPI PNG offline.
+Inputs: PDF document, page number, and resolution scale.
+Outputs: Crisp PNG screenshot.

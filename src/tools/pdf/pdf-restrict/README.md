@@ -1,3 +1,3 @@
-PDF Restrict (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Restrict configures print, edit, and copy permissions on PDFs via bundled qpdf.
+Inputs: PDF document, owner password, permission flags.
+Outputs: Restricted PDF.

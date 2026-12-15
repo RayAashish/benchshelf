@@ -1,3 +1,3 @@
-PDF Editor (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+PDF Editor chains page deletion, rotation, annotations, watermarks, and metadata cleanup.
+Inputs: PDF document and edit options.
+Outputs: Edited PDF document.
