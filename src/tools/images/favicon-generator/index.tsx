@@ -99,6 +99,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".png", ".jpg", ".jpeg", ".webp"],
   keywords: ["favicon", "ico", "icon", "apple-touch-icon", "webmanifest", "website"],
+  guide: {
+    whatItDoes:
+      "Generates a complete favicon pack (.ico, 16–512 px PNGs, Apple Touch icon, and webmanifest) in a ZIP.",
+    steps: [
+      "Drop a square logo or PNG icon in step 1.",
+      "Press Generate favicon pack.",
+      "Save the ready-to-upload favicons.zip bundle.",
+    ],
+    tips: ["Start with at least a 512 × 512 px PNG so small 16 px icons scale cleanly."],
+    goodToKnow: "Produces multi-size .ico plus mobile icons without uploading logos online.",
+  },
+
   component: FaviconGeneratorView,
 };
 

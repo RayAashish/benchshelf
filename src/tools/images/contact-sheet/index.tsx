@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "contact-sheet",
   name: "Contact Sheet",
   category: "images",
-  description: "Contact Sheet is planned for a future release of Toolbox.",
+  description: "Contact Sheet is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["contact-sheet", "contact", "sheet", "images", "contact sheet"],
   component: PlannedView,

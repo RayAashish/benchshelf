@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "regex-escape",
   name: "Regex Escape",
   category: "developer",
-  description: "Regex Escape is planned for a future release of Toolbox.",
+  description: "Regex Escape is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["regex-escape", "regex", "escape", "developer", "regex escape"],
   component: PlannedView,

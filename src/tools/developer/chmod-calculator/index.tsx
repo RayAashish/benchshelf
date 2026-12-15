@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "chmod-calculator",
   name: "chmod Calculator",
   category: "developer",
-  description: "chmod Calculator is planned for a future release of Toolbox.",
+  description: "chmod Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["chmod-calculator", "chmod", "calculator", "developer", "chmod calculator"],
   component: PlannedView,

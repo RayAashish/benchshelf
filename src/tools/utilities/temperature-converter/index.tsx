@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "temperature-converter",
   name: "Temperature Converter",
   category: "utilities",
-  description: "Temperature Converter is planned for a future release of Toolbox.",
+  description: "Temperature Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "temperature-converter",

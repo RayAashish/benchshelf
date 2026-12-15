@@ -9,8 +9,9 @@ export const tool: Tool = {
   id: "remove-duplicate-lines",
   name: "Remove Duplicate Lines (Text)",
   category: "text",
-  description: "Remove Duplicate Lines (Text) is planned for a future release of Toolbox.",
+  description: "Remove Duplicate Lines (Text) is planned for a future release of Benchshelf.",
   status: "planned",
+  aliasOf: "unique-lines",
   keywords: [
     "remove-duplicate-lines",
     "remove",

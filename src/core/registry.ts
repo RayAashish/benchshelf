@@ -1,4 +1,5 @@
 import type { Category, Tool } from "./types";
+import { rankTools, type SearchMatch, type SearchRankContext } from "./search/searchEngine";
 
 interface ToolModule {
   tool?: Tool;
@@ -7,11 +8,35 @@ interface ToolModule {
 
 const rawModules = import.meta.glob<ToolModule>("../tools/*/*/index.tsx", { eager: true });
 
-const discoveredTools: Tool[] = Object.entries(rawModules)
+const allRawTools: Tool[] = Object.entries(rawModules)
   .filter(([path]) => !path.includes("/_template/"))
   .map(([, mod]) => mod.tool ?? mod.default)
   .filter((item): item is Tool => Boolean(item && item.id && item.category))
   .sort((a, b) => a.name.localeCompare(b.name));
+
+// Merge alias entries (sharesEngineWith / aliasOf) onto their primary tool's search aliases & keywords
+const aliasTargets = new Map<string, string>();
+const extraAliasesByPrimary = new Map<string, Set<string>>();
+
+for (const entry of allRawTools) {
+  if (entry.aliasOf) {
+    aliasTargets.set(entry.id, entry.aliasOf);
+    const set = extraAliasesByPrimary.get(entry.aliasOf) ?? new Set<string>();
+    set.add(entry.name);
+    set.add(entry.id.replace(/-/g, " "));
+    for (const kw of entry.keywords) set.add(kw);
+    extraAliasesByPrimary.set(entry.aliasOf, set);
+  }
+}
+
+const discoveredTools: Tool[] = allRawTools.map((entry) => {
+  const mergedAliases = extraAliasesByPrimary.get(entry.id);
+  if (!mergedAliases) return entry;
+  return {
+    ...entry,
+    aliases: Array.from(new Set([...(entry.aliases ?? []), ...mergedAliases])),
+  };
+});
 
 export interface RegistryOptions {
   includePlanned?: boolean;
@@ -34,17 +59,29 @@ export function shouldShowPlannedFromLocation(): boolean {
   return false;
 }
 
+/**
+ * Returns distinct visible tools. Aliases (`aliasOf`) and `excluded` tools are never listed or counted twice.
+ */
 export function getAllTools(options: RegistryOptions = {}): Tool[] {
   const includePlanned = options.includePlanned ?? false;
-  return discoveredTools.filter((tool) => includePlanned || tool.status === "ready");
+  return discoveredTools.filter(
+    (tool) =>
+      !tool.aliasOf && tool.status !== "excluded" && (includePlanned || tool.status === "ready")
+  );
 }
 
 export function getAllDiscoveredToolsIncludingPlanned(): Tool[] {
   return discoveredTools;
 }
 
+/** Resolves an alias ID (e.g. `qr-generator` -> `qr`) if present, otherwise returns `id`. */
+export function resolvePrimaryToolId(id: string): string {
+  return aliasTargets.get(id) ?? id;
+}
+
 export function getToolById(id: string, options: RegistryOptions = {}): Tool | undefined {
-  return getAllTools(options).find((tool) => tool.id === id);
+  const resolved = resolvePrimaryToolId(id);
+  return getAllTools(options).find((tool) => tool.id === resolved);
 }
 
 export function getToolsByCategory(category: Category, options: RegistryOptions = {}): Tool[] {
@@ -89,40 +126,32 @@ export function getToolsForExtension(ext: string, options: RegistryOptions = {})
   return [...exact, ...wildcard];
 }
 
-export function searchTools(query: string, options: RegistryOptions = {}): Tool[] {
-  const q = query.trim().toLowerCase();
+export function searchToolsWithMatches(
+  query: string,
+  options: RegistryOptions & SearchRankContext = {}
+): SearchMatch[] {
   const tools = getAllTools(options);
-  if (!q) return tools;
+  return rankTools(tools, query, options);
+}
 
-  const terms = q.split(/\s+/).filter(Boolean);
+export function searchTools(
+  query: string,
+  options: RegistryOptions & SearchRankContext = {}
+): Tool[] {
+  return searchToolsWithMatches(query, options).map((m) => m.tool);
+}
 
-  return tools
-    .map((tool) => {
-      const name = tool.name.toLowerCase();
-      const id = tool.id.toLowerCase();
-      const desc = tool.description.toLowerCase();
-      const cat = tool.category.toLowerCase();
-      const keywords = tool.keywords.map((k) => k.toLowerCase());
-
-      const matchesAll = terms.every(
-        (term) =>
-          name.includes(term) ||
-          id.includes(term) ||
-          desc.includes(term) ||
-          cat.includes(term) ||
-          keywords.some((k) => k.includes(term))
-      );
-
-      if (!matchesAll) return null;
-
-      let score = 0;
-      if (name === q || id === q) score += 100;
-      if (name.startsWith(q)) score += 50;
-      if (name.includes(q)) score += 25;
-      if (keywords.some((k) => k === q)) score += 20;
-      return { tool, score };
-    })
-    .filter((entry): entry is { tool: Tool; score: number } => entry !== null)
-    .sort((a, b) => b.score - a.score || a.tool.name.localeCompare(b.tool.name))
-    .map((entry) => entry.tool);
+export function getDefaultSuggestedTools(count = 3): Tool[] {
+  const preferred = ["image-compress", "pdf-merge", "image-resize-exact", "json-formatter"];
+  const all = getAllTools();
+  const picked: Tool[] = [];
+  for (const id of preferred) {
+    const found = all.find((t) => t.id === id);
+    if (found) picked.push(found);
+  }
+  for (const tool of all) {
+    if (picked.length >= count) break;
+    if (!picked.some((p) => p.id === tool.id)) picked.push(tool);
+  }
+  return picked.slice(0, count);
 }

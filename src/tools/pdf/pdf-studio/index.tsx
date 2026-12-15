@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-studio",
   name: "PDF Studio",
   category: "pdf",
-  description: "PDF Studio is planned for a future release of Toolbox.",
+  description: "PDF Studio is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-studio", "pdf", "studio", "pdf studio"],
   component: PlannedView,

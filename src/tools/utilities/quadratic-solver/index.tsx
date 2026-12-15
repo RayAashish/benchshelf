@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "quadratic-solver",
   name: "Quadratic Equation Solver",
   category: "utilities",
-  description: "Quadratic Equation Solver is planned for a future release of Toolbox.",
+  description: "Quadratic Equation Solver is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["quadratic-solver", "quadratic", "solver", "utilities", "quadratic equation solver"],
   component: PlannedView,

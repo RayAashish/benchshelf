@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "cpc-calculator",
   name: "CPC Calculator",
   category: "business",
-  description: "CPC Calculator is planned for a future release of Toolbox.",
+  description: "CPC Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["cpc-calculator", "cpc", "calculator", "business", "cpc calculator"],
   component: PlannedView,

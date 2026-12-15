@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "duplicate-word-finder",
   name: "Duplicate Word Finder",
   category: "text",
-  description: "Duplicate Word Finder is planned for a future release of Toolbox.",
+  description: "Duplicate Word Finder is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "duplicate-word-finder",

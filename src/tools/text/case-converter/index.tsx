@@ -45,6 +45,8 @@ function CaseConverterView() {
             onChange={setInput}
             accept={tool.accepts}
             placeholder="the quick brown fox jumps over the lazy dog"
+
+            exampleText={"hello benchshelf world from your local mac"}
           />
         </div>
 
@@ -113,6 +115,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".txt", ".md"],
   keywords: ["case", "uppercase", "lowercase", "title", "sentence", "camel", "snake", "kebab"],
+  guide: {
+    whatItDoes:
+      "Changes text between UPPERCASE, lowercase, Title Case, Sentence case, camelCase, and snake_case.",
+    steps: [
+      "Paste text or load a file in step 1.",
+      "Pick the letter casing style you want in step 2.",
+      "Copy or save the converted text.",
+    ],
+    tips: ["Try an example to preview all case conversions immediately."],
+    goodToKnow: "Runs instantaneously on your computer.",
+  },
+
   component: CaseConverterView,
 };
 

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "mute-video",
   name: "Mute Video",
   category: "media",
-  description: "Mute Video is planned for a future release of Toolbox.",
+  description: "Mute Video is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["mute-video", "mute", "video", "media", "mute video"],
   component: PlannedView,

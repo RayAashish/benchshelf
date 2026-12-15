@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "semver-calculator",
   name: "SemVer Calculator",
   category: "developer",
-  description: "SemVer Calculator is planned for a future release of Toolbox.",
+  description: "SemVer Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["semver-calculator", "semver", "calculator", "developer", "semver calculator"],
   component: PlannedView,

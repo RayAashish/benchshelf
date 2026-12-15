@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "duotone-generator",
   name: "Duotone Generator",
   category: "images",
-  description: "Duotone Generator is planned for a future release of Toolbox.",
+  description: "Duotone Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["duotone-generator", "duotone", "generator", "images", "duotone generator"],
   component: PlannedView,

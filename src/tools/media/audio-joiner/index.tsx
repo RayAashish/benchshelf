@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "audio-joiner",
   name: "Audio Joiner",
   category: "media",
-  description: "Audio Joiner is planned for a future release of Toolbox.",
+  description: "Audio Joiner is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["audio-joiner", "audio", "joiner", "media", "audio joiner"],
   component: PlannedView,

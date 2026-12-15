@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "csv-validator",
   name: "CSV Validator",
   category: "data",
-  description: "CSV Validator is planned for a future release of Toolbox.",
+  description: "CSV Validator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["csv-validator", "csv", "validator", "data", "csv validator"],
   component: PlannedView,

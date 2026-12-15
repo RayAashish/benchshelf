@@ -33,13 +33,13 @@ describe("App shell, home screen, search, and theme switcher", () => {
 
   it("switches themes via the theme menu and persists preference", () => {
     render(<App />);
-    const settingsBtn = screen.getByRole("button", { name: "Theme settings" });
+    const settingsBtn = screen.getByRole("button", { name: "Theme: Light / Dark / System" });
     fireEvent.click(settingsBtn);
 
     const menu = screen.getByRole("menu", { name: "Choose theme" });
     fireEvent.click(within(menu).getByRole("menuitemradio", { name: "Dark" }));
     expect(document.documentElement.dataset.theme).toBe("dark");
-    expect(window.localStorage.getItem("toolbox.theme")).toBe("dark");
+    expect(window.localStorage.getItem("benchshelf.theme")).toBe("dark");
 
     fireEvent.click(settingsBtn);
     fireEvent.click(screen.getByRole("menuitemradio", { name: "Light" }));
@@ -51,7 +51,7 @@ describe("App shell, home screen, search, and theme switcher", () => {
     const searchInput = screen.getByRole("searchbox", { name: "Search tools" });
     fireEvent.change(searchInput, { target: { value: "json" } });
     expect(screen.getByTestId("search-results-list")).toBeInTheDocument();
-    expect(screen.getByText("JSON Formatter")).toBeInTheDocument();
+    expect(screen.getAllByRole("button", { name: /JSON Formatter/i }).length).toBeGreaterThan(0);
 
     fireEvent.click(screen.getByRole("button", { name: "Clear search" }));
     expect(screen.getByText("Drop a file here")).toBeInTheDocument();

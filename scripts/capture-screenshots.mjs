@@ -38,14 +38,19 @@ try {
   const page = await browser.newPage({ viewport: { width: 1120, height: 780 } });
 
   await page.goto(url, { waitUntil: "networkidle" });
+  const skipBtn = page.getByRole("button", { name: "Skip" });
+  if (await skipBtn.isVisible().catch(() => false)) {
+    await skipBtn.click();
+  }
+  await page.waitForTimeout(100);
   await page.screenshot({ path: path.join(outDir, "home-light.png") });
 
-  await page.getByRole("button", { name: "Theme settings" }).click();
+  await page.getByRole("button", { name: "Theme: Light / Dark / System" }).click();
   await page.getByRole("menuitemradio", { name: "Dark" }).click();
   await page.waitForTimeout(100);
   await page.screenshot({ path: path.join(outDir, "home-dark.png") });
 
-  await page.getByRole("button", { name: "Theme settings" }).click();
+  await page.getByRole("button", { name: "Theme: Light / Dark / System" }).click();
   await page.getByRole("menuitemradio", { name: "Light" }).click();
   await page.waitForTimeout(100);
 
@@ -54,7 +59,7 @@ try {
     .locator('input[type="file"]')
     .setInputFiles(path.join(process.cwd(), "tests/fixtures/sample.png"));
   await page.getByRole("radio", { name: "Balanced" }).click();
-  await page.getByRole("button", { name: "Compress" }).click();
+  await page.getByRole("button", { name: "Compress", exact: true }).click();
   await page.getByRole("status").waitFor();
   await page.screenshot({ path: path.join(outDir, "tool-compress.png") });
 

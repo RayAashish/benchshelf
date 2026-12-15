@@ -1,5 +1,8 @@
 import { CATEGORY_META } from "../core/constants";
-import { searchTools } from "../core/registry";
+import { t } from "../core/i18n";
+import { getDefaultSuggestedTools, searchToolsWithMatches } from "../core/registry";
+import { useAppState } from "../core/state/appState";
+import { HighlightedText, PinButton } from "../core/ui";
 import type { AppRoute } from "./router";
 
 interface SearchResultsViewProps {
@@ -15,7 +18,14 @@ export function SearchResultsView({
   onClear,
   onNavigate,
 }: SearchResultsViewProps) {
-  const results = searchTools(query, { includePlanned });
+  const { pinnedIds, recentIds } = useAppState();
+  const matches = searchToolsWithMatches(query, {
+    includePlanned,
+    pinnedIds,
+    recentIds,
+    limit: 24,
+  });
+  const suggestions = getDefaultSuggestedTools(3);
 
   return (
     <main className="mx-auto max-w-[780px] px-5 pt-8 pb-14">
@@ -23,7 +33,7 @@ export function SearchResultsView({
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-[var(--text)]">Search results</h1>
           <p className="mt-0.5 text-sm text-[var(--muted)]">
-            {results.length} {results.length === 1 ? "tool" : "tools"} for &ldquo;{query.trim()}
+            {matches.length} {matches.length === 1 ? "tool" : "tools"} for &ldquo;{query.trim()}
             &rdquo;
           </p>
         </div>
@@ -36,23 +46,39 @@ export function SearchResultsView({
         </button>
       </div>
 
-      {results.length === 0 ? (
+      {matches.length === 0 ? (
         <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 text-sm text-[var(--muted)]">
-          No tools matched &ldquo;{query.trim()}&rdquo;. Try words like &ldquo;PDF&rdquo;,
-          &ldquo;compress&rdquo;, &ldquo;JSON&rdquo;, or &ldquo;password&rdquo;.
+          <p>{t("noSearchResultsTitle", { query: query.trim() })}</p>
+          <div className="mt-4 flex flex-wrap gap-2">
+            {suggestions.map((tool) => (
+              <button
+                key={tool.id}
+                type="button"
+                onClick={() => onNavigate({ name: "tool", toolId: tool.id })}
+                className="min-h-[40px] cursor-pointer rounded-xl border border-[var(--border)] bg-[var(--surface-subtle)] px-3.5 py-2 text-xs font-semibold text-[var(--text)] hover:border-[var(--input-border)]"
+              >
+                {tool.name}
+              </button>
+            ))}
+          </div>
         </div>
       ) : (
         <ul className="space-y-2.5" data-testid="search-results-list">
-          {results.map((tool) => (
-            <li key={tool.id}>
+          {matches.map(({ tool, matchedRanges }) => (
+            <li
+              key={tool.id}
+              className="flex items-center gap-2 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-1.5 shadow-[var(--shadow-card)] transition-colors hover:border-[var(--input-border)]"
+            >
               <button
                 type="button"
                 onClick={() => onNavigate({ name: "tool", toolId: tool.id })}
-                className="flex min-h-[64px] w-full cursor-pointer items-center justify-between gap-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-5 py-3.5 text-left shadow-[var(--shadow-card)] transition-colors hover:border-[var(--input-border)] hover:bg-[var(--surface-subtle)]"
+                className="flex min-h-[56px] flex-1 cursor-pointer items-center justify-between gap-4 rounded-xl px-3.5 py-2 text-left transition-colors hover:bg-[var(--surface-subtle)]"
               >
                 <div className="min-w-0">
-                  <div className="flex items-center gap-2">
-                    <span className="text-base font-semibold text-[var(--text)]">{tool.name}</span>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="text-base font-semibold text-[var(--text)]">
+                      <HighlightedText text={tool.name} ranges={matchedRanges} />
+                    </span>
                     <span className="rounded-md bg-[var(--surface-subtle)] px-2 py-0.5 text-xs font-medium text-[var(--muted)]">
                       {CATEGORY_META[tool.category].title}
                     </span>
@@ -68,6 +94,9 @@ export function SearchResultsView({
                   Open
                 </span>
               </button>
+              <div className="shrink-0 pr-1.5">
+                <PinButton toolId={tool.id} toolName={tool.name} size="sm" />
+              </div>
             </li>
           ))}
         </ul>

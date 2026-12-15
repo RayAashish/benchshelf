@@ -141,6 +141,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".pdf"],
   keywords: ["pdf", "rotate", "turn", "orientation", "pages"],
+  guide: {
+    whatItDoes: "Rotates all pages or specific page ranges of a PDF by 90°, 180°, or 270°.",
+    steps: [
+      "Drop your PDF in step 1.",
+      "Pick a rotation direction and optional page range (like 1-3, 5).",
+      "Press Rotate PDF and save.",
+    ],
+    tips: ["Leave the page range blank to fix every page in the PDF at once."],
+    goodToKnow: "Original PDF remains untouched on disk.",
+  },
+
   component: PdfRotateView,
 };
 

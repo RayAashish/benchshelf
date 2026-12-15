@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "csv-to-tsv",
   name: "CSV To TSV",
   category: "data",
-  description: "CSV To TSV is planned for a future release of Toolbox.",
+  description: "CSV To TSV is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["csv-to-tsv", "csv", "to", "tsv", "data", "csv to tsv"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "csv-chart",
   name: "CSV Chart",
   category: "data",
-  description: "CSV Chart is planned for a future release of Toolbox.",
+  description: "CSV Chart is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["csv-chart", "csv", "chart", "data", "csv chart"],
   component: PlannedView,

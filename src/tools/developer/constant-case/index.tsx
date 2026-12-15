@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "constant-case",
   name: "Constant Case",
   category: "developer",
-  description: "Constant Case is planned for a future release of Toolbox.",
+  description: "Constant Case is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["constant-case", "constant", "case", "developer", "constant case"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "noise-texture-generator",
   name: "Noise Texture Generator",
   category: "images",
-  description: "Noise Texture Generator is planned for a future release of Toolbox.",
+  description: "Noise Texture Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "noise-texture-generator",

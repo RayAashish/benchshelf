@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "csv-sort-filter",
   name: "CSV Sort Filter",
   category: "data",
-  description: "CSV Sort Filter is planned for a future release of Toolbox.",
+  description: "CSV Sort Filter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["csv-sort-filter", "csv", "sort", "filter", "data", "csv sort filter"],
   component: PlannedView,

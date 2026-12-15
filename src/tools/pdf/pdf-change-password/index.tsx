@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-change-password",
   name: "PDF Change Password",
   category: "pdf",
-  description: "PDF Change Password is planned for a future release of Toolbox.",
+  description: "PDF Change Password is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-change-password", "pdf", "change", "password", "pdf change password"],
   component: PlannedView,

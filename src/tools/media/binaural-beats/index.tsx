@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "binaural-beats",
   name: "Binaural Beats",
   category: "media",
-  description: "Binaural Beats is planned for a future release of Toolbox.",
+  description: "Binaural Beats is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["binaural-beats", "binaural", "beats", "media", "binaural beats"],
   component: PlannedView,

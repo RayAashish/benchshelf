@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "webcam-recorder",
   name: "Webcam Recorder",
   category: "media",
-  description: "Webcam Recorder is planned for a future release of Toolbox.",
+  description: "Webcam Recorder is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["webcam-recorder", "webcam", "recorder", "media", "webcam recorder"],
   component: PlannedView,

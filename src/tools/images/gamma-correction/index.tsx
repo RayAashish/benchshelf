@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "gamma-correction",
   name: "Gamma Correction",
   category: "images",
-  description: "Gamma Correction is planned for a future release of Toolbox.",
+  description: "Gamma Correction is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["gamma-correction", "gamma", "correction", "images", "gamma correction"],
   component: PlannedView,

@@ -1,6 +1,6 @@
 # Adding a Tool
 
-Toolbox discovers tools automatically from `src/tools/<category>/<slug>/index.tsx`. You never need to edit central router, search, or home files when adding a tool.
+Benchshelf discovers tools automatically from `src/tools/<category>/<slug>/index.tsx`. You never need to edit central router, search, or home files when adding a tool.
 
 ## 1. Scaffold the Tool Folder
 
@@ -23,20 +23,35 @@ This copies `src/tools/_template/` into `src/tools/text/reverse-lines/` with:
 
 *(If the folder already exists as a planned stub from `tools-manifest.json`, edit the existing files inside that folder and change `status: "planned"` to `status: "ready"`.)*
 
+If another tool has `"sharesEngineWith"` pointing to an existing tool, keep it registered as an alias using `aliasOf: "<primary-id>"` instead of building a duplicate UI card.
+
 ## 2. Extract Reusable Logic (If Applicable)
 
-- If another tool shares the same engine (check `sharesEngineWith` in `tools-manifest.json` via `jq`), place the pure helper functions in `src/core/engines/` instead of duplicating code.
+- Place pure, shared transformation logic in `src/core/engines/` so sibling tools and tests reuse one engine.
 - If your tool adds a brand-new heavy native capability, add a Rust command under `src-tauri/src/commands/` and register it in `src-tauri/src/lib.rs`.
+- Never add runtime network calls, remote assets, or unapproved Tauri permissions — see [docs/PRIVACY.md](PRIVACY.md). If a tool inherently requires the network, do not implement it; mark it `excluded` and document why in [docs/EXCLUDED.md](EXCLUDED.md).
 
-## 3. Follow the Shared UI Layout
+## 3. Include the Required `guide` & Follow Shared UI
+
+Every `ready` non-alias tool **must** define `guide` (enforced by CI in `tests/contract.test.ts`):
+
+```ts
+guide: {
+  whatItDoes: "One plain sentence saying what the tool produces.",
+  steps: ["Drop your file in step 1.", "Pick an option.", "Save your result."],
+  tips: ["A helpful everyday tip."],
+  goodToKnow: "Any limits, format notes, or quality details.",
+}
+```
 
 Keep the screen calm, obvious, and free of jargon:
 
-1. Wrap your component in `<ToolLayout title={tool.name} description={tool.description} error={error}>`.
+1. Wrap your component in `<ToolLayout title={tool.name} description={tool.description} error={error}>` (it renders the header Pin button, the `"Your file stays on this computer."` line, and the collapsible `"How to use this tool"` guide automatically).
 2. Label primary steps with `<StepLabel step={1} label="YOUR FILE" />` and `<StepLabel step={2} label="..." />`.
-3. Use `<DropZone />` + `<FileCard />` for files (calling `consumePendingFile()` from `useFileTransfer()` so files dropped on the home screen pre-load automatically).
-4. Use `<SegmentedChoice />` for 2–4 plain-language presets, `<PrimaryButton />` for the main action, `<ResultBar />` for the green completion bar with `Save` / `Copy`, and `<MoreOptions />` for any secondary settings.
-5. Declare accurate `accepts` extensions so home-screen drag-and-drop suggests your tool for matching files.
+3. Use `<DropZone />` + `<FileCard />` for files (calling `consumePendingFile()` from `useFileTransfer()` so files dropped on the home screen pre-load automatically). Use `<BeforeAfterPreview />` on image transformation tools.
+4. For text/data/developer inputs, pass `exampleText` to `<TextFileInputField />` (or add a `"Try an example"` button).
+5. Use `<SegmentedChoice />`, `<PrimaryButton />`, `<ResultBar />` (save triggers `"Show in Finder"` automatically in desktop mode), and `<MoreOptions />` for secondary settings.
+6. Set `featuredGroup: "forms"` if adding an official-form/application tool on Photos or PDF.
 
 ## 4. Write Unit Tests & Keep the README Concise
 
@@ -52,5 +67,5 @@ Keep the screen calm, obvious, and free of jargon:
 pnpm typecheck
 pnpm lint
 pnpm test:privacy
-pnpm vitest run src/tools/<category>/<slug>
+pnpm vitest run tests/contract.test.ts tests/search.test.ts src/tools/<category>/<slug>
 ```

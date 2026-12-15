@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "html-entities",
   name: "HTML Entity Encoder",
   category: "developer",
-  description: "HTML Entity Encoder is planned for a future release of Toolbox.",
+  description: "HTML Entity Encoder is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["html-entities", "html", "entities", "developer", "html entity encoder"],
   component: PlannedView,

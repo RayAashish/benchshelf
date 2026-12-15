@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "volume-converter",
   name: "Volume Converter",
   category: "utilities",
-  description: "Volume Converter is planned for a future release of Toolbox.",
+  description: "Volume Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["volume-converter", "volume", "converter", "utilities", "volume converter"],
   component: PlannedView,

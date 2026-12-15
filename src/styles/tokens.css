@@ -89,6 +89,14 @@ body {
   line-height: 1.5;
 }
 
+:root[data-text-size="large"] {
+  font-size: 112.5%;
+}
+
+:root[data-text-size="xlarge"] {
+  font-size: 125%;
+}
+
 /* Visible, high-contrast keyboard focus ring across all interactive elements */
 :focus-visible {
   outline: 2px solid var(--focus-ring);

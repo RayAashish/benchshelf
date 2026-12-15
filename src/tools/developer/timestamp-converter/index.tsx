@@ -9,8 +9,9 @@ export const tool: Tool = {
   id: "timestamp-converter",
   name: "Timestamp Converter (Developer)",
   category: "developer",
-  description: "Timestamp Converter (Developer) is planned for a future release of Toolbox.",
+  description: "Timestamp Converter (Developer) is planned for a future release of Benchshelf.",
   status: "planned",
+  aliasOf: "timestamp",
   keywords: [
     "timestamp-converter",
     "timestamp",

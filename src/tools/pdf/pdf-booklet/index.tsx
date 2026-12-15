@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-booklet",
   name: "PDF Booklet",
   category: "pdf",
-  description: "PDF Booklet is planned for a future release of Toolbox.",
+  description: "PDF Booklet is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-booklet", "pdf", "booklet", "pdf booklet"],
   component: PlannedView,

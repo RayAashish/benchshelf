@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "random-picker",
   name: "Random Picker",
   category: "utilities",
-  description: "Random Picker is planned for a future release of Toolbox.",
+  description: "Random Picker is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["random-picker", "random", "picker", "utilities", "random picker"],
   component: PlannedView,

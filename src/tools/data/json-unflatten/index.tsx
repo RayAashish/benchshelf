@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "json-unflatten",
   name: "JSON Unflatten",
   category: "data",
-  description: "JSON Unflatten is planned for a future release of Toolbox.",
+  description: "JSON Unflatten is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["json-unflatten", "json", "unflatten", "data", "json unflatten"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "edge-detection",
   name: "Edge Detection",
   category: "images",
-  description: "Edge Detection is planned for a future release of Toolbox.",
+  description: "Edge Detection is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["edge-detection", "edge", "detection", "images", "edge detection"],
   component: PlannedView,

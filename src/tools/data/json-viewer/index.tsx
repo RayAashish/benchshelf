@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "json-viewer",
   name: "JSON Viewer",
   category: "data",
-  description: "JSON Viewer is planned for a future release of Toolbox.",
+  description: "JSON Viewer is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["json-viewer", "json", "viewer", "data", "json viewer"],
   component: PlannedView,

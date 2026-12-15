@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "reverse-audio",
   name: "Reverse Audio",
   category: "media",
-  description: "Reverse Audio is planned for a future release of Toolbox.",
+  description: "Reverse Audio is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["reverse-audio", "reverse", "audio", "media", "reverse audio"],
   component: PlannedView,

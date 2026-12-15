@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "csv-formatter",
   name: "CSV Formatter",
   category: "data",
-  description: "CSV Formatter is planned for a future release of Toolbox.",
+  description: "CSV Formatter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["csv-formatter", "csv", "formatter", "data", "csv formatter"],
   component: PlannedView,

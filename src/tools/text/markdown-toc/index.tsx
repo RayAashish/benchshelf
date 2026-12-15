@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "markdown-toc",
   name: "Markdown Toc",
   category: "text",
-  description: "Markdown Toc is planned for a future release of Toolbox.",
+  description: "Markdown Toc is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["markdown-toc", "markdown", "toc", "text", "markdown toc"],
   component: PlannedView,

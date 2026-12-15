@@ -161,6 +161,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".pdf"],
   keywords: ["pdf", "images", "png", "jpg", "render", "export", "pages"],
+  guide: {
+    whatItDoes:
+      "Renders every page of a PDF locally as PNG or JPG images (or a ZIP archive for multi-page PDFs).",
+    steps: [
+      "Drop a PDF file in step 1.",
+      "Pick PNG (crisp text) or JPG (smaller size) and zoom scale.",
+      "Press Render pages and save.",
+    ],
+    tips: ["Multi-page PDFs pack automatically into a tidy ZIP of numbered pages."],
+    goodToKnow: "Renders locally using the bundled offline pdf.js engine.",
+  },
+
   component: PdfToImagesView,
 };
 

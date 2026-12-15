@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-compare",
   name: "PDF Compare",
   category: "pdf",
-  description: "PDF Compare is planned for a future release of Toolbox.",
+  description: "PDF Compare is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-compare", "pdf", "compare", "pdf compare"],
   component: PlannedView,

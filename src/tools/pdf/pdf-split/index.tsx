@@ -188,6 +188,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".pdf"],
   keywords: ["pdf", "split", "extract", "pages", "range", "separate"],
+  guide: {
+    whatItDoes: "Splits a PDF into individual pages (as a ZIP) or extracts chosen page ranges.",
+    steps: [
+      "Drop your PDF in step 1.",
+      "Pick All pages (individual PDFs) or Custom range (e.g. 1-3, 5).",
+      "Press Split PDF and save your extracted file or ZIP.",
+    ],
+    tips: ["Check page numbers in your PDF viewer first so you extract the exact pages you want."],
+    goodToKnow: "Does not alter or delete pages from the source PDF.",
+  },
+
   component: PdfSplitView,
 };
 

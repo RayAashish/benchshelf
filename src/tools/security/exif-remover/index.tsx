@@ -113,6 +113,19 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".jpg", ".jpeg", ".png", ".webp"],
   keywords: ["exif", "metadata", "privacy", "gps", "location", "strip", "photo"],
+  guide: {
+    whatItDoes:
+      "Strips camera, GPS location, phone model, and EXIF/XMP/IPTC metadata losslessly from photos.",
+    steps: [
+      "Drop a JPG, PNG, or WebP photo in step 1.",
+      "Press Remove metadata.",
+      "Save your clean privacy-safe copy.",
+    ],
+    tips: ["Great before posting photos publicly or sharing files with people outside your team."],
+    goodToKnow:
+      "Lossless segment stripping does not re-encode pixels, preserving 100% image quality.",
+  },
+
   component: ExifRemoverView,
 };
 

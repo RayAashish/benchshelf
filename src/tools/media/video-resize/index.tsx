@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "video-resize",
   name: "Video Resize",
   category: "media",
-  description: "Video Resize is planned for a future release of Toolbox.",
+  description: "Video Resize is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["video-resize", "video", "resize", "media", "video resize"],
   component: PlannedView,

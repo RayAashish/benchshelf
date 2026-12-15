@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "cidr-splitter",
   name: "Subnet Splitter",
   category: "developer",
-  description: "Subnet Splitter is planned for a future release of Toolbox.",
+  description: "Subnet Splitter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["cidr-splitter", "cidr", "splitter", "developer", "subnet splitter"],
   component: PlannedView,

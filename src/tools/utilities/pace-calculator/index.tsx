@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pace-calculator",
   name: "Running Pace Calculator",
   category: "utilities",
-  description: "Running Pace Calculator is planned for a future release of Toolbox.",
+  description: "Running Pace Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pace-calculator", "pace", "calculator", "utilities", "running pace calculator"],
   component: PlannedView,

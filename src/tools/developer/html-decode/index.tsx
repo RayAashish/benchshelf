@@ -9,8 +9,9 @@ export const tool: Tool = {
   id: "html-decode",
   name: "HTML Decode",
   category: "developer",
-  description: "HTML Decode is planned for a future release of Toolbox.",
+  description: "HTML Decode is planned for a future release of Benchshelf.",
   status: "planned",
+  aliasOf: "html-entities",
   keywords: ["html-decode", "html", "decode", "developer", "html decode"],
   component: PlannedView,
 };

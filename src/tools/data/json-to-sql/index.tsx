@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "json-to-sql",
   name: "JSON to SQL",
   category: "data",
-  description: "JSON to SQL is planned for a future release of Toolbox.",
+  description: "JSON to SQL is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["json-to-sql", "json", "to", "sql", "data", "json to sql"],
   component: PlannedView,

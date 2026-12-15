@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "totp-generator",
   name: "2FA Code Generator (TOTP)",
   category: "developer",
-  description: "2FA Code Generator (TOTP) is planned for a future release of Toolbox.",
+  description: "2FA Code Generator (TOTP) is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["totp-generator", "totp", "generator", "developer", "2fa code generator (totp)"],
   component: PlannedView,

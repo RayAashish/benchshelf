@@ -48,6 +48,8 @@ function SortLinesView() {
             onChange={setInput}
             accept={tool.accepts}
             placeholder="Banana&#10;apple&#10;Cherry"
+
+            exampleText={"banana\napple\ncherry\ndate"}
           />
         </div>
 
@@ -129,6 +131,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".txt", ".csv"],
   keywords: ["sort", "lines", "alphabetical", "order", "list", "az"],
+  guide: {
+    whatItDoes: "Sorts lines alphabetically (A–Z or Z–A), naturally by numbers, or by line length.",
+    steps: [
+      "Paste lines or load a text file in step 1.",
+      "Pick ascending, descending, or numeric sort.",
+      "Press Sort lines and copy or save.",
+    ],
+    tips: ["Open More options to trim extra spaces before sorting."],
+    goodToKnow: "All text stays strictly inside your session memory.",
+  },
+
   component: SortLinesView,
 };
 

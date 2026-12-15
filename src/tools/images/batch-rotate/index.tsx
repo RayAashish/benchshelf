@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "batch-rotate",
   name: "Batch Rotate",
   category: "images",
-  description: "Batch Rotate is planned for a future release of Toolbox.",
+  description: "Batch Rotate is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["batch-rotate", "batch", "rotate", "images", "batch rotate"],
   component: PlannedView,

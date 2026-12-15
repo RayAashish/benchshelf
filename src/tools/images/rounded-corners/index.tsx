@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "rounded-corners",
   name: "Rounded Corners",
   category: "images",
-  description: "Rounded Corners is planned for a future release of Toolbox.",
+  description: "Rounded Corners is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["rounded-corners", "rounded", "corners", "images", "rounded corners"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "metronome",
   name: "Metronome",
   category: "utilities",
-  description: "Metronome is planned for a future release of Toolbox.",
+  description: "Metronome is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["metronome", "utilities"],
   component: PlannedView,

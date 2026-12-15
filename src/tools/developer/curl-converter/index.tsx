@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "curl-converter",
   name: "cURL Converter",
   category: "developer",
-  description: "cURL Converter is planned for a future release of Toolbox.",
+  description: "cURL Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["curl-converter", "curl", "converter", "developer", "curl converter"],
   component: PlannedView,

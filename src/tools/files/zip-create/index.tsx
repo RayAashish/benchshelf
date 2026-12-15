@@ -128,6 +128,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: ["*"],
   keywords: ["zip", "archive", "compress", "pack", "bundle", "files"],
+  guide: {
+    whatItDoes:
+      "Packs multiple files together into one compressed ZIP archive cleanly on your computer.",
+    steps: [
+      "Drop or choose the files you want to archive in step 1.",
+      "Pick Balanced, Smallest, or Store compression speed.",
+      "Press Create ZIP and save the .zip archive.",
+    ],
+    tips: ["ZIP files bundle folders of documents so they are quick to back up or share."],
+    goodToKnow: "Runs directly in Rust desktop code; original files stay untouched.",
+  },
+
   component: ZipCreateView,
 };
 

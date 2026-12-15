@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "csv-cleaner",
   name: "CSV Cleaner",
   category: "data",
-  description: "CSV Cleaner is planned for a future release of Toolbox.",
+  description: "CSV Cleaner is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["csv-cleaner", "csv", "cleaner", "data", "csv cleaner"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "ratio-calculator",
   name: "Ratio Calculator",
   category: "utilities",
-  description: "Ratio Calculator is planned for a future release of Toolbox.",
+  description: "Ratio Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["ratio-calculator", "ratio", "calculator", "utilities", "ratio calculator"],
   component: PlannedView,

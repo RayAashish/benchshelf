@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "duration-calculator",
   name: "Duration Calculator",
   category: "utilities",
-  description: "Duration Calculator is planned for a future release of Toolbox.",
+  description: "Duration Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["duration-calculator", "duration", "calculator", "utilities", "duration calculator"],
   component: PlannedView,

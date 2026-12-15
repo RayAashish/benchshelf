@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "screenshot-stitch-horizontal",
   name: "Screenshot Stitch Horizontal",
   category: "images",
-  description: "Screenshot Stitch Horizontal is planned for a future release of Toolbox.",
+  description: "Screenshot Stitch Horizontal is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "screenshot-stitch-horizontal",

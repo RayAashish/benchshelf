@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "json-path",
   name: "JSON Path",
   category: "data",
-  description: "JSON Path is planned for a future release of Toolbox.",
+  description: "JSON Path is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["json-path", "json", "path", "data", "json path"],
   component: PlannedView,

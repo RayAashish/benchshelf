@@ -1,19 +1,20 @@
-# Toolbox Progress Log
+# Progress Log
 
-## Status Summary
-- Current Phase: Complete (`v0.1.0` shipped on GitHub Releases).
-- Repository: `https://github.com/RayAashish/toolbox`
-- Release `v0.1.0`: `https://github.com/RayAashish/toolbox/releases/tag/v0.1.0`
-- Manifest: `tools-manifest.json` (559 total tools: 50 `v1`, 509 `planned`).
-- Implemented: All 50 `v1` tools across 12 categories are implemented and passing. Zero `v1` tools deferred.
+## Round 1 (`v0.1.0` Baseline)
+- **Phases 1–6**: Built initial Tauri v2 + Rust + React shell, design tokens, 559 scaffolded tool folders, 50 `v1` tools, CI/CD, and released `v0.1.0`.
 
-## Phase Checklist
-- [x] Phase 1: Project setup, tokens, theme, shell, registry, Tool contract, `_template`, `scripts/scaffold.mjs`, 559 folders
-- [x] Phase 2: Shared UI components and home / category / search / drop-zone flows (light & dark)
-- [x] Phase 3: Implement 50 `v1` tools + engines + Rust commands + bundled `ffmpeg` sidecar + fixtures
-- [x] Phase 4: All tests (566 Vitest files / 641 tests, 81.5% coverage, 13 Rust tests, 4 Playwright offline + axe E2E tests, privacy & contrast checks), macOS `.app`/`.dmg` build & no-network smoke test
-- [x] Phase 5: Documentation (`README.md`, `docs/*`, `AGENTS.md`, `CONTRIBUTING.md`, `LICENSE`, `CHANGELOG.md`, screenshots)
-- [x] Phase 6: GitHub push, CI pass (`49383992436`), `v0.1.0` CI/CD release build (`49384001278`) & `.dmg` download/checksum verification (`Toolbox_0.1.0_aarch64.dmg` + `Toolbox_0.1.0_x64.dmg`)
+## Round 2 — Wave A (`v0.2.0`, Complete)
+- **Rebrand & Icons**: Renamed to **Benchshelf** (`app.benchshelf.desktop`, conflict research in `docs/BRANDING.md`), renamed GitHub repo to `https://github.com/RayAashish/benchshelf`, created geometric SVG mark (light/dark/monochrome/menubar) and full macOS `.icns` icon set.
+- **100% Local Visibility & Navigation**: Added permanent `"On your computer"` header chip + popover + `#/privacy` Privacy page (`docs/PRIVACY.md`), tool-screen footer line, Settings → Your data + `"Clear all local data"`, About page + private-file-safe Report a problem link, Help & searchable guides page, and 3-screen skippable Welcome tour.
+- **Pinning & State (`tauri-plugin-store`)**: Added max-20 ordered pins (with 21st pin notice + accessible move up/down + drag reorder + stale-ID cleanup), max-8 recents, text size setting, default save folder / ask-before-saving / `"Show in Finder"`, and non-overwriting file names.
+- **Search & Per-Tool Guides**: Built MiniSearch + 160+-entry synonym/typo/word-order engine (`⌘K` Command Palette + highlight ranges), mandatory `guide` on all ready tools, `"Try an example"` buttons, `<BeforeAfterPreview />` on image tools, 13 `aliasOf` entries, and excluded `developer/http-client` in `docs/EXCLUDED.md`.
+- **Official-Form Tools (10 new + extended `images-to-pdf`, total `60` ready tools)**: Implemented `image-resize-exact`, `image-compress-to-size`, `set-dpi`, `passport-photo-maker` (with `docs/PRESETS.md`), `signature-resizer`, `photo-sheet-print`, `pdf-compress-to-size`, `document-scan-cleanup`, `heic-to-jpg`, and offline `ocr-image-to-text` (`eng` bundled under `public/ocr/`).
+- **Verification**: `pnpm typecheck`, `pnpm lint`, `pnpm format:check`, `pnpm test:privacy`, `pnpm test:coverage` (`581` files / `679` tests / `80%` overall), `cargo test` (`16/16`), `pnpm test:e2e` (`6/6`, 0 Axe violations, offline), and macOS `(deny network*)` smoke test on `Benchshelf.app` (`80.07 MiB`) / `Benchshelf_0.2.0_aarch64.dmg` (`42.08 MiB`).
 
-## Notes / Skipped or Deferred Tools
-- None — all 50 `v1` tools implemented and passing.
+## Next Up
+- Push `main` and release **`v0.2.0`** via GitHub Actions, then verify the downloadable macOS `.dmg` artifacts.
+- **Wave B (`v0.3.0`)**: Remaining `images` tools (~85) and remaining `pdf` tools (~53).
+- **Wave C (`v0.4.0`)**: Remaining `media` tools (ffmpeg video/audio + macOS recorders).
+- **Wave D (`v0.5.0`)**: Remaining `data`, `developer`, and `text` tools.
+- **Wave E (`v0.6.0`)**: Remaining `design`, `files`, `security`, `utilities`, `business`, `social`, and `career` tools.
+- **Wave F (`v0.7.0`)**: Up to 30 `tier: "extra"` offline tools (`docs/ADDITIONS.md`) and final verification.

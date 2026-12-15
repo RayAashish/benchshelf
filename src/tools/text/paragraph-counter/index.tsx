@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "paragraph-counter",
   name: "Paragraph Counter",
   category: "text",
-  description: "Paragraph Counter is planned for a future release of Toolbox.",
+  description: "Paragraph Counter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["paragraph-counter", "paragraph", "counter", "text", "paragraph counter"],
   component: PlannedView,

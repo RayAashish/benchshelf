@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "electricity-cost-calculator",
   name: "Electricity Cost Calculator",
   category: "utilities",
-  description: "Electricity Cost Calculator is planned for a future release of Toolbox.",
+  description: "Electricity Cost Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "electricity-cost-calculator",

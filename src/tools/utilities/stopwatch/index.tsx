@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "stopwatch",
   name: "Stopwatch",
   category: "utilities",
-  description: "Stopwatch is planned for a future release of Toolbox.",
+  description: "Stopwatch is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["stopwatch", "utilities"],
   component: PlannedView,

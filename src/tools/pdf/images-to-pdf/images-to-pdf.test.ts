@@ -23,6 +23,18 @@ describe("pdf/images-to-pdf", () => {
     expect(out.pageCount).toBe(2);
     const doc = await PDFDocument.load(out.bytes);
     expect(doc.getPageCount()).toBe(2);
+    expect(Math.round(doc.getPage(0).getWidth())).toBe(595);
+    expect(Math.round(doc.getPage(0).getHeight())).toBe(842);
+
+    const letter = await imagesToPdfBuffers([{ bytes: png, name: "sample.png" }], {
+      pageSize: "letter",
+      marginMm: 20,
+      maxBytes: 25 * 1024,
+    });
+    expect(letter.bytes.byteLength).toBeLessThanOrEqual(25 * 1024);
+    const letterDoc = await PDFDocument.load(letter.bytes);
+    expect(Math.round(letterDoc.getPage(0).getWidth())).toBe(612);
+    expect(Math.round(letterDoc.getPage(0).getHeight())).toBe(792);
   });
 
   it("rejects empty list or corrupt image data", async () => {

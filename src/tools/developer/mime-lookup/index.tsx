@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "mime-lookup",
   name: "MIME Type Lookup",
   category: "developer",
-  description: "MIME Type Lookup is planned for a future release of Toolbox.",
+  description: "MIME Type Lookup is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["mime-lookup", "mime", "lookup", "developer", "mime type lookup"],
   component: PlannedView,

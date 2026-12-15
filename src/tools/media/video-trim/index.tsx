@@ -155,6 +155,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".mp4", ".mov", ".mkv", ".webm"],
   keywords: ["video", "trim", "cut", "clip", "start", "end", "ffmpeg"],
+  guide: {
+    whatItDoes: "Cuts a shorter clip from a video using exact start and end times.",
+    steps: [
+      "Drop your video file in step 1.",
+      "Enter start and end timestamps (in seconds or MM:SS).",
+      "Press Trim video and save your shorter clip.",
+    ],
+    tips: ["Great for cutting out mistakes at the beginning or end of screen recordings."],
+    goodToKnow: "Original video file is never modified.",
+  },
+
   component: VideoTrimView,
 };
 

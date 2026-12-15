@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "speed-converter",
   name: "Speed Converter",
   category: "utilities",
-  description: "Speed Converter is planned for a future release of Toolbox.",
+  description: "Speed Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["speed-converter", "speed", "converter", "utilities", "speed converter"],
   component: PlannedView,

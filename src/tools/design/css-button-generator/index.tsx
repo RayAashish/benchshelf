@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "css-button-generator",
   name: "CSS Button Generator",
   category: "design",
-  description: "CSS Button Generator is planned for a future release of Toolbox.",
+  description: "CSS Button Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "css-button-generator",

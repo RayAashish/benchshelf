@@ -4,16 +4,20 @@ import {
   getToolsByCategories,
   getToolsByCategory,
   getToolsForExtension,
+  resolvePrimaryToolId,
   searchTools,
 } from "./registry";
 
 describe("tool registry", () => {
-  it("excludes planned tools by default and includes them with includePlanned", () => {
+  it("excludes planned, alias, and excluded tools by default and includes planned with includePlanned", () => {
     const ready = getAllTools();
     const withPlanned = getAllTools({ includePlanned: true });
-    expect(ready.length).toBe(50);
-    expect(withPlanned.length).toBe(559);
-    expect(ready.every((t) => t.status === "ready")).toBe(true);
+    expect(ready.length).toBe(60);
+    expect(withPlanned.length).toBe(555);
+    expect(ready.every((t) => t.status === "ready" && !t.aliasOf)).toBe(true);
+    expect(withPlanned.some((t) => t.id === "http-client")).toBe(false);
+    expect(resolvePrimaryToolId("qr-generator")).toBe("qr");
+    expect(resolvePrimaryToolId("timestamp-converter")).toBe("timestamp");
   });
 
   it("filters by single and multiple categories", () => {

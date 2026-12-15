@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "calorie-calculator",
   name: "Calorie Calculator (TDEE)",
   category: "utilities",
-  description: "Calorie Calculator (TDEE) is planned for a future release of Toolbox.",
+  description: "Calorie Calculator (TDEE) is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "calorie-calculator",

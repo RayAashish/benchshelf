@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "ascii-converter",
   name: "ASCII Converter",
   category: "developer",
-  description: "ASCII Converter is planned for a future release of Toolbox.",
+  description: "ASCII Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["ascii-converter", "ascii", "converter", "developer", "ascii converter"],
   component: PlannedView,

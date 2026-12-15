@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "shadow",
   name: "Shadow Generator",
   category: "design",
-  description: "Shadow Generator is planned for a future release of Toolbox.",
+  description: "Shadow Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["shadow", "design", "shadow generator"],
   component: PlannedView,

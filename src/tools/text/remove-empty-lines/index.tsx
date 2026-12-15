@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "remove-empty-lines",
   name: "Remove Empty Lines",
   category: "text",
-  description: "Remove Empty Lines is planned for a future release of Toolbox.",
+  description: "Remove Empty Lines is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["remove-empty-lines", "remove", "empty", "lines", "text", "remove empty lines"],
   component: PlannedView,

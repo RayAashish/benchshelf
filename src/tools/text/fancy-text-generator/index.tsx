@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "fancy-text-generator",
   name: "Fancy Text Generator",
   category: "text",
-  description: "Fancy Text Generator is planned for a future release of Toolbox.",
+  description: "Fancy Text Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["fancy-text-generator", "fancy", "text", "generator", "fancy text generator"],
   component: PlannedView,

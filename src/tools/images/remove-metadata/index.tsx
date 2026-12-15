@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "remove-metadata",
   name: "Remove Metadata",
   category: "images",
-  description: "Remove Metadata is planned for a future release of Toolbox.",
+  description: "Remove Metadata is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["remove-metadata", "remove", "metadata", "images", "remove metadata"],
   component: PlannedView,

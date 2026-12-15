@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "screen-recorder",
   name: "Screen Recorder",
   category: "media",
-  description: "Screen Recorder is planned for a future release of Toolbox.",
+  description: "Screen Recorder is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["screen-recorder", "screen", "recorder", "media", "screen recorder"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "json-validator",
   name: "JSON Validator",
   category: "data",
-  description: "JSON Validator is planned for a future release of Toolbox.",
+  description: "JSON Validator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["json-validator", "json", "validator", "data", "json validator"],
   component: PlannedView,

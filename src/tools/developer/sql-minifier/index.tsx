@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "sql-minifier",
   name: "SQL Minifier",
   category: "developer",
-  description: "SQL Minifier is planned for a future release of Toolbox.",
+  description: "SQL Minifier is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["sql-minifier", "sql", "minifier", "developer", "sql minifier"],
   component: PlannedView,

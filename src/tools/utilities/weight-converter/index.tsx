@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "weight-converter",
   name: "Weight Converter",
   category: "utilities",
-  description: "Weight Converter is planned for a future release of Toolbox.",
+  description: "Weight Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["weight-converter", "weight", "converter", "utilities", "weight converter"],
   component: PlannedView,

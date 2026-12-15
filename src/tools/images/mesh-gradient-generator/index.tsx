@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "mesh-gradient-generator",
   name: "Mesh Gradient Generator",
   category: "images",
-  description: "Mesh Gradient Generator is planned for a future release of Toolbox.",
+  description: "Mesh Gradient Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "mesh-gradient-generator",

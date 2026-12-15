@@ -123,6 +123,17 @@ export const tool: Tool = {
   description: "Generate random Version 4 UUIDs locally without touching a server.",
   status: "ready",
   keywords: ["uuid", "guid", "v4", "id", "random", "unique"],
+  guide: {
+    whatItDoes: "Creates cryptographically random v4 UUIDs on your computer, one or in bulk.",
+    steps: [
+      "Choose how many UUIDs you need and pick uppercase or lowercase format.",
+      "Press Generate UUIDs.",
+      "Copy the full list or save it to a text file.",
+    ],
+    tips: ["Generate up to hundreds of IDs cleanly for spreadsheets or seed scripts."],
+    goodToKnow: "Uses local system randomness with no external API calls.",
+  },
+
   component: UuidGeneratorView,
 };
 

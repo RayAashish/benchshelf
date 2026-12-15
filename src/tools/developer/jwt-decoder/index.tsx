@@ -42,7 +42,7 @@ function JwtDecoderView() {
             )
           }
         >
-          Load sample JWT
+          Try an example
         </PrimaryButton>
 
         {decoded && (
@@ -92,6 +92,19 @@ export const tool: Tool = {
   description: "Inspect a JSON Web Token's header and claims safely on your own computer.",
   status: "ready",
   keywords: ["jwt", "token", "decode", "json", "claims", "bearer", "auth"],
+  guide: {
+    whatItDoes:
+      "Inspects JWT authentication token headers, payload claims, and expiry timestamps locally.",
+    steps: [
+      "Paste your JWT string (header.payload.signature) or press Try an example.",
+      "Read the decoded JSON Header and Payload below.",
+      "Click Copy payload if you want to inspect it elsewhere.",
+    ],
+    tips: ["Tokens with an exp claim automatically show whether they are expired or still valid."],
+    goodToKnow:
+      "Never send real auth tokens to web pages — everything here stays offline and does not verify secret signatures.",
+  },
+
   component: JwtDecoderView,
 };
 

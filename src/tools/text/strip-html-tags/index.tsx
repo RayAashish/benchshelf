@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "strip-html-tags",
   name: "Strip HTML Tags",
   category: "text",
-  description: "Strip HTML Tags is planned for a future release of Toolbox.",
+  description: "Strip HTML Tags is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["strip-html-tags", "strip", "html", "tags", "text", "strip html tags"],
   component: PlannedView,

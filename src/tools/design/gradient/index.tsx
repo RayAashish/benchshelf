@@ -120,6 +120,18 @@ export const tool: Tool = {
   description: "Design smooth CSS gradients visually and copy the ready-to-use CSS.",
   status: "ready",
   keywords: ["gradient", "css", "linear", "radial", "colors", "background"],
+  guide: {
+    whatItDoes:
+      "Creates smooth linear or radial CSS gradients and exports the ready-to-paste CSS rule.",
+    steps: [
+      "Choose two or more colours and pick linear or radial direction.",
+      "Adjust angle or colour stops until the preview looks right.",
+      "Copy the generated CSS background code.",
+    ],
+    tips: ["135deg works cleanly for subtle hero cards and buttons."],
+    goodToKnow: "Generates standard CSS gradients with no vendor lock-in.",
+  },
+
   component: GradientGeneratorView,
 };
 

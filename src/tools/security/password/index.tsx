@@ -136,6 +136,18 @@ export const tool: Tool = {
   description: "Create strong, random passwords offline using your computer's CSPRNG.",
   status: "ready",
   keywords: ["password", "random", "security", "strong", "generator", "secret"],
+  guide: {
+    whatItDoes:
+      "Creates strong random passwords and memorable diceware-style passphrases completely offline.",
+    steps: [
+      "Choose length and character options (letters, numbers, symbols, or words).",
+      "Press Generate password.",
+      "Click Copy to put it on your clipboard.",
+    ],
+    tips: ["Passphrases of 4–5 random words are both easy to type and strong."],
+    goodToKnow: "Uses local cryptographic randomness and is never saved to history or disk.",
+  },
+
   component: PasswordGeneratorView,
 };
 

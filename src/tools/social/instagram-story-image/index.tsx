@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "instagram-story-image",
   name: "Instagram Story Image",
   category: "social",
-  description: "Instagram Story Image is planned for a future release of Toolbox.",
+  description: "Instagram Story Image is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "instagram-story-image",

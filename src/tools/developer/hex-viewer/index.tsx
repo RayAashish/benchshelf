@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "hex-viewer",
   name: "Hex Viewer",
   category: "developer",
-  description: "Hex Viewer is planned for a future release of Toolbox.",
+  description: "Hex Viewer is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["hex-viewer", "hex", "viewer", "developer", "hex viewer"],
   component: PlannedView,

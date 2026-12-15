@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "audio-pitch",
   name: "Audio Pitch",
   category: "media",
-  description: "Audio Pitch is planned for a future release of Toolbox.",
+  description: "Audio Pitch is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["audio-pitch", "audio", "pitch", "media", "audio pitch"],
   component: PlannedView,

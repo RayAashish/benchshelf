@@ -143,6 +143,17 @@ export const tool: Tool = {
   description: "Estimate monthly loan payments, total interest, and total repayment locally.",
   status: "ready",
   keywords: ["emi", "loan", "mortgage", "interest", "monthly", "payment", "calculator"],
+  guide: {
+    whatItDoes:
+      "Calculates monthly loan payments (EMI), total interest paid, and total repayment locally.",
+    steps: [
+      "Enter loan principal, annual interest rate (%), and term in months or years.",
+      "Inspect monthly EMI, total interest, and total repayment immediately.",
+    ],
+    tips: ["Try lowering the tenure or comparing rates side by side before choosing a loan."],
+    goodToKnow: "Pure offline math — no financial details are stored or shared.",
+  },
+
   component: EmiCalculatorView,
 };
 

@@ -54,6 +54,8 @@ function UniqueLinesView() {
             onChange={setInput}
             accept={tool.accepts}
             placeholder="apple&#10;banana&#10;Apple&#10;cherry"
+
+            exampleText={"apple\nbanana\napple\norange\nbanana"}
           />
         </div>
 
@@ -134,6 +136,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".txt", ".csv"],
   keywords: ["unique", "dedupe", "duplicate", "lines", "clean", "list"],
+  guide: {
+    whatItDoes:
+      "Removes repeated duplicate lines cleanly while telling you how many duplicates were removed.",
+    steps: [
+      "Paste a list or load a file in step 1.",
+      "Choose whether uppercase/lowercase differences count as duplicates.",
+      "Press Remove duplicates and copy or save your clean list.",
+    ],
+    tips: ["Preserves the first occurrence order so your list stays predictable."],
+    goodToKnow: "Works quickly even on thousands of lines offline.",
+  },
+
   component: UniqueLinesView,
 };
 

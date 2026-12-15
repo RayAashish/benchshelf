@@ -1,5 +1,5 @@
 import { ALL_CATEGORIES, CATEGORY_META } from "../core/constants";
-import { getToolsByCategory } from "../core/registry";
+import { getAllTools, getToolsByCategory } from "../core/registry";
 import { CategoryIcon } from "../core/ui";
 import type { AppRoute } from "./router";
 
@@ -9,6 +9,7 @@ interface CategoriesPageProps {
 }
 
 export function CategoriesPage({ includePlanned, onNavigate }: CategoriesPageProps) {
+  const totalCount = getAllTools({ includePlanned }).length;
   const visibleCategories = ALL_CATEGORIES.map((cat) => ({
     meta: CATEGORY_META[cat],
     count: getToolsByCategory(cat, { includePlanned }).length,
@@ -21,7 +22,8 @@ export function CategoriesPage({ includePlanned, onNavigate }: CategoriesPagePro
           All categories
         </h1>
         <p className="mt-1 text-sm text-[var(--muted)]">
-          Every tool runs locally on your computer.
+          {totalCount} tools across {visibleCategories.length} categories — every tool runs locally
+          on your computer.
         </p>
       </header>
 
@@ -39,7 +41,9 @@ export function CategoriesPage({ includePlanned, onNavigate }: CategoriesPagePro
             <span className="min-w-0 flex-1">
               <span className="flex items-center justify-between gap-2">
                 <span className="text-base font-semibold text-[var(--text)]">{meta.title}</span>
-                <span className="text-xs font-medium text-[var(--muted)]">{count}</span>
+                <span className="text-xs font-medium text-[var(--muted)]">
+                  {count} {count === 1 ? "tool" : "tools"}
+                </span>
               </span>
               <span className="mt-0.5 block truncate text-sm text-[var(--muted)]">
                 {meta.subtitle}

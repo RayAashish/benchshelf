@@ -120,6 +120,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".zip"],
   keywords: ["zip", "extract", "unzip", "archive", "open", "files"],
+  guide: {
+    whatItDoes: "Inspects what is inside a ZIP file and safely extracts entries locally.",
+    steps: [
+      "Drop a .zip archive in step 1.",
+      "Review the list of packed files and sizes.",
+      "Save individual files cleanly to your chosen folder.",
+    ],
+    tips: ["Unsafe path-traversal filenames are automatically rejected for safety."],
+    goodToKnow: "Safe preview let you inspect zip contents without running anything inside.",
+  },
+
   component: ZipExtractView,
 };
 

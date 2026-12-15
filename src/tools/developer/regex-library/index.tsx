@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "regex-library",
   name: "Regex Patterns",
   category: "developer",
-  description: "Regex Patterns is planned for a future release of Toolbox.",
+  description: "Regex Patterns is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["regex-library", "regex", "library", "developer", "regex patterns"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "break-even-calculator",
   name: "Break-even Calculator",
   category: "business",
-  description: "Break-even Calculator is planned for a future release of Toolbox.",
+  description: "Break-even Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "break-even-calculator",

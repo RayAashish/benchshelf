@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "grid-calculator",
   name: "8px Grid Calculator",
   category: "developer",
-  description: "8px Grid Calculator is planned for a future release of Toolbox.",
+  description: "8px Grid Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["grid-calculator", "grid", "calculator", "developer", "8px grid calculator"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "resolution-calculator",
   name: "Resolution Calculator",
   category: "utilities",
-  description: "Resolution Calculator is planned for a future release of Toolbox.",
+  description: "Resolution Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "resolution-calculator",

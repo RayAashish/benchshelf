@@ -38,6 +38,10 @@ function MarkdownPreviewView() {
               rows={12}
               monospace
               placeholder="# Hello world"
+
+              exampleText={
+                "# Benchshelf Notes\n\n- **100% local**\n- Zero uploads\n\n`Everything works offline`"
+              }
             />
           </div>
 
@@ -81,6 +85,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".md", ".markdown", ".txt"],
   keywords: ["markdown", "md", "preview", "html", "render", "notes"],
+  guide: {
+    whatItDoes:
+      "Previews Markdown headings, lists, links, tables, and code locally and exports sanitized HTML.",
+    steps: [
+      "Write or paste Markdown (or load a .md file) in step 1.",
+      "Read the clean formatted preview beside/below.",
+      "Copy HTML or save an HTML file.",
+    ],
+    tips: ["Handy for drafting GitHub README files offline before pushing."],
+    goodToKnow: "Outputs are cleaned with DOMPurify locally.",
+  },
+
   component: MarkdownPreviewView,
 };
 

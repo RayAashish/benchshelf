@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "social-count",
   name: "Social Text Counter",
   category: "social",
-  description: "Social Text Counter is planned for a future release of Toolbox.",
+  description: "Social Text Counter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["social-count", "social", "count", "social text counter"],
   component: PlannedView,

@@ -4,9 +4,20 @@ import type { Category } from "./types";
  * The only outbound link in Toolbox. Opened in the user's default browser
  * strictly when the user clicks "Buy me a coffee".
  */
-export const BUY_ME_A_COFFEE_URL = "https://buymeacoffee.com/toolbox";
+export const BUY_ME_A_COFFEE_URL = "https://buymeacoffee.com/benchshelf";
+export const GITHUB_REPO_URL = "https://github.com/RayAashish/benchshelf";
+export const GITHUB_ISSUES_URL = "https://github.com/RayAashish/benchshelf/issues/new";
+
+export const APP_VERSION = typeof __APP_VERSION__ !== "undefined" ? __APP_VERSION__ : "0.2.0";
+export const GIT_COMMIT = typeof __GIT_COMMIT__ !== "undefined" ? __GIT_COMMIT__ : "dev";
+
+export const PIN_LIMIT = 20;
+export const RECENT_LIMIT = 8;
 
 export const PRIVACY_LINE = "Everything works on your computer. Your files are never uploaded.";
+export const TOOL_PRIVACY_LINE = "Your file stays on this computer.";
+export const PRIVACY_POPOVER_BODY =
+  "Everything runs on this computer. No uploads, no accounts, no tracking. It works with Wi-Fi turned off.";
 
 export type CategoryIconName =
   | "image"

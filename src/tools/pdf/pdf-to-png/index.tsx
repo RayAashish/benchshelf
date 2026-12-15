@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-to-png",
   name: "PDF To PNG",
   category: "pdf",
-  description: "PDF To PNG is planned for a future release of Toolbox.",
+  description: "PDF To PNG is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-to-png", "pdf", "to", "png", "pdf to png"],
   component: PlannedView,

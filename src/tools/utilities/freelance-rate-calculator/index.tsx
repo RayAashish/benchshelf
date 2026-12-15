@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "freelance-rate-calculator",
   name: "Freelance Rate Calculator",
   category: "utilities",
-  description: "Freelance Rate Calculator is planned for a future release of Toolbox.",
+  description: "Freelance Rate Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "freelance-rate-calculator",

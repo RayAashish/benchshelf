@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "css-shadow",
   name: "CSS Shadow",
   category: "design",
-  description: "CSS Shadow is planned for a future release of Toolbox.",
+  description: "CSS Shadow is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["css-shadow", "css", "shadow", "design", "css shadow"],
   component: PlannedView,

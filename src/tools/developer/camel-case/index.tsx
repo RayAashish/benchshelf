@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "camel-case",
   name: "Camel Case",
   category: "developer",
-  description: "Camel Case is planned for a future release of Toolbox.",
+  description: "Camel Case is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["camel-case", "camel", "case", "developer", "camel case"],
   component: PlannedView,

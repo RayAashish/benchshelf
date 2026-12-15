@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "statistics-calculator",
   name: "Statistics Calculator",
   category: "data",
-  description: "Statistics Calculator is planned for a future release of Toolbox.",
+  description: "Statistics Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["statistics-calculator", "statistics", "calculator", "data", "statistics calculator"],
   component: PlannedView,

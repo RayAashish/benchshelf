@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "expense-report",
   name: "Expense Report",
   category: "business",
-  description: "Expense Report is planned for a future release of Toolbox.",
+  description: "Expense Report is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["expense-report", "expense", "report", "business", "expense report"],
   component: PlannedView,

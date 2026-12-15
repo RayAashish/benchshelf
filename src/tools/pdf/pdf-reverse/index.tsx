@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-reverse",
   name: "Reverse PDF Pages",
   category: "pdf",
-  description: "Reverse PDF Pages is planned for a future release of Toolbox.",
+  description: "Reverse PDF Pages is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-reverse", "pdf", "reverse", "reverse pdf pages"],
   component: PlannedView,

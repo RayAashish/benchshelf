@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pin-generator",
   name: "PIN Generator",
   category: "security",
-  description: "PIN Generator is planned for a future release of Toolbox.",
+  description: "PIN Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pin-generator", "pin", "generator", "security", "pin generator"],
   component: PlannedView,

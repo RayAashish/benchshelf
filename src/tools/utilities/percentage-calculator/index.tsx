@@ -111,6 +111,18 @@ export const tool: Tool = {
   description: "Work out discounts, percentages of totals, and percentage increases or drops.",
   status: "ready",
   keywords: ["percentage", "percent", "discount", "increase", "decrease", "calculator"],
+  guide: {
+    whatItDoes:
+      "Solves everyday percent questions: X% of Y, what % X is of Y, and percent increase or decrease.",
+    steps: [
+      "Pick one of the three common percentage calculations.",
+      "Enter your two numbers.",
+      "Read and copy the rounded result immediately.",
+    ],
+    tips: ["Useful for quick discounts, tax math, tips, and grade scores."],
+    goodToKnow: "Calculates instantaneously on your computer.",
+  },
+
   component: PercentageCalculatorView,
 };
 

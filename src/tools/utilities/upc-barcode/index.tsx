@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "upc-barcode",
   name: "UPC-A Barcode",
   category: "utilities",
-  description: "UPC-A Barcode is planned for a future release of Toolbox.",
+  description: "UPC-A Barcode is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["upc-barcode", "upc", "barcode", "utilities", "upc-a barcode"],
   component: PlannedView,

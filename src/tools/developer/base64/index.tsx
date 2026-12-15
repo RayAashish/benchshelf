@@ -46,7 +46,9 @@ function Base64View() {
             onChange={setInput}
             accept={tool.accepts}
             monospace
-            placeholder={mode === "encode" ? "Hello, Toolbox!" : "SGVsbG8sIFRvb2xib3gh"}
+            placeholder={mode === "encode" ? "Hello, Benchshelf!" : "SGVsbG8sIEJlbmNoc2hlbGYh"}
+
+            exampleText={"Everything works on your computer."}
           />
         </div>
 
@@ -114,6 +116,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".txt"],
   keywords: ["base64", "encode", "decode", "utf8", "url-safe"],
+  guide: {
+    whatItDoes:
+      "Encodes plain text to Base64 or decodes Base64 strings back to readable UTF-8 text.",
+    steps: [
+      "Paste plain text or a Base64 string in step 1.",
+      "Pick Encode or Decode in step 2.",
+      "Press Run and copy or save your result.",
+    ],
+    tips: ["Supports full Unicode and emoji text cleanly."],
+    goodToKnow: "Runs offline on your Mac; Base64 is encoding, not encryption.",
+  },
+
   component: Base64View,
 };
 

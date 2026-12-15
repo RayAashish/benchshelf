@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "csv-missing",
   name: "CSV Missing",
   category: "data",
-  description: "CSV Missing is planned for a future release of Toolbox.",
+  description: "CSV Missing is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["csv-missing", "csv", "missing", "data", "csv missing"],
   component: PlannedView,

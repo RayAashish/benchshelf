@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "code-to-image",
   name: "Code To Image",
   category: "developer",
-  description: "Code To Image is planned for a future release of Toolbox.",
+  description: "Code To Image is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["code-to-image", "code", "to", "image", "developer", "code to image"],
   component: PlannedView,

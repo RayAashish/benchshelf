@@ -18,6 +18,7 @@ interface TextFileInputFieldProps {
   accept?: string[];
   monospace?: boolean;
   onFileLoaded?: (file: ToolboxFile) => void;
+  exampleText?: string;
 }
 
 export function TextFileInputField({
@@ -29,6 +30,7 @@ export function TextFileInputField({
   accept,
   monospace = false,
   onFileLoaded,
+  exampleText,
 }: TextFileInputFieldProps) {
   const inputRef = useRef<HTMLInputElement>(null);
   const { consumePendingFile } = useFileTransfer();
@@ -92,14 +94,25 @@ export function TextFileInputField({
           monospace ? "font-mono" : ""
         }`}
       />
-      <div className="flex items-center justify-between gap-2">
-        <button
-          type="button"
-          onClick={() => void handleLoadClick()}
-          className="min-h-[44px] cursor-pointer rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-xs font-medium text-[var(--text)] hover:bg-[var(--surface-subtle)]"
-        >
-          Load from file
-        </button>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => void handleLoadClick()}
+            className="min-h-[44px] cursor-pointer rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-xs font-medium text-[var(--text)] hover:bg-[var(--surface-subtle)]"
+          >
+            Load from file
+          </button>
+          {exampleText && (
+            <button
+              type="button"
+              onClick={() => onChange(exampleText)}
+              className="min-h-[44px] cursor-pointer rounded-xl border border-[var(--border)] bg-[var(--accent-tint)] px-3.5 py-2 text-xs font-semibold text-[var(--accent-tint-text)] hover:opacity-90"
+            >
+              Try an example
+            </button>
+          )}
+        </div>
         {value.length > 0 && (
           <button
             type="button"

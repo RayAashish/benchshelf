@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "laptop-mockup",
   name: "Laptop Mockup",
   category: "images",
-  description: "Laptop Mockup is planned for a future release of Toolbox.",
+  description: "Laptop Mockup is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["laptop-mockup", "laptop", "mockup", "images", "laptop mockup"],
   component: PlannedView,

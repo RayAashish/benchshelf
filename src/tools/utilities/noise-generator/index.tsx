@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "noise-generator",
   name: "White / Pink / Brown Noise",
   category: "utilities",
-  description: "White / Pink / Brown Noise is planned for a future release of Toolbox.",
+  description: "White / Pink / Brown Noise is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["noise-generator", "noise", "generator", "utilities", "white / pink / brown noise"],
   component: PlannedView,

@@ -134,6 +134,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".mp4", ".mov", ".mkv", ".webm", ".avi"],
   keywords: ["video", "compress", "shrink", "mp4", "size", "ffmpeg"],
+  guide: {
+    whatItDoes:
+      "Shrinks large video files locally so they are easy to store, email, or upload cleanly.",
+    steps: [
+      "Drop an MP4, MOV, MKV, or WebM video in step 1.",
+      "Pick Smallest, Balanced, or Best quality in step 2.",
+      "Press Compress video and save the new MP4.",
+    ],
+    tips: ["Balanced usually drops video sizes sharply while keeping sharp playback."],
+    goodToKnow: "Long or 4K videos run locally in a background process using bundled ffmpeg.",
+  },
+
   component: VideoCompressView,
 };
 

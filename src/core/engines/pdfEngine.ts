@@ -1,5 +1,5 @@
 import { PDFDocument, degrees } from "pdf-lib";
-import { detectImageFormat } from "./imageEngine";
+import { detectImageFormat, processImage } from "./imageEngine";
 import { createZipArchive } from "./zipEngine";
 
 let workerConfigured = false;
@@ -161,14 +161,27 @@ export async function rotatePdfBuffer(
   };
 }
 
+export interface ImagesToPdfOptions {
+  pageSize: "fit" | "a4" | "letter";
+  marginMm?: number;
+  maxBytes?: number;
+}
+
 export async function imagesToPdfBuffers(
   images: Array<{ bytes: Uint8Array; name: string }>,
-  pageSize: "fit" | "a4" | "letter"
+  pageSizeOrOptions: "fit" | "a4" | "letter" | ImagesToPdfOptions
 ): Promise<{ bytes: Uint8Array; pageCount: number }> {
   if (images.length === 0) {
     throw new Error("Please choose at least one image.");
   }
+  const opts: ImagesToPdfOptions =
+    typeof pageSizeOrOptions === "string" ? { pageSize: pageSizeOrOptions } : pageSizeOrOptions;
+  const pageSize = opts.pageSize;
+  const marginPt = opts.marginMm !== undefined ? Math.max(0, (opts.marginMm * 72) / 25.4) : 28;
+
   const doc = await PDFDocument.create();
+  doc.setProducer("Benchshelf");
+  doc.setCreator("Benchshelf");
 
   for (const item of images) {
     const fmt = detectImageFormat(item.bytes, item.name);
@@ -176,30 +189,45 @@ export async function imagesToPdfBuffers(
       throw new Error(`${item.name} does not look like a supported image.`);
     }
 
-    let embedded;
-    if (fmt === "jpg") {
-      embedded = await doc.embedJpg(item.bytes);
-    } else if (fmt === "png") {
-      embedded = await doc.embedPng(item.bytes);
-    } else {
-      throw new Error(
-        `Please convert ${item.name} to JPG or PNG first (or use Photos tools in Toolbox).`
-      );
+    let embedBytes = item.bytes;
+    let embedFmt = fmt;
+    if (embedFmt !== "jpg" && embedFmt !== "png") {
+      try {
+        const converted = await processImage(item.bytes, item.name, {
+          operation: "convert",
+          format: "jpg",
+          quality: 90,
+          background: "#FFFFFF",
+        });
+        embedBytes = converted.bytes;
+        embedFmt = "jpg";
+      } catch {
+        throw new Error(
+          `Please convert ${item.name} to JPG or PNG first using Convert image in Benchshelf.`
+        );
+      }
     }
+
+    const embedded =
+      embedFmt === "jpg" ? await doc.embedJpg(embedBytes) : await doc.embedPng(embedBytes);
 
     const imgW = embedded.width;
     const imgH = embedded.height;
 
     if (pageSize === "fit") {
-      const page = doc.addPage([imgW, imgH]);
-      page.drawImage(embedded, { x: 0, y: 0, width: imgW, height: imgH });
+      const page = doc.addPage([imgW + marginPt * 2, imgH + marginPt * 2]);
+      page.drawImage(embedded, {
+        x: marginPt,
+        y: marginPt,
+        width: imgW,
+        height: imgH,
+      });
     } else {
       const [pw, ph] = pageSize === "a4" ? [595.28, 841.89] : [612, 792];
       const page = doc.addPage([pw, ph]);
-      const margin = 28;
-      const maxW = pw - margin * 2;
-      const maxH = ph - margin * 2;
-      const scale = Math.min(maxW / imgW, maxH / imgH, 1);
+      const maxW = Math.max(10, pw - marginPt * 2);
+      const maxH = Math.max(10, ph - marginPt * 2);
+      const scale = Math.min(maxW / imgW, maxH / imgH);
       const drawW = imgW * scale;
       const drawH = imgH * scale;
       page.drawImage(embedded, {
@@ -211,7 +239,11 @@ export async function imagesToPdfBuffers(
     }
   }
 
-  const outBytes = new Uint8Array(await doc.save({ useObjectStreams: true }));
+  let outBytes: Uint8Array = new Uint8Array(await doc.save({ useObjectStreams: true }));
+  if (opts.maxBytes && outBytes.byteLength > opts.maxBytes) {
+    const compressed = await compressPdfToTargetSize(outBytes, { maxBytes: opts.maxBytes });
+    outBytes = compressed.bytes;
+  }
   return { bytes: outBytes, pageCount: doc.getPageCount() };
 }
 
@@ -331,8 +363,8 @@ export async function compressPdfBuffer(
   doc.setAuthor("");
   doc.setSubject("");
   doc.setKeywords([]);
-  doc.setProducer("Toolbox");
-  doc.setCreator("Toolbox");
+  doc.setProducer("Benchshelf");
+  doc.setCreator("Benchshelf");
 
   const losslessBytes = new Uint8Array(await doc.save({ useObjectStreams: true }));
   const pageCount = doc.getPageCount();
@@ -386,4 +418,120 @@ export async function compressPdfBuffer(
   }
 
   return { bytes: losslessBytes, pageCount, method: "lossless" };
+}
+
+/**
+ * Compresses a PDF to stay under `maxBytes` (trying lossless stream compression first,
+ * then stepping down page raster scale & JPEG quality if needed).
+ */
+export async function compressPdfToTargetSize(
+  bytes: Uint8Array,
+  options: { maxBytes: number; minBytes?: number }
+): Promise<{
+  bytes: Uint8Array;
+  pageCount: number;
+  method: "lossless" | "rasterized";
+  scaleUsed?: number;
+}> {
+  if (options.maxBytes < 1024) {
+    throw new Error("Target limit is too small for a valid PDF file. Try at least 2 KB.");
+  }
+  if (options.minBytes && options.minBytes > options.maxBytes) {
+    throw new Error("Minimum size must be smaller than maximum size.");
+  }
+
+  const doc = await loadPdfDocument(bytes);
+  const pageCount = doc.getPageCount();
+  doc.setTitle("");
+  doc.setAuthor("");
+  doc.setSubject("");
+  doc.setKeywords([]);
+  doc.setProducer("Benchshelf");
+  doc.setCreator("Benchshelf");
+
+  const losslessBytes = new Uint8Array(await doc.save({ useObjectStreams: true }));
+  if (losslessBytes.byteLength <= options.maxBytes) {
+    return { bytes: losslessBytes, pageCount, method: "lossless" };
+  }
+
+  if (typeof document === "undefined") {
+    throw new Error(
+      `Lossless PDF optimization reached ${(losslessBytes.byteLength / 1024).toFixed(1)} KB, above your ${(options.maxBytes / 1024).toFixed(1)} KB limit. Raster compression runs inside the desktop app window.`
+    );
+  }
+
+  const pdfjs = await getPdfJs();
+  const copy = new Uint8Array(bytes.byteLength);
+  copy.set(bytes);
+  const pdf = await pdfjs.getDocument({ data: copy, useWorkerFetch: false }).promise;
+
+  let smallestSeen = losslessBytes.byteLength;
+  const scales = [1.35, 1.0, 0.8, 0.65, 0.5];
+
+  for (const scale of scales) {
+    // Render page canvases once per scale step, then binary search JPEG quality
+    const renderedPages: Array<{ canvas: HTMLCanvasElement; origW: number; origH: number }> = [];
+    for (let i = 1; i <= pdf.numPages; i++) {
+      const page = await pdf.getPage(i);
+      const origVp = page.getViewport({ scale: 1.0 });
+      const viewport = page.getViewport({ scale });
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.max(1, Math.floor(viewport.width));
+      canvas.height = Math.max(1, Math.floor(viewport.height));
+      const ctx = canvas.getContext("2d");
+      if (!ctx) throw new Error("Canvas context unavailable.");
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      await page.render({ canvas, canvasContext: ctx, viewport }).promise;
+      renderedPages.push({ canvas, origW: origVp.width, origH: origVp.height });
+    }
+
+    let lo = 15;
+    let hi = 88;
+    let bestAtScale: Uint8Array | null = null;
+
+    while (lo <= hi) {
+      const mid = Math.floor((lo + hi) / 2);
+      const q = mid / 100;
+      const outDoc = await PDFDocument.create();
+      outDoc.setProducer("Benchshelf");
+      outDoc.setCreator("Benchshelf");
+
+      for (const rp of renderedPages) {
+        const blob = await new Promise<Blob>((resolve, reject) => {
+          rp.canvas.toBlob(
+            (b) => (b ? resolve(b) : reject(new Error("Could not encode PDF page."))),
+            "image/jpeg",
+            q
+          );
+        });
+        const jpgBytes = new Uint8Array(await blob.arrayBuffer());
+        const embedded = await outDoc.embedJpg(jpgBytes);
+        const page = outDoc.addPage([rp.origW, rp.origH]);
+        page.drawImage(embedded, { x: 0, y: 0, width: rp.origW, height: rp.origH });
+      }
+
+      const candidate = new Uint8Array(await outDoc.save({ useObjectStreams: true }));
+      smallestSeen = Math.min(smallestSeen, candidate.byteLength);
+      if (candidate.byteLength <= options.maxBytes) {
+        bestAtScale = candidate;
+        lo = mid + 1;
+      } else {
+        hi = mid - 1;
+      }
+    }
+
+    if (bestAtScale) {
+      return {
+        bytes: bestAtScale,
+        pageCount,
+        method: "rasterized",
+        scaleUsed: scale,
+      };
+    }
+  }
+
+  throw new Error(
+    `Could not compress this ${pageCount}-page PDF under ${(options.maxBytes / 1024).toFixed(1)} KB (smallest possible output was ${(smallestSeen / 1024).toFixed(1)} KB). Try splitting pages first or choosing a higher limit.`
+  );
 }

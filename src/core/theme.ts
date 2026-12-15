@@ -1,7 +1,8 @@
 export type ThemeMode = "system" | "light" | "dark";
 export type ResolvedTheme = "light" | "dark";
 
-const THEME_STORAGE_KEY = "toolbox.theme";
+const THEME_STORAGE_KEY = "benchshelf.theme";
+const LEGACY_THEME_STORAGE_KEY = "toolbox.theme";
 
 /**
  * Canonical color pairs tested for WCAG AA (>= 4.5:1) in tests/contrast.test.ts.
@@ -57,7 +58,9 @@ export const THEME_TOKENS = {
 export function getSavedThemeMode(): ThemeMode {
   if (typeof window === "undefined") return "system";
   try {
-    const raw = window.localStorage.getItem(THEME_STORAGE_KEY);
+    const raw =
+      window.localStorage.getItem(THEME_STORAGE_KEY) ??
+      window.localStorage.getItem(LEGACY_THEME_STORAGE_KEY);
     if (raw === "light" || raw === "dark" || raw === "system") {
       return raw;
     }

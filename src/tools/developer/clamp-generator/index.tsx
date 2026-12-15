@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "clamp-generator",
   name: "CSS clamp() Generator",
   category: "developer",
-  description: "CSS clamp() Generator is planned for a future release of Toolbox.",
+  description: "CSS clamp() Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["clamp-generator", "clamp", "generator", "developer", "css clamp() generator"],
   component: PlannedView,

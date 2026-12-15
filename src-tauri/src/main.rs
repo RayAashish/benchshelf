@@ -2,5 +2,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
-    toolbox_lib::run();
+    benchshelf_lib::run();
 }

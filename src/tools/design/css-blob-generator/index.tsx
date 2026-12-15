@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "css-blob-generator",
   name: "CSS Blob Generator",
   category: "design",
-  description: "CSS Blob Generator is planned for a future release of Toolbox.",
+  description: "CSS Blob Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["css-blob-generator", "css", "blob", "generator", "design", "css blob generator"],
   component: PlannedView,

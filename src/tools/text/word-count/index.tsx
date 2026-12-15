@@ -36,6 +36,10 @@ function WordCountView() {
             accept={tool.accepts}
             rows={8}
             placeholder="Start typing, paste text, or load a .txt / .md file..."
+
+            exampleText={
+              "Benchshelf helps you resize photos, merge PDFs, and clean text right on your computer."
+            }
           />
         </div>
 
@@ -63,6 +67,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".txt", ".md"],
   keywords: ["word", "count", "character", "reading time", "length", "text"],
+  guide: {
+    whatItDoes:
+      "Counts words, characters, sentences, lines, paragraphs, and estimated reading time offline.",
+    steps: [
+      "Paste or type text (or load a document text file).",
+      "Inspect exact live word, character, and reading-time counters below.",
+      "Copy statistics or adjust text until you hit your limit.",
+    ],
+    tips: ["Use Characters without spaces vs with spaces when matching essay or portal limits."],
+    goodToKnow: "Zero analytics — nothing you write leaves your computer.",
+  },
+
   component: WordCountView,
 };
 

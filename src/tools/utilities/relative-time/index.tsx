@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "relative-time",
   name: "Relative Time",
   category: "utilities",
-  description: "Relative Time is planned for a future release of Toolbox.",
+  description: "Relative Time is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["relative-time", "relative", "time", "utilities", "relative time"],
   component: PlannedView,

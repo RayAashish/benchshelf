@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "commission-calculator",
   name: "Commission Calculator",
   category: "business",
-  description: "Commission Calculator is planned for a future release of Toolbox.",
+  description: "Commission Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "commission-calculator",

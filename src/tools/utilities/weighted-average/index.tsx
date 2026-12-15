@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "weighted-average",
   name: "Weighted Average",
   category: "utilities",
-  description: "Weighted Average is planned for a future release of Toolbox.",
+  description: "Weighted Average is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["weighted-average", "weighted", "average", "utilities", "weighted average"],
   component: PlannedView,

@@ -162,6 +162,21 @@ export const tool: Tool = {
   description: "Convert length, weight, temperature, area, volume, speed, and data sizes.",
   status: "ready",
   keywords: ["unit", "convert", "length", "weight", "temperature", "miles", "km", "celsius"],
+  guide: {
+    whatItDoes:
+      "Converts common length, weight, temperature, area, volume, speed, and data units offline.",
+    steps: [
+      "Pick a measurement group (Length, Weight, Temperature, etc.).",
+      "Enter a value and select From / To units.",
+      "Read and copy the converted value cleanly.",
+    ],
+    tips: [
+      "Great for cooking conversions, paper dimensions (inches/mm), and storage sizes (MB/GB).",
+    ],
+    goodToKnow:
+      "Fixed offline conversion constants only; currency conversion is excluded to keep the app 100% offline.",
+  },
+
   component: UnitsConverterView,
 };
 

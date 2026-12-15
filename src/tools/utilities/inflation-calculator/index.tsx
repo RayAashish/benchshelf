@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "inflation-calculator",
   name: "Inflation Calculator",
   category: "utilities",
-  description: "Inflation Calculator is planned for a future release of Toolbox.",
+  description: "Inflation Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "inflation-calculator",

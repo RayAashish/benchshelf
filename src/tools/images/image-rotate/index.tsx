@@ -16,6 +16,7 @@ import {
 } from "../../../core/runtime/fileTypes";
 import type { Tool } from "../../../core/types";
 import {
+  BeforeAfterPreview,
   DropZone,
   FileCard,
   MoreOptions,
@@ -48,6 +49,8 @@ function ImageRotateView() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<{
+    beforeBytes: Uint8Array;
+    beforeMime: string;
     bytes: Uint8Array;
     filename: string;
     width: number;
@@ -78,6 +81,8 @@ function ImageRotateView() {
         quality: 92,
       });
       setResult({
+        beforeBytes: inputBytes,
+        beforeMime: FORMAT_TO_MIME[fmt],
         bytes: out.bytes,
         filename: replaceExtension(file.name, out.format, "-rotated"),
         width: out.width,
@@ -147,14 +152,23 @@ function ImageRotateView() {
         </PrimaryButton>
 
         {result && (
-          <ResultBar
-            headline={`Done. ${result.label}`}
-            detail={`${result.width} × ${result.height} px · ${formatBytes(result.bytes.byteLength)}`}
-            actionLabel="Save"
-            onAction={() =>
-              void saveOutputFile(result.bytes, result.filename, FORMAT_TO_MIME[result.format])
-            }
-          />
+          <div className="space-y-4">
+            <ResultBar
+              headline={`Done. ${result.label}`}
+              detail={`${result.width} × ${result.height} px · ${formatBytes(result.bytes.byteLength)}`}
+              actionLabel="Save"
+              onAction={() =>
+                void saveOutputFile(result.bytes, result.filename, FORMAT_TO_MIME[result.format])
+              }
+            />
+            <BeforeAfterPreview
+              beforeBytes={result.beforeBytes}
+              beforeMime={result.beforeMime}
+              afterBytes={result.bytes}
+              afterMime={FORMAT_TO_MIME[result.format]}
+              afterMeta={`${result.width} × ${result.height} px`}
+            />
+          </div>
         )}
       </div>
     </ToolLayout>
@@ -169,6 +183,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".jpg", ".jpeg", ".png", ".webp"],
   keywords: ["rotate", "flip", "turn", "orientation", "mirror", "image"],
+  guide: {
+    whatItDoes:
+      "Rotates images 90° clockwise, 90° counter-clockwise, 180°, or flips them horizontally/vertically.",
+    steps: [
+      "Drop an image in step 1.",
+      "Select Rotate 90°, Flip horizontal, or another turn option.",
+      "Press Apply and save the turned image.",
+    ],
+    tips: ["Great for fixing sideways scans before converting them to PDF."],
+    goodToKnow: "Runs directly on your computer without losing original files.",
+  },
+
   component: ImageRotateView,
 };
 

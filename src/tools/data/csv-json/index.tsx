@@ -54,6 +54,8 @@ function CsvToJsonView() {
             accept={tool.accepts}
             monospace
             placeholder="name,role,city&#10;Ada,Mathematician,London"
+
+            exampleText={"name,role,city\nAda,Engineer,London\nLinus,Maintainer,Helsinki"}
           />
         </div>
 
@@ -142,6 +144,20 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".csv", ".tsv"],
   keywords: ["csv", "tsv", "json", "convert", "spreadsheet", "table"],
+  guide: {
+    whatItDoes: "Turns comma-separated spreadsheet text or CSV files into structured JSON arrays.",
+    steps: [
+      "Paste CSV text or load a .csv file in step 1.",
+      "Choose whether you want formatted JSON or compact JSON.",
+      "Press Convert and copy or save the JSON file.",
+    ],
+    tips: [
+      "Use Try an example first to see how headers turn into JSON keys.",
+      "Open More options if your file uses semicolons or tabs instead of commas.",
+    ],
+    goodToKnow: "Assumes the first row holds column headers unless turned off in options.",
+  },
+
   component: CsvToJsonView,
 };
 

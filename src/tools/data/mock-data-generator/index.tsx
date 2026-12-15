@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "mock-data-generator",
   name: "Mock Data Generator",
   category: "data",
-  description: "Mock Data Generator is planned for a future release of Toolbox.",
+  description: "Mock Data Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["mock-data-generator", "mock", "data", "generator", "mock data generator"],
   component: PlannedView,

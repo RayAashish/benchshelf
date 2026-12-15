@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "random-hex",
   name: "Random Hex Generator",
   category: "security",
-  description: "Random Hex Generator is planned for a future release of Toolbox.",
+  description: "Random Hex Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["random-hex", "random", "hex", "security", "random hex generator"],
   component: PlannedView,

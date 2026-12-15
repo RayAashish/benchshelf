@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "number-base-converter",
   name: "Number Base Converter",
   category: "developer",
-  description: "Number Base Converter is planned for a future release of Toolbox.",
+  description: "Number Base Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "number-base-converter",

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "keyword-match",
   name: "Job Keyword Matcher",
   category: "career",
-  description: "Job Keyword Matcher is planned for a future release of Toolbox.",
+  description: "Job Keyword Matcher is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["keyword-match", "keyword", "match", "career", "job keyword matcher"],
   component: PlannedView,

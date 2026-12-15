@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-compare",
   name: "Image Compare",
   category: "images",
-  description: "Image Compare is planned for a future release of Toolbox.",
+  description: "Image Compare is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["image-compare", "image", "compare", "images", "image compare"],
   component: PlannedView,

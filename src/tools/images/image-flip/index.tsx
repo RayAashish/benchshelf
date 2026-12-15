@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-flip",
   name: "Image Flip",
   category: "images",
-  description: "Image Flip is planned for a future release of Toolbox.",
+  description: "Image Flip is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["image-flip", "image", "flip", "images", "image flip"],
   component: PlannedView,

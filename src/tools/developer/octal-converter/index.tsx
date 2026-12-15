@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "octal-converter",
   name: "Octal Converter",
   category: "developer",
-  description: "Octal Converter is planned for a future release of Toolbox.",
+  description: "Octal Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["octal-converter", "octal", "converter", "developer", "octal converter"],
   component: PlannedView,

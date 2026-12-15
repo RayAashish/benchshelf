@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "prime-checker",
   name: "Prime Number Checker",
   category: "utilities",
-  description: "Prime Number Checker is planned for a future release of Toolbox.",
+  description: "Prime Number Checker is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["prime-checker", "prime", "checker", "utilities", "prime number checker"],
   component: PlannedView,

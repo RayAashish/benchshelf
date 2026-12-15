@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-bates",
   name: "PDF Bates",
   category: "pdf",
-  description: "PDF Bates is planned for a future release of Toolbox.",
+  description: "PDF Bates is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-bates", "pdf", "bates", "pdf bates"],
   component: PlannedView,

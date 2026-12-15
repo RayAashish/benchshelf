@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "green-screen-remover",
   name: "Green Screen Remover",
   category: "images",
-  description: "Green Screen Remover is planned for a future release of Toolbox.",
+  description: "Green Screen Remover is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "green-screen-remover",

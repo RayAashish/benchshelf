@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "reverse-lines",
   name: "Reverse Lines",
   category: "text",
-  description: "Reverse Lines is planned for a future release of Toolbox.",
+  description: "Reverse Lines is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["reverse-lines", "reverse", "lines", "text", "reverse lines"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "exponent-calculator",
   name: "Exponent & Root Calculator",
   category: "utilities",
-  description: "Exponent & Root Calculator is planned for a future release of Toolbox.",
+  description: "Exponent & Root Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "exponent-calculator",

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "css-pattern-generator",
   name: "CSS Pattern Generator",
   category: "images",
-  description: "CSS Pattern Generator is planned for a future release of Toolbox.",
+  description: "CSS Pattern Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "css-pattern-generator",

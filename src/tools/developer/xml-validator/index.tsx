@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "xml-validator",
   name: "XML Validator",
   category: "developer",
-  description: "XML Validator is planned for a future release of Toolbox.",
+  description: "XML Validator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["xml-validator", "xml", "validator", "developer", "xml validator"],
   component: PlannedView,

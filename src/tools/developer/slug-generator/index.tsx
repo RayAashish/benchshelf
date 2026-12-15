@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "slug-generator",
   name: "Slug Generator",
   category: "developer",
-  description: "Slug Generator is planned for a future release of Toolbox.",
+  description: "Slug Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["slug-generator", "slug", "generator", "developer", "slug generator"],
   component: PlannedView,

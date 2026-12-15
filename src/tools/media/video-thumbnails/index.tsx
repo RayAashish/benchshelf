@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "video-thumbnails",
   name: "Video Thumbnails",
   category: "media",
-  description: "Video Thumbnails is planned for a future release of Toolbox.",
+  description: "Video Thumbnails is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["video-thumbnails", "video", "thumbnails", "media", "video thumbnails"],
   component: PlannedView,

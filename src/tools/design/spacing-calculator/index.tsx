@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "spacing-calculator",
   name: "Spacing Calculator",
   category: "design",
-  description: "Spacing Calculator is planned for a future release of Toolbox.",
+  description: "Spacing Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["spacing-calculator", "spacing", "calculator", "design", "spacing calculator"],
   component: PlannedView,

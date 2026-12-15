@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "query-string-builder",
   name: "Query String Builder",
   category: "developer",
-  description: "Query String Builder is planned for a future release of Toolbox.",
+  description: "Query String Builder is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "query-string-builder",

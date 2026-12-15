@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "signature-extractor",
   name: "Signature Extractor",
   category: "images",
-  description: "Signature Extractor is planned for a future release of Toolbox.",
+  description: "Signature Extractor is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["signature-extractor", "signature", "extractor", "images", "signature extractor"],
   component: PlannedView,

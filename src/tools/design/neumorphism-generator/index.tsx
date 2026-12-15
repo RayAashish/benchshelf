@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "neumorphism-generator",
   name: "Neumorphism Generator",
   category: "design",
-  description: "Neumorphism Generator is planned for a future release of Toolbox.",
+  description: "Neumorphism Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "neumorphism-generator",

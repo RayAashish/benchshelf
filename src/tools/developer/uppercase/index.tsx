@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "uppercase",
   name: "Uppercase",
   category: "developer",
-  description: "Uppercase is planned for a future release of Toolbox.",
+  description: "Uppercase is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["uppercase", "developer"],
   component: PlannedView,

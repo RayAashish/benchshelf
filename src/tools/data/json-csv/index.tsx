@@ -46,6 +46,10 @@ function JsonToCsvView() {
             accept={tool.accepts}
             monospace
             placeholder='[{"name":"Ada","city":"London"}]'
+
+            exampleText={
+              '[{"name":"Ada","role":"Engineer"},{"name":"Grace","role":"Compiler Pioneer"}]'
+            }
           />
         </div>
 
@@ -102,6 +106,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".json"],
   keywords: ["json", "csv", "tsv", "export", "spreadsheet", "table"],
+  guide: {
+    whatItDoes: "Flattens an array of JSON objects into a clean CSV spreadsheet file.",
+    steps: [
+      "Paste a JSON array or load a .json file in step 1.",
+      "Choose delimiter options if needed.",
+      "Press Convert to CSV and copy or download the .csv file.",
+    ],
+    tips: ["Works best with an array of flat objects like [{ name: 'Ana', age: 30 }]."],
+    goodToKnow: "Values containing commas or line breaks are safely quoted.",
+  },
+
   component: JsonToCsvView,
 };
 

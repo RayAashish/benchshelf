@@ -47,6 +47,82 @@ pub fn write_file_bytes(path: String, bytes: Vec<u8>) -> Result<(), String> {
     fs::write(&path, bytes).map_err(|e| format!("Could not save file: {e}"))
 }
 
+fn sanitize_single_filename(raw: &str) -> String {
+    let base = Path::new(raw)
+        .file_name()
+        .and_then(|s| s.to_str())
+        .unwrap_or("output.bin")
+        .trim();
+    if base.is_empty() || base == "." || base == ".." {
+        "output.bin".to_string()
+    } else {
+        base.to_string()
+    }
+}
+
+pub fn pick_non_overwriting_path(dir: &Path, file_name: &str) -> PathBuf {
+    let clean = sanitize_single_filename(file_name);
+    let initial = dir.join(&clean);
+    if !initial.exists() {
+        return initial;
+    }
+    let path_obj = Path::new(&clean);
+    let stem = path_obj
+        .file_stem()
+        .and_then(|s| s.to_str())
+        .unwrap_or("output");
+    let ext = path_obj.extension().and_then(|s| s.to_str());
+    for i in 1..=9999u32 {
+        let candidate_name = match ext {
+            Some(e) if !e.is_empty() => format!("{stem}-{i}.{e}"),
+            _ => format!("{stem}-{i}"),
+        };
+        let candidate = dir.join(candidate_name);
+        if !candidate.exists() {
+            return candidate;
+        }
+    }
+    dir.join(format!("{stem}-copy"))
+}
+
+/// Saves bytes into `dir` using a non-overwriting filename (`stem-1.ext`, etc. if needed).
+#[tauri::command]
+pub fn write_file_unique_bytes(
+    dir: String,
+    file_name: String,
+    bytes: Vec<u8>,
+) -> Result<String, String> {
+    let dir_path = PathBuf::from(&dir);
+    if !dir_path.is_dir() {
+        return Err("That output folder does not exist.".to_string());
+    }
+    let target = pick_non_overwriting_path(&dir_path, &file_name);
+    fs::write(&target, bytes).map_err(|e| format!("Could not save file: {e}"))?;
+    Ok(target.to_string_lossy().to_string())
+}
+
+/// Reveals an existing local file in macOS Finder (or OS file manager).
+#[tauri::command]
+pub fn reveal_in_finder(path: String) -> Result<(), String> {
+    let target = Path::new(&path);
+    if !target.exists() {
+        return Err("Saved file could not be found on disk.".to_string());
+    }
+    #[cfg(target_os = "macos")]
+    {
+        std::process::Command::new("/usr/bin/open")
+            .args(["-R", &path])
+            .status()
+            .map_err(|e| format!("Could not open Finder: {e}"))?;
+        Ok(())
+    }
+    #[cfg(not(target_os = "macos"))]
+    {
+        let _ = target;
+        Ok(())
+    }
+}
+
 #[tauri::command]
 pub fn get_file_metadata(path: String) -> Result<FileMetadata, String> {
     let meta = fs::metadata(&path).map_err(|e| format!("Could not inspect file: {e}"))?;
@@ -241,5 +317,20 @@ mod tests {
             bytes: b"nope".to_vec(),
         }];
         assert!(create_zip_bytes(&bad, "balanced").is_err());
+    }
+
+    #[test]
+    fn non_overwriting_path_adds_numeric_suffix() {
+        let dir = tempfile::tempdir().unwrap();
+        let first = pick_non_overwriting_path(dir.path(), "photo.jpg");
+        assert_eq!(first.file_name().unwrap(), "photo.jpg");
+        fs::write(&first, b"1").unwrap();
+
+        let second = pick_non_overwriting_path(dir.path(), "photo.jpg");
+        assert_eq!(second.file_name().unwrap(), "photo-1.jpg");
+        fs::write(&second, b"2").unwrap();
+
+        let third = pick_non_overwriting_path(dir.path(), "photo.jpg");
+        assert_eq!(third.file_name().unwrap(), "photo-2.jpg");
     }
 }

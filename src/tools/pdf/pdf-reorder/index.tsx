@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-reorder",
   name: "PDF Reorder",
   category: "pdf",
-  description: "PDF Reorder is planned for a future release of Toolbox.",
+  description: "PDF Reorder is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-reorder", "pdf", "reorder", "pdf reorder"],
   component: PlannedView,

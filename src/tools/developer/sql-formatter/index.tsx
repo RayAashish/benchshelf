@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "sql-formatter",
   name: "SQL Formatter",
   category: "developer",
-  description: "SQL Formatter is planned for a future release of Toolbox.",
+  description: "SQL Formatter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["sql-formatter", "sql", "formatter", "developer", "sql formatter"],
   component: PlannedView,

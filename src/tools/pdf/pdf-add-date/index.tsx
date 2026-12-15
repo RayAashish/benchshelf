@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-add-date",
   name: "PDF Add Date",
   category: "pdf",
-  description: "PDF Add Date is planned for a future release of Toolbox.",
+  description: "PDF Add Date is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-add-date", "pdf", "add", "date", "pdf add date"],
   component: PlannedView,

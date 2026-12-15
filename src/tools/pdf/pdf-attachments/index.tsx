@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-attachments",
   name: "PDF Attachments",
   category: "pdf",
-  description: "PDF Attachments is planned for a future release of Toolbox.",
+  description: "PDF Attachments is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-attachments", "pdf", "attachments", "pdf attachments"],
   component: PlannedView,

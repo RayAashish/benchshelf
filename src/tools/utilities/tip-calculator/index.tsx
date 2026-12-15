@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "tip-calculator",
   name: "Tip Calculator",
   category: "utilities",
-  description: "Tip Calculator is planned for a future release of Toolbox.",
+  description: "Tip Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["tip-calculator", "tip", "calculator", "utilities", "tip calculator"],
   component: PlannedView,

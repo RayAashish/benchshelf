@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-border",
   name: "Image Border",
   category: "images",
-  description: "Image Border is planned for a future release of Toolbox.",
+  description: "Image Border is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["image-border", "image", "border", "images", "image border"],
   component: PlannedView,

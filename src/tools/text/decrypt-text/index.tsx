@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "decrypt-text",
   name: "Decrypt Text",
   category: "text",
-  description: "Decrypt Text is planned for a future release of Toolbox.",
+  description: "Decrypt Text is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["decrypt-text", "decrypt", "text", "decrypt text"],
   component: PlannedView,

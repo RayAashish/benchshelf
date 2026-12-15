@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "text-shadow-generator",
   name: "Text Shadow Generator",
   category: "design",
-  description: "Text Shadow Generator is planned for a future release of Toolbox.",
+  description: "Text Shadow Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "text-shadow-generator",

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "youtube-thumbnail-image",
   name: "Youtube Thumbnail Image",
   category: "social",
-  description: "Youtube Thumbnail Image is planned for a future release of Toolbox.",
+  description: "Youtube Thumbnail Image is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "youtube-thumbnail-image",

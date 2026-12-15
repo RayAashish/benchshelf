@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-combine",
   name: "Image Combine",
   category: "images",
-  description: "Image Combine is planned for a future release of Toolbox.",
+  description: "Image Combine is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["image-combine", "image", "combine", "images", "image combine"],
   component: PlannedView,

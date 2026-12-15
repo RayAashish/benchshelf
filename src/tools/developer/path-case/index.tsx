@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "path-case",
   name: "Path Case",
   category: "developer",
-  description: "Path Case is planned for a future release of Toolbox.",
+  description: "Path Case is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["path-case", "path", "case", "developer", "path case"],
   component: PlannedView,

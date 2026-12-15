@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "nanoid-generator",
   name: "Nano ID Generator",
   category: "developer",
-  description: "Nano ID Generator is planned for a future release of Toolbox.",
+  description: "Nano ID Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["nanoid-generator", "nanoid", "generator", "developer", "nano id generator"],
   component: PlannedView,

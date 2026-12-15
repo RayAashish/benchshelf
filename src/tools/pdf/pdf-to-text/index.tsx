@@ -120,6 +120,19 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".pdf"],
   keywords: ["pdf", "text", "extract", "copy", "txt", "read"],
+  guide: {
+    whatItDoes: "Extracts selectable text cleanly from digital PDF pages into plain text.",
+    steps: [
+      "Drop a PDF in step 1.",
+      "Press Extract text.",
+      "Copy the extracted text or save it as a .txt file.",
+    ],
+    tips: [
+      "If your PDF is a scanned photo with zero selectable text, render pages to images and use Image to text (OCR).",
+    ],
+    goodToKnow: "Runs locally via the bundled pdf.js engine.",
+  },
+
   component: PdfToTextView,
 };
 

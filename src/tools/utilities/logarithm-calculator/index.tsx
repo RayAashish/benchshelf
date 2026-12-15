@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "logarithm-calculator",
   name: "Logarithm Calculator",
   category: "utilities",
-  description: "Logarithm Calculator is planned for a future release of Toolbox.",
+  description: "Logarithm Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "logarithm-calculator",

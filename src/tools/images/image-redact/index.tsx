@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-redact",
   name: "Image Redact",
   category: "images",
-  description: "Image Redact is planned for a future release of Toolbox.",
+  description: "Image Redact is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["image-redact", "image", "redact", "images", "image redact"],
   component: PlannedView,

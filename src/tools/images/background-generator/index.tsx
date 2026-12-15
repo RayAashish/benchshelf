@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "background-generator",
   name: "Background Generator",
   category: "images",
-  description: "Background Generator is planned for a future release of Toolbox.",
+  description: "Background Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["background-generator", "background", "generator", "images", "background generator"],
   component: PlannedView,

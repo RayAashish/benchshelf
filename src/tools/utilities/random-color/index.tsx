@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "random-color",
   name: "Random Color Generator",
   category: "utilities",
-  description: "Random Color Generator is planned for a future release of Toolbox.",
+  description: "Random Color Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["random-color", "random", "color", "utilities", "random color generator"],
   component: PlannedView,

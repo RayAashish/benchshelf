@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "percentile-calculator",
   name: "Percentile Calculator",
   category: "data",
-  description: "Percentile Calculator is planned for a future release of Toolbox.",
+  description: "Percentile Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["percentile-calculator", "percentile", "calculator", "data", "percentile calculator"],
   component: PlannedView,

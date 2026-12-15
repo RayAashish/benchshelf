@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-sign",
   name: "PDF Sign",
   category: "pdf",
-  description: "PDF Sign is planned for a future release of Toolbox.",
+  description: "PDF Sign is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-sign", "pdf", "sign", "pdf sign"],
   component: PlannedView,

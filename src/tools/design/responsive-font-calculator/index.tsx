@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "responsive-font-calculator",
   name: "Responsive Font Calculator",
   category: "design",
-  description: "Responsive Font Calculator is planned for a future release of Toolbox.",
+  description: "Responsive Font Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "responsive-font-calculator",

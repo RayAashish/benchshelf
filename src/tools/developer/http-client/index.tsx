@@ -1,18 +1,20 @@
 import type { Tool } from "../../../core/types";
 import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"HTTP Client"} />;
+function ExcludedView() {
+  return <PlannedToolPlaceholder name="HTTP Client (excluded — requires network requests)" />;
 }
 
 export const tool: Tool = {
   id: "http-client",
   name: "HTTP Client",
   category: "developer",
-  description: "HTTP Client is planned for a future release of Toolbox.",
-  status: "planned",
-  keywords: ["http-client", "http", "client", "developer", "http client"],
-  component: PlannedView,
+  description:
+    "Excluded because sending live HTTP requests breaks the 100% local privacy guarantee.",
+  status: "excluded",
+  tier: "excluded",
+  keywords: ["http", "request", "excluded"],
+  component: ExcludedView,
 };
 
 export default tool;

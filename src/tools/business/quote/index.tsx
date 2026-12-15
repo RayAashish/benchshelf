@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "quote",
   name: "Quote Generator",
   category: "business",
-  description: "Quote Generator is planned for a future release of Toolbox.",
+  description: "Quote Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["quote", "business", "quote generator"],
   component: PlannedView,

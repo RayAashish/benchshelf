@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "csv-analyzer",
   name: "CSV Analyzer",
   category: "data",
-  description: "CSV Analyzer is planned for a future release of Toolbox.",
+  description: "CSV Analyzer is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["csv-analyzer", "csv", "analyzer", "data", "csv analyzer"],
   component: PlannedView,

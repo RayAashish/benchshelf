@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pptx-to-pdf",
   name: "PowerPoint to PDF",
   category: "pdf",
-  description: "PowerPoint to PDF is planned for a future release of Toolbox.",
+  description: "PowerPoint to PDF is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pptx-to-pdf", "pptx", "to", "pdf", "powerpoint to pdf"],
   component: PlannedView,

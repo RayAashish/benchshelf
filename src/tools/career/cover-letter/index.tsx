@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "cover-letter",
   name: "Cover Letter Layout",
   category: "career",
-  description: "Cover Letter Layout is planned for a future release of Toolbox.",
+  description: "Cover Letter Layout is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["cover-letter", "cover", "letter", "career", "cover letter layout"],
   component: PlannedView,

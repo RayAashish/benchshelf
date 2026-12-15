@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "standard-deviation",
   name: "Standard Deviation Calculator",
   category: "data",
-  description: "Standard Deviation Calculator is planned for a future release of Toolbox.",
+  description: "Standard Deviation Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "standard-deviation",

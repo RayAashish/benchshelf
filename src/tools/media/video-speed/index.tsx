@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "video-speed",
   name: "Video Speed",
   category: "media",
-  description: "Video Speed is planned for a future release of Toolbox.",
+  description: "Video Speed is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["video-speed", "video", "speed", "media", "video speed"],
   component: PlannedView,

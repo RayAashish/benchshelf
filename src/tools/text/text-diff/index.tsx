@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "text-diff",
   name: "Text Diff",
   category: "text",
-  description: "Text Diff is planned for a future release of Toolbox.",
+  description: "Text Diff is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["text-diff", "text", "diff", "text diff"],
   component: PlannedView,

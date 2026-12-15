@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "loan-calculator",
   name: "Loan Calculator",
   category: "utilities",
-  description: "Loan Calculator is planned for a future release of Toolbox.",
+  description: "Loan Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["loan-calculator", "loan", "calculator", "utilities", "loan calculator"],
   component: PlannedView,

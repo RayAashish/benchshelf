@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "barcode-generator",
   name: "Barcode Generator",
   category: "utilities",
-  description: "Barcode Generator is planned for a future release of Toolbox.",
+  description: "Barcode Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["barcode-generator", "barcode", "generator", "utilities", "barcode generator"],
   component: PlannedView,

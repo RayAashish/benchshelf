@@ -133,6 +133,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".mp4", ".mov", ".mkv", ".webm", ".avi"],
   keywords: ["video", "convert", "mp4", "mov", "webm", "mkv", "ffmpeg"],
+  guide: {
+    whatItDoes: "Converts videos locally between MP4, WebM, MOV, and MKV containers.",
+    steps: [
+      "Drop your video file in step 1.",
+      "Choose the target container format in step 2.",
+      "Press Convert video and save the new file.",
+    ],
+    tips: ["MP4 (H.264 + AAC) has the widest compatibility across phones, Macs, and web browsers."],
+    goodToKnow: "Transcoding runs 100% locally via the bundled ffmpeg sidecar.",
+  },
+
   component: VideoConverterView,
 };
 

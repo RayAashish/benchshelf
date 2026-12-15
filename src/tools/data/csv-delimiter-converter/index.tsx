@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "csv-delimiter-converter",
   name: "CSV Delimiter Converter",
   category: "data",
-  description: "CSV Delimiter Converter is planned for a future release of Toolbox.",
+  description: "CSV Delimiter Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "csv-delimiter-converter",

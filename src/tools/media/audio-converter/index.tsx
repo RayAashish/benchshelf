@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "audio-converter",
   name: "Audio Converter",
   category: "media",
-  description: "Audio Converter is planned for a future release of Toolbox.",
+  description: "Audio Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["audio-converter", "audio", "converter", "media", "audio converter"],
   component: PlannedView,

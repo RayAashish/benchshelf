@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "json-escape",
   name: "JSON Escape",
   category: "data",
-  description: "JSON Escape is planned for a future release of Toolbox.",
+  description: "JSON Escape is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["json-escape", "json", "escape", "data", "json escape"],
   component: PlannedView,

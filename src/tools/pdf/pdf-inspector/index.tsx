@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-inspector",
   name: "PDF Inspector",
   category: "pdf",
-  description: "PDF Inspector is planned for a future release of Toolbox.",
+  description: "PDF Inspector is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-inspector", "pdf", "inspector", "pdf inspector"],
   component: PlannedView,

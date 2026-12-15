@@ -51,7 +51,7 @@ function RegexTesterView() {
   const [flagI, setFlagI] = useState(true);
   const [flagM, setFlagM] = useState(false);
   const [testText, setTestText] = useState(
-    "Reach out to hello@example.com or support@toolbox.local for help."
+    "Reach out to hello@example.com or support@benchshelf.local for help."
   );
 
   const flags = `${flagG ? "g" : ""}${flagI ? "i" : ""}${flagM ? "m" : ""}`;
@@ -64,7 +64,22 @@ function RegexTesterView() {
     <ToolLayout title={tool.name} description={tool.description} error={error}>
       <div className="space-y-6">
         <div>
-          <StepLabel step={1} label="PATTERN" />
+          <StepLabel
+            step={1}
+            label="PATTERN"
+            rightSlot={
+              <button
+                type="button"
+                onClick={() => {
+                  setPattern("\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b");
+                  setTestText("Contact hello@example.com or help@benchshelf.local anytime.");
+                }}
+                className="cursor-pointer rounded-lg bg-[var(--accent-tint)] px-2.5 py-1 text-xs font-semibold text-[var(--accent-tint-text)] hover:opacity-90"
+              >
+                Try an example
+              </button>
+            }
+          />
           <input
             aria-label="Regular expression pattern"
             type="text"
@@ -149,6 +164,18 @@ export const tool: Tool = {
   description: "Test regular expressions against sample text and inspect every match.",
   status: "ready",
   keywords: ["regex", "regexp", "pattern", "match", "test", "regular expression"],
+  guide: {
+    whatItDoes: "Tests regular expressions against sample text and highlights every match live.",
+    steps: [
+      "Enter a regex pattern in step 1 (or click Try an example).",
+      "Toggle flags like Global (g) or Case-insensitive (i) if needed.",
+      "Paste sample text and review highlighted matches below.",
+    ],
+    tips: ["Hover or read the match list to verify capture groups cleanly."],
+    goodToKnow:
+      "Safely limits runaway matches while running entirely inside your local browser engine.",
+  },
+
   component: RegexTesterView,
 };
 

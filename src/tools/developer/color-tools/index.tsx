@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "color-tools",
   name: "Color Picker",
   category: "developer",
-  description: "Color Picker is planned for a future release of Toolbox.",
+  description: "Color Picker is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["color-tools", "color", "tools", "developer", "color picker"],
   component: PlannedView,

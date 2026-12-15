@@ -1,3 +1,3 @@
-HTTP Client (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Toolbox step layout.
+HTTP Client (excluded).
+Status: excluded — requires outbound HTTP requests by design, violating the 100% local zero-network guarantee.
+See docs/EXCLUDED.md for details.

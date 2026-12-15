@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "px-to-rem",
   name: "px ⇄ rem / em Converter",
   category: "developer",
-  description: "px ⇄ rem / em Converter is planned for a future release of Toolbox.",
+  description: "px ⇄ rem / em Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["px-to-rem", "px", "to", "rem", "developer", "px ⇄ rem / em converter"],
   component: PlannedView,

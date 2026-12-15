@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "timezone-converter",
   name: "Time Zone Converter",
   category: "utilities",
-  description: "Time Zone Converter is planned for a future release of Toolbox.",
+  description: "Time Zone Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["timezone-converter", "timezone", "converter", "utilities", "time zone converter"],
   component: PlannedView,

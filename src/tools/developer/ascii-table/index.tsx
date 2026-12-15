@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "ascii-table",
   name: "ASCII Table",
   category: "developer",
-  description: "ASCII Table is planned for a future release of Toolbox.",
+  description: "ASCII Table is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["ascii-table", "ascii", "table", "developer", "ascii table"],
   component: PlannedView,

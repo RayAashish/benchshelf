@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "css-noise-generator",
   name: "CSS Noise Generator",
   category: "design",
-  description: "CSS Noise Generator is planned for a future release of Toolbox.",
+  description: "CSS Noise Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["css-noise-generator", "css", "noise", "generator", "design", "css noise generator"],
   component: PlannedView,

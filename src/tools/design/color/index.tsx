@@ -111,6 +111,17 @@ export const tool: Tool = {
   description: "Convert colors between HEX, RGB, HSL, and CMYK and check contrast.",
   status: "ready",
   keywords: ["color", "hex", "rgb", "hsl", "cmyk", "contrast", "picker"],
+  guide: {
+    whatItDoes: "Converts colours smoothly between HEX, RGB, and HSL values with instant preview.",
+    steps: [
+      "Pick a colour using the swatch or type any HEX, RGB, or HSL code.",
+      "Inspect the live swatch and converted codes below.",
+      "Click Copy next to whichever colour format you need.",
+    ],
+    tips: ["Short 3-digit hex codes like #36f expand cleanly too."],
+    goodToKnow: "Helps match CSS or design colours without searching online tools.",
+  },
+
   component: ColorConverterView,
 };
 

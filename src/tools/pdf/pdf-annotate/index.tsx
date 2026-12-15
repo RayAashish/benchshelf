@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-annotate",
   name: "PDF Annotate",
   category: "pdf",
-  description: "PDF Annotate is planned for a future release of Toolbox.",
+  description: "PDF Annotate is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-annotate", "pdf", "annotate", "pdf annotate"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "frequency-sweep",
   name: "Frequency Sweep",
   category: "media",
-  description: "Frequency Sweep is planned for a future release of Toolbox.",
+  description: "Frequency Sweep is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["frequency-sweep", "frequency", "sweep", "media", "frequency sweep"],
   component: PlannedView,

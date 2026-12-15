@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "http-headers-reference",
   name: "HTTP Headers Reference",
   category: "developer",
-  description: "HTTP Headers Reference is planned for a future release of Toolbox.",
+  description: "HTTP Headers Reference is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "http-headers-reference",

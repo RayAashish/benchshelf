@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "voice-recorder",
   name: "Voice Recorder",
   category: "media",
-  description: "Voice Recorder is planned for a future release of Toolbox.",
+  description: "Voice Recorder is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["voice-recorder", "voice", "recorder", "media", "voice recorder"],
   component: PlannedView,

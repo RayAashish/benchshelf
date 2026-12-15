@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "url-cleaner",
   name: "URL Cleaner",
   category: "developer",
-  description: "URL Cleaner is planned for a future release of Toolbox.",
+  description: "URL Cleaner is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["url-cleaner", "url", "cleaner", "developer", "url cleaner"],
   component: PlannedView,

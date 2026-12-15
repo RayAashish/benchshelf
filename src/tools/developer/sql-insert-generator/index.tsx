@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "sql-insert-generator",
   name: "SQL INSERT Generator",
   category: "developer",
-  description: "SQL INSERT Generator is planned for a future release of Toolbox.",
+  description: "SQL INSERT Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "sql-insert-generator",

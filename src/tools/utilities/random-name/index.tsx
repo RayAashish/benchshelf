@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "random-name",
   name: "Random Name Generator",
   category: "utilities",
-  description: "Random Name Generator is planned for a future release of Toolbox.",
+  description: "Random Name Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["random-name", "random", "name", "utilities", "random name generator"],
   component: PlannedView,

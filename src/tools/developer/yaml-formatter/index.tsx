@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "yaml-formatter",
   name: "YAML Formatter",
   category: "developer",
-  description: "YAML Formatter is planned for a future release of Toolbox.",
+  description: "YAML Formatter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["yaml-formatter", "yaml", "formatter", "developer", "yaml formatter"],
   component: PlannedView,

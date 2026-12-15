@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "html-minifier",
   name: "HTML Minifier",
   category: "developer",
-  description: "HTML Minifier is planned for a future release of Toolbox.",
+  description: "HTML Minifier is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["html-minifier", "html", "minifier", "developer", "html minifier"],
   component: PlannedView,

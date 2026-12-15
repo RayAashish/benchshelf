@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-resize",
   name: "PDF Resize",
   category: "pdf",
-  description: "PDF Resize is planned for a future release of Toolbox.",
+  description: "PDF Resize is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-resize", "pdf", "resize", "pdf resize"],
   component: PlannedView,

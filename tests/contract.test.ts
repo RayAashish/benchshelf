@@ -13,7 +13,7 @@ interface ManifestEntry {
   slug: string;
   name: string;
   path: string;
-  tier: "v1" | "planned";
+  tier: "v1" | "v2" | "ready" | "planned" | "extra" | "excluded";
   sharesEngineWith: string | null;
 }
 
@@ -21,20 +21,45 @@ const rootDir = process.cwd();
 const manifest = JSON.parse(fs.readFileSync(path.join(rootDir, "tools-manifest.json"), "utf8")) as {
   total: number;
   v1Count: number;
+  v2Count?: number;
+  readyCount: number;
   tools: ManifestEntry[];
 };
 
-describe("559-tool manifest contract", () => {
-  it("loads all 559 tools into the registry", () => {
+describe("569-tool manifest contract", () => {
+  it("loads all manifest tools into the registry", () => {
     const allDiscovered = getAllDiscoveredToolsIncludingPlanned();
-    expect(manifest.tools).toHaveLength(559);
-    expect(allDiscovered).toHaveLength(559);
+    expect(manifest.tools).toHaveLength(569);
+    expect(allDiscovered).toHaveLength(569);
   });
 
-  it("hides planned tools from default registry and search", () => {
+  it("hides planned, alias, and excluded tools from default registry and enforces required guides", () => {
     const readyTools = getAllTools();
-    expect(readyTools.every((t) => t.status === "ready")).toBe(true);
-    expect(readyTools.length).toBeLessThanOrEqual(manifest.v1Count);
+    expect(readyTools.every((t) => t.status === "ready" && !t.aliasOf)).toBe(true);
+    expect(readyTools.length).toBe(manifest.readyCount);
+
+    for (const readyTool of readyTools) {
+      expect(readyTool.guide, `Tool ${readyTool.id} is missing guide`).toBeDefined();
+      expect(readyTool.guide!.whatItDoes.trim().length).toBeGreaterThan(10);
+      expect(readyTool.guide!.steps.length).toBeGreaterThanOrEqual(2);
+      expect(readyTool.guide!.tips.length).toBeGreaterThanOrEqual(1);
+      expect(readyTool.guide!.goodToKnow.trim().length).toBeGreaterThan(10);
+    }
+
+    const withPlanned = getAllTools({ includePlanned: true });
+    expect(withPlanned.every((t) => !t.aliasOf && t.status !== "excluded")).toBe(true);
+
+    const aliasEntry = manifest.tools.find((t) => Boolean(t.sharesEngineWith));
+    expect(aliasEntry).toBeDefined();
+    if (aliasEntry) {
+      expect(readyTools.some((t) => t.id === aliasEntry.slug)).toBe(false);
+    }
+
+    const excludedEntry = manifest.tools.find((t) => t.tier === "excluded");
+    expect(excludedEntry).toBeDefined();
+    if (excludedEntry) {
+      expect(withPlanned.some((t) => t.id === excludedEntry.slug)).toBe(false);
+    }
 
     const plannedEntry = manifest.tools.find((t) => t.tier === "planned")!;
     expect(getToolById(plannedEntry.slug)).toBeUndefined();

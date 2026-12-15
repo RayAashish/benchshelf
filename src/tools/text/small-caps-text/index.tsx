@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "small-caps-text",
   name: "Small Caps Text",
   category: "text",
-  description: "Small Caps Text is planned for a future release of Toolbox.",
+  description: "Small Caps Text is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["small-caps-text", "small", "caps", "text", "small caps text"],
   component: PlannedView,

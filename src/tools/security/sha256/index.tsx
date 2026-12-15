@@ -70,7 +70,21 @@ function Sha256View() {
         </div>
 
         <div>
-          <StepLabel step={2} label={sourceMode === "file" ? "YOUR FILE" : "YOUR TEXT"} />
+          <StepLabel
+            step={2}
+            label={sourceMode === "file" ? "YOUR FILE" : "YOUR TEXT"}
+            rightSlot={
+              sourceMode === "text" ? (
+                <button
+                  type="button"
+                  onClick={() => setText("Benchshelf keeps all files local.")}
+                  className="cursor-pointer rounded-lg bg-[var(--accent-tint)] px-2.5 py-1 text-xs font-semibold text-[var(--accent-tint-text)] hover:opacity-90"
+                >
+                  Try an example
+                </button>
+              ) : undefined
+            }
+          />
           {sourceMode === "file" ? (
             !file ? (
               <DropZone
@@ -157,6 +171,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: ["*"],
   keywords: ["sha256", "sha-256", "hash", "checksum", "verify", "digest", "fingerprint"],
+  guide: {
+    whatItDoes:
+      "Computes SHA-256 fingerprints for files or text and lets you verify downloads against an expected hash.",
+    steps: [
+      "Pick A file or Text, then load your file or paste text.",
+      "Press Compute SHA-256.",
+      "Paste an expected hash in Compare to verify if it matches identically.",
+    ],
+    tips: ["Use this to verify downloaded installers match the publisher's checksum."],
+    goodToKnow: "Streams files directly in Rust so large disk images work smoothly offline.",
+  },
+
   component: Sha256View,
 };
 

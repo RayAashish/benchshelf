@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "screenshot-studio",
   name: "Screenshot Studio",
   category: "images",
-  description: "Screenshot Studio is planned for a future release of Toolbox.",
+  description: "Screenshot Studio is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["screenshot-studio", "screenshot", "studio", "images", "screenshot studio"],
   component: PlannedView,

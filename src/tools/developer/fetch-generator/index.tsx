@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "fetch-generator",
   name: "fetch() Code Generator",
   category: "developer",
-  description: "fetch() Code Generator is planned for a future release of Toolbox.",
+  description: "fetch() Code Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["fetch-generator", "fetch", "generator", "developer", "fetch() code generator"],
   component: PlannedView,

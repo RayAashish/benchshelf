@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "bold-text-generator",
   name: "Bold Text Generator",
   category: "text",
-  description: "Bold Text Generator is planned for a future release of Toolbox.",
+  description: "Bold Text Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["bold-text-generator", "bold", "text", "generator", "bold text generator"],
   component: PlannedView,

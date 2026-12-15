@@ -279,6 +279,21 @@ export const tool: Tool = {
   description: "Format a clean, readable single-page résumé PDF completely offline.",
   status: "ready",
   keywords: ["resume", "cv", "career", "pdf", "job", "ats", "layout"],
+  guide: {
+    whatItDoes:
+      "Formats your work history, skills, and education into a clean single-column ATS-friendly PDF résumé.",
+    steps: [
+      "Fill in your contact details, summary, experience, education, and skills.",
+      "Pick a clean typography spacing option if needed.",
+      "Press Create PDF résumé and save your copy.",
+    ],
+    tips: [
+      "Single-column text layouts parse cleanly in automated job application systems.",
+      "Keep bullet points short and action-oriented.",
+    ],
+    goodToKnow: "Your personal contact info never leaves your computer.",
+  },
+
   component: ResumeView,
 };
 

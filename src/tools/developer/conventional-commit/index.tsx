@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "conventional-commit",
   name: "Conventional Commit Builder",
   category: "developer",
-  description: "Conventional Commit Builder is planned for a future release of Toolbox.",
+  description: "Conventional Commit Builder is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "conventional-commit",

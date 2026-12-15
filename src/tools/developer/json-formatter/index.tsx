@@ -47,6 +47,8 @@ function JsonFormatterView() {
             accept={tool.accepts}
             monospace
             placeholder='{"hello":"world","items":[1,2,3]}'
+
+            exampleText={'{"app":"Benchshelf","localOnly":true,"tools":["compress","merge"]}'}
           />
         </div>
 
@@ -105,6 +107,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".json"],
   keywords: ["json", "format", "pretty", "beautify", "minify", "validate", "lint"],
+  guide: {
+    whatItDoes: "Pretty-prints, validates, and minifies JSON data cleanly on your computer.",
+    steps: [
+      "Paste messy JSON or load a .json file in step 1.",
+      "Choose Format (2 spaces), Format (4 spaces), or Minify.",
+      "Press Format JSON and copy or save the valid output.",
+    ],
+    tips: ["Shows clear syntax line messages if a comma or brace is missing."],
+    goodToKnow: "Safe for private API payloads or local config dumps.",
+  },
+
   component: JsonFormatterView,
 };
 

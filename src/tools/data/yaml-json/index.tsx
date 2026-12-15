@@ -53,7 +53,9 @@ function YamlJsonView() {
             }}
             accept={tool.accepts}
             monospace
-            placeholder="app: Toolbox&#10;localOnly: true"
+            placeholder="app: Benchshelf&#10;localOnly: true"
+
+            exampleText={"app: Benchshelf\nprivacy:\n  localOnly: true\n  telemetry: false"}
           />
         </div>
 
@@ -109,6 +111,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".yaml", ".yml", ".json"],
   keywords: ["yaml", "yml", "json", "config", "convert"],
+  guide: {
+    whatItDoes: "Converts back and forth between human-readable YAML config files and JSON.",
+    steps: [
+      "Paste YAML or JSON text (or load a file) in step 1.",
+      "Pick YAML to JSON or JSON to YAML.",
+      "Press Convert and copy or save the result.",
+    ],
+    tips: ["Great for checking Docker, Kubernetes, or GitHub Actions config files offline."],
+    goodToKnow: "Runs purely in memory on your computer — safe for secret config templates.",
+  },
+
   component: YamlJsonView,
 };
 

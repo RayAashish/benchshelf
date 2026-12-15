@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-to-ico",
   name: "Image to ICO",
   category: "images",
-  description: "Image to ICO is planned for a future release of Toolbox.",
+  description: "Image to ICO is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["image-to-ico", "image", "to", "ico", "images", "image to ico"],
   component: PlannedView,

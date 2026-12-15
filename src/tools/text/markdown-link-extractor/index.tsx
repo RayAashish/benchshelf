@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "markdown-link-extractor",
   name: "Markdown Link Extractor",
   category: "text",
-  description: "Markdown Link Extractor is planned for a future release of Toolbox.",
+  description: "Markdown Link Extractor is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "markdown-link-extractor",

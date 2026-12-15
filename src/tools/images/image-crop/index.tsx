@@ -15,6 +15,7 @@ import {
 } from "../../../core/runtime/fileTypes";
 import type { Tool } from "../../../core/types";
 import {
+  BeforeAfterPreview,
   DropZone,
   FileCard,
   MoreOptions,
@@ -58,6 +59,10 @@ function ImageCropView() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<{
+    beforeBytes: Uint8Array;
+    beforeMime: string;
+    beforeWidth?: number;
+    beforeHeight?: number;
     bytes: Uint8Array;
     filename: string;
     width: number;
@@ -137,6 +142,10 @@ function ImageCropView() {
       });
 
       setResult({
+        beforeBytes: inputBytes,
+        beforeMime: FORMAT_TO_MIME[fmt],
+        beforeWidth: dims?.width,
+        beforeHeight: dims?.height,
         bytes: out.bytes,
         filename: replaceExtension(file.name, out.format, "-cropped"),
         width: out.width,
@@ -222,14 +231,28 @@ function ImageCropView() {
         </PrimaryButton>
 
         {result && (
-          <ResultBar
-            headline={`Done. Cropped to ${result.width} × ${result.height} px`}
-            detail={`File size: ${formatBytes(result.bytes.byteLength)}`}
-            actionLabel="Save"
-            onAction={() =>
-              void saveOutputFile(result.bytes, result.filename, FORMAT_TO_MIME[result.format])
-            }
-          />
+          <div className="space-y-4">
+            <ResultBar
+              headline={`Done. Cropped to ${result.width} × ${result.height} px`}
+              detail={`File size: ${formatBytes(result.bytes.byteLength)}`}
+              actionLabel="Save"
+              onAction={() =>
+                void saveOutputFile(result.bytes, result.filename, FORMAT_TO_MIME[result.format])
+              }
+            />
+            <BeforeAfterPreview
+              beforeBytes={result.beforeBytes}
+              beforeMime={result.beforeMime}
+              afterBytes={result.bytes}
+              afterMime={FORMAT_TO_MIME[result.format]}
+              beforeMeta={
+                result.beforeWidth && result.beforeHeight
+                  ? `${result.beforeWidth} × ${result.beforeHeight} px`
+                  : undefined
+              }
+              afterMeta={`${result.width} × ${result.height} px`}
+            />
+          </div>
         )}
       </div>
     </ToolLayout>
@@ -244,6 +267,20 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".jpg", ".jpeg", ".png", ".webp"],
   keywords: ["crop", "trim", "square", "aspect", "cut", "image"],
+  guide: {
+    whatItDoes:
+      "Crops a photo to an exact rectangle or clean aspect ratio like square 1:1, 4:3, or 16:9.",
+    steps: [
+      "Drop your photo in step 1.",
+      "Adjust X/Y position and crop width/height (or pick a ratio preset).",
+      "Press Crop photo and save the cropped image.",
+    ],
+    tips: [
+      "For passport and ID portrait proportions with an eye guide, try Passport / ID photo maker.",
+    ],
+    goodToKnow: "Original photo stays untouched on disk.",
+  },
+
   component: ImageCropView,
 };
 

@@ -15,6 +15,7 @@ import {
 } from "../../../core/runtime/fileTypes";
 import type { Tool } from "../../../core/types";
 import {
+  BeforeAfterPreview,
   DropZone,
   FileCard,
   MoreOptions,
@@ -48,6 +49,8 @@ function ImageCompressView() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<{
+    beforeBytes: Uint8Array;
+    beforeMime: string;
     bytes: Uint8Array;
     filename: string;
     inputSize: number;
@@ -77,6 +80,8 @@ function ImageCompressView() {
         background: targetFormat === "jpg" ? "#FFFFFF" : undefined,
       });
       setResult({
+        beforeBytes: inputBytes,
+        beforeMime: FORMAT_TO_MIME[sourceFormat],
         bytes: out.bytes,
         filename: replaceExtension(file.name, out.format, "-compressed"),
         inputSize: inputBytes.byteLength,
@@ -153,14 +158,22 @@ function ImageCompressView() {
         </PrimaryButton>
 
         {result && summary && (
-          <ResultBar
-            headline={summary.headline}
-            detail={summary.detail}
-            actionLabel="Save"
-            onAction={() =>
-              void saveOutputFile(result.bytes, result.filename, FORMAT_TO_MIME[result.format])
-            }
-          />
+          <div className="space-y-4">
+            <ResultBar
+              headline={summary.headline}
+              detail={summary.detail}
+              actionLabel="Save"
+              onAction={() =>
+                void saveOutputFile(result.bytes, result.filename, FORMAT_TO_MIME[result.format])
+              }
+            />
+            <BeforeAfterPreview
+              beforeBytes={result.beforeBytes}
+              beforeMime={result.beforeMime}
+              afterBytes={result.bytes}
+              afterMime={FORMAT_TO_MIME[result.format]}
+            />
+          </div>
         )}
       </div>
     </ToolLayout>
@@ -175,6 +188,20 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".jpg", ".jpeg", ".png", ".webp"],
   keywords: ["compress", "shrink", "optimize", "image", "photo", "size", "jpg", "png", "webp"],
+  guide: {
+    whatItDoes: "Shrinks JPG, PNG, or WebP photo sizes cleanly while keeping clear visual quality.",
+    steps: [
+      "Drop your photo in step 1.",
+      "Pick Smallest, Balanced, or Best quality in step 2.",
+      "Press Compress, compare Before/After, and save your smaller file.",
+    ],
+    tips: [
+      "Balanced cuts file size substantially with almost no visible quality change.",
+      "For an exact KB limit like 50 KB or 100 KB, use Compress to target size.",
+    ],
+    goodToKnow: "Never overwrites your original photo — always saves a new compressed copy.",
+  },
+
   component: ImageCompressView,
 };
 

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "json-sort-keys",
   name: "JSON Sort Keys",
   category: "data",
-  description: "JSON Sort Keys is planned for a future release of Toolbox.",
+  description: "JSON Sort Keys is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["json-sort-keys", "json", "sort", "keys", "data", "json sort keys"],
   component: PlannedView,

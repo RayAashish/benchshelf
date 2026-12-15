@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-color-blindness",
   name: "Image Color Blindness",
   category: "images",
-  description: "Image Color Blindness is planned for a future release of Toolbox.",
+  description: "Image Color Blindness is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "image-color-blindness",

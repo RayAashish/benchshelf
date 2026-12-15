@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "bmi-calculator",
   name: "BMI Calculator",
   category: "utilities",
-  description: "BMI Calculator is planned for a future release of Toolbox.",
+  description: "BMI Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["bmi-calculator", "bmi", "calculator", "utilities", "bmi calculator"],
   component: PlannedView,

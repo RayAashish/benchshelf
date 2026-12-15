@@ -9,8 +9,9 @@ export const tool: Tool = {
   id: "image-optimizer",
   name: "Image Optimizer",
   category: "images",
-  description: "Image Optimizer is planned for a future release of Toolbox.",
+  description: "Image Optimizer is planned for a future release of Benchshelf.",
   status: "planned",
+  aliasOf: "image-compress",
   keywords: ["image-optimizer", "image", "optimizer", "images", "image optimizer"],
   component: PlannedView,
 };

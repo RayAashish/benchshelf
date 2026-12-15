@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "binary-converter",
   name: "Binary Converter",
   category: "developer",
-  description: "Binary Converter is planned for a future release of Toolbox.",
+  description: "Binary Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["binary-converter", "binary", "converter", "developer", "binary converter"],
   component: PlannedView,

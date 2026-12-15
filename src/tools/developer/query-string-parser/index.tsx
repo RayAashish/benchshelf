@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "query-string-parser",
   name: "Query String Parser",
   category: "developer",
-  description: "Query String Parser is planned for a future release of Toolbox.",
+  description: "Query String Parser is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "query-string-parser",

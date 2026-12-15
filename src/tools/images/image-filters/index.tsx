@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-filters",
   name: "Image Filters",
   category: "images",
-  description: "Image Filters is planned for a future release of Toolbox.",
+  description: "Image Filters is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["image-filters", "image", "filters", "images", "image filters"],
   component: PlannedView,

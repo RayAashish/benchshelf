@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "ip-converter",
   name: "IP Address Converter",
   category: "developer",
-  description: "IP Address Converter is planned for a future release of Toolbox.",
+  description: "IP Address Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["ip-converter", "ip", "converter", "developer", "ip address converter"],
   component: PlannedView,

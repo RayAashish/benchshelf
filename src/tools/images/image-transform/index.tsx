@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-transform",
   name: "Image Transform",
   category: "images",
-  description: "Image Transform is planned for a future release of Toolbox.",
+  description: "Image Transform is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["image-transform", "image", "transform", "images", "image transform"],
   component: PlannedView,

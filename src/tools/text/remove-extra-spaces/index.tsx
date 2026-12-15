@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "remove-extra-spaces",
   name: "Remove Extra Spaces",
   category: "text",
-  description: "Remove Extra Spaces is planned for a future release of Toolbox.",
+  description: "Remove Extra Spaces is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["remove-extra-spaces", "remove", "extra", "spaces", "text", "remove extra spaces"],
   component: PlannedView,

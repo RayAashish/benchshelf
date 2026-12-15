@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-interleave",
   name: "PDF Interleave",
   category: "pdf",
-  description: "PDF Interleave is planned for a future release of Toolbox.",
+  description: "PDF Interleave is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-interleave", "pdf", "interleave", "pdf interleave"],
   component: PlannedView,

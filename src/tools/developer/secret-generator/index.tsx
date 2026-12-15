@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "secret-generator",
   name: "Secret Key Generator",
   category: "developer",
-  description: "Secret Key Generator is planned for a future release of Toolbox.",
+  description: "Secret Key Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["secret-generator", "secret", "generator", "developer", "secret key generator"],
   component: PlannedView,

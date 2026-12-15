@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "hashtags",
   name: "Hashtag Organizer",
   category: "social",
-  description: "Hashtag Organizer is planned for a future release of Toolbox.",
+  description: "Hashtag Organizer is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["hashtags", "social", "hashtag organizer"],
   component: PlannedView,

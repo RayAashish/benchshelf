@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "scientific-calculator",
   name: "Scientific Calculator",
   category: "utilities",
-  description: "Scientific Calculator is planned for a future release of Toolbox.",
+  description: "Scientific Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "scientific-calculator",

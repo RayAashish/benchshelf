@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pattern-generator",
   name: "Pattern Generator",
   category: "images",
-  description: "Pattern Generator is planned for a future release of Toolbox.",
+  description: "Pattern Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pattern-generator", "pattern", "generator", "images", "pattern generator"],
   component: PlannedView,

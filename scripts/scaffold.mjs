@@ -21,10 +21,13 @@ const tools = manifest.tools;
 
 function makePlannedIndex(entry) {
   const safeName = JSON.stringify(entry.name);
-  const safeDesc = JSON.stringify(`${entry.name} is planned for a future release of Toolbox.`);
+  const safeDesc = JSON.stringify(`${entry.name} is planned for a future release of Benchshelf.`);
   const keywords = Array.from(
     new Set([entry.slug, ...entry.slug.split("-"), entry.category, entry.name.toLowerCase()])
   );
+  const aliasLine = entry.sharesEngineWith
+    ? `\n  aliasOf: ${JSON.stringify(entry.sharesEngineWith)},`
+    : "";
 
   return `import type { Tool } from "../../../core/types";
 import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
@@ -38,7 +41,7 @@ export const tool: Tool = {
   name: ${safeName},
   category: ${JSON.stringify(entry.category)},
   description: ${safeDesc},
-  status: "planned",
+  status: "planned",${aliasLine}
   keywords: ${JSON.stringify(keywords)},
   component: PlannedView,
 };
@@ -72,7 +75,7 @@ function makePlannedReadme(entry) {
       `When built, reuse the shared engine from \`src/core/engines/\` (${entry.sharesEngineWith}).`
     );
   } else {
-    lines.push(`Inputs and outputs will follow the standard Toolbox step layout.`);
+    lines.push(`Inputs and outputs will follow the standard Benchshelf step layout.`);
   }
   return `${lines.join("\n")}\n`;
 }
@@ -137,7 +140,7 @@ for (const entry of tools) {
   const testPath = path.join(toolDir, `${entry.slug}.test.ts`);
   const readmePath = path.join(toolDir, "README.md");
 
-  if (entry.tier === "planned") {
+  if (entry.tier === "planned" || entry.tier === "excluded") {
     if (force || !fs.existsSync(indexPath)) {
       fs.writeFileSync(indexPath, makePlannedIndex(entry), "utf8");
       created++;

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "glassmorphism-generator",
   name: "Glassmorphism Generator",
   category: "design",
-  description: "Glassmorphism Generator is planned for a future release of Toolbox.",
+  description: "Glassmorphism Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "glassmorphism-generator",

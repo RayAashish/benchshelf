@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "line-numbers",
   name: "Line Numbers",
   category: "text",
-  description: "Line Numbers is planned for a future release of Toolbox.",
+  description: "Line Numbers is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["line-numbers", "line", "numbers", "text", "line numbers"],
   component: PlannedView,

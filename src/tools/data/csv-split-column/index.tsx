@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "csv-split-column",
   name: "CSV Split Column",
   category: "data",
-  description: "CSV Split Column is planned for a future release of Toolbox.",
+  description: "CSV Split Column is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["csv-split-column", "csv", "split", "column", "data", "csv split column"],
   component: PlannedView,

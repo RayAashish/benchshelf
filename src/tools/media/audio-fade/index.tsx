@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "audio-fade",
   name: "Audio Fade",
   category: "media",
-  description: "Audio Fade is planned for a future release of Toolbox.",
+  description: "Audio Fade is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["audio-fade", "audio", "fade", "media", "audio fade"],
   component: PlannedView,

@@ -116,6 +116,7 @@ export function DropZone({
   return (
     <div
       data-testid="drop-zone"
+      data-dropzone-local="true"
       onDragOver={handleDragOver}
       onDragLeave={handleDragLeave}
       onDrop={handleDrop}

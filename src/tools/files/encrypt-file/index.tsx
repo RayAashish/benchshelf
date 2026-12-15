@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "encrypt-file",
   name: "Encrypt File",
   category: "files",
-  description: "Encrypt File is planned for a future release of Toolbox.",
+  description: "Encrypt File is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["encrypt-file", "encrypt", "file", "files", "encrypt file"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "cron-helper",
   name: "Cron Expression Helper",
   category: "developer",
-  description: "Cron Expression Helper is planned for a future release of Toolbox.",
+  description: "Cron Expression Helper is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["cron-helper", "cron", "helper", "developer", "cron expression helper"],
   component: PlannedView,

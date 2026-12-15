@@ -35,7 +35,19 @@ function TemplateToolView() {
     <ToolLayout title={tool.name} description={tool.description} error={error}>
       <div className="space-y-6">
         <div>
-          <StepLabel step={1} label="YOUR INPUT" />
+          <StepLabel
+            step={1}
+            label="YOUR INPUT"
+            rightSlot={
+              <button
+                type="button"
+                onClick={() => setInput("Sample input text for quick testing.")}
+                className="cursor-pointer rounded-lg px-2 py-1 text-xs font-medium text-[var(--accent-tint-text)] hover:bg-[var(--accent-tint)]"
+              >
+                Try an example
+              </button>
+            }
+          />
           <textarea
             value={input}
             onChange={(e) => setInput(e.target.value)}
@@ -77,6 +89,19 @@ export const tool: Tool = {
   description: "One plain-language sentence describing what this tool does.",
   status: "ready",
   keywords: ["__SLUG__"],
+  guide: {
+    whatItDoes: "Explains in one plain sentence what this tool turns your input into.",
+    steps: [
+      "Paste text or drop your file in step 1.",
+      "Pick your option or preset in step 2.",
+      "Press the action button and copy or save your result.",
+    ],
+    tips: [
+      "Use Try an example first to see how the output looks.",
+      "Pin tools you use often to keep them at the top of your home screen.",
+    ],
+    goodToKnow: "Everything runs locally on your computer and never overwrites original files.",
+  },
   component: TemplateToolView,
 };
 

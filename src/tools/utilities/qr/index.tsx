@@ -87,7 +87,19 @@ function QrGeneratorView() {
     <ToolLayout title={tool.name} description={tool.description} error={error}>
       <div className="space-y-6">
         <div>
-          <StepLabel step={1} label="TEXT OR LINK" />
+          <StepLabel
+            step={1}
+            label="TEXT OR LINK"
+            rightSlot={
+              <button
+                type="button"
+                onClick={() => setText("WIFI:T:WPA;S:HomeWiFi;P:MyPassword123;;")}
+                className="cursor-pointer rounded-lg bg-[var(--accent-tint)] px-2.5 py-1 text-xs font-semibold text-[var(--accent-tint-text)] hover:opacity-90"
+              >
+                Try an example
+              </button>
+            }
+          />
           <textarea
             aria-label="QR code content"
             rows={3}
@@ -144,6 +156,21 @@ export const tool: Tool = {
   description: "Turn any link or piece of text into a clean QR code offline.",
   status: "ready",
   keywords: ["qr", "qrcode", "barcode", "link", "svg", "png"],
+  guide: {
+    whatItDoes:
+      "Creates sharp printable QR codes locally for URLs, Wi-Fi details, or short text as PNG or SVG.",
+    steps: [
+      "Type a website URL, Wi-Fi string, or message (or press Try an example).",
+      "Optionally adjust error correction level under More options.",
+      "Download PNG or copy SVG.",
+    ],
+    tips: [
+      "Higher error correction (Q or H) keeps QR codes scannable even if slightly scratched on printouts.",
+    ],
+    goodToKnow:
+      "Unlike online QR generators, links and Wi-Fi passwords are never sent through any server or tracked.",
+  },
+
   component: QrGeneratorView,
 };
 

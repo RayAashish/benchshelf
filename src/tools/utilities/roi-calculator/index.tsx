@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "roi-calculator",
   name: "ROI Calculator",
   category: "utilities",
-  description: "ROI Calculator is planned for a future release of Toolbox.",
+  description: "ROI Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["roi-calculator", "roi", "calculator", "utilities", "roi calculator"],
   component: PlannedView,

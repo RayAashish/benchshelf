@@ -150,7 +150,7 @@ describe("core UI components & runtime helpers", () => {
     fireEvent.click(screen.getByRole("button", { name: "Buy me a coffee" }));
     expect(openSpy).toHaveBeenCalled();
 
-    fireEvent.click(screen.getByRole("button", { name: "Browse all categories" }));
+    fireEvent.click(screen.getByRole("button", { name: /Browse all categories/i }));
     expect(screen.getByRole("heading", { name: "All categories" })).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole("button", { name: /Security & Privacy/i }));
@@ -159,10 +159,11 @@ describe("core UI components & runtime helpers", () => {
     fireEvent.click(screen.getByRole("button", { name: /All tools/i }));
     expect(screen.getByRole("heading", { name: "What would you like to do?" })).toBeInTheDocument();
 
-    // Open a tool via Cmd+K search
+    // Open a tool via Cmd+K search palette
     fireEvent.keyDown(window, { key: "k", ctrlKey: true });
-    const search = screen.getByRole("searchbox", { name: "Search tools" });
+    const search = screen.getByRole("searchbox", { name: "Search palette input" });
     expect(document.activeElement).toBe(search);
+    fireEvent.keyDown(search, { key: "Escape" });
 
     // Unknown tool route displays friendly not found state
     window.location.hash = "#/tool/does-not-exist";

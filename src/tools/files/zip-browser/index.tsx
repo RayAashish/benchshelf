@@ -9,8 +9,9 @@ export const tool: Tool = {
   id: "zip-browser",
   name: "ZIP Browser",
   category: "files",
-  description: "ZIP Browser is planned for a future release of Toolbox.",
+  description: "ZIP Browser is planned for a future release of Benchshelf.",
   status: "planned",
+  aliasOf: "zip-extract",
   keywords: ["zip-browser", "zip", "browser", "files", "zip browser"],
   component: PlannedView,
 };

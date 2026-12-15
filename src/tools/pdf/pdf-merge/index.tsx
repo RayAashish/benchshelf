@@ -105,6 +105,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".pdf"],
   keywords: ["pdf", "merge", "combine", "join", "append"],
+  guide: {
+    whatItDoes: "Combines two or more PDF files in order into one clean PDF document.",
+    steps: [
+      "Drop or choose two or more PDFs in step 1.",
+      "Reorder files up or down into your preferred page order.",
+      "Press Merge PDFs and save the combined document.",
+    ],
+    tips: ["You can keep adding extra PDFs before hitting Merge."],
+    goodToKnow: "Preserves original vector text, forms, and page quality.",
+  },
+
   component: PdfMergeView,
 };
 

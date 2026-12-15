@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "vat-calculator",
   name: "VAT / GST / Sales Tax",
   category: "utilities",
-  description: "VAT / GST / Sales Tax is planned for a future release of Toolbox.",
+  description: "VAT / GST / Sales Tax is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["vat-calculator", "vat", "calculator", "utilities", "vat / gst / sales tax"],
   component: PlannedView,

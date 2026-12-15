@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "social-image-resizer",
   name: "Social Image Resizer",
   category: "social",
-  description: "Social Image Resizer is planned for a future release of Toolbox.",
+  description: "Social Image Resizer is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["social-image-resizer", "social", "image", "resizer", "social image resizer"],
   component: PlannedView,

@@ -15,7 +15,24 @@ function DiffCheckerView() {
       <div className="space-y-6">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <div>
-            <StepLabel step={1} label="ORIGINAL TEXT" />
+            <StepLabel
+              step={1}
+              label="ORIGINAL TEXT"
+              rightSlot={
+                <button
+                  type="button"
+                  onClick={() => {
+                    setOriginal("Name: Ada\nRole: Engineer\nMode: Online");
+                    setModified(
+                      "Name: Ada\nRole: Principal Engineer\nMode: 100% Local\nApp: Benchshelf"
+                    );
+                  }}
+                  className="cursor-pointer rounded-lg bg-[var(--accent-tint)] px-2.5 py-1 text-xs font-semibold text-[var(--accent-tint-text)] hover:opacity-90"
+                >
+                  Try an example
+                </button>
+              }
+            />
             <textarea
               aria-label="Original text"
               rows={7}
@@ -98,6 +115,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".txt", ".md"],
   keywords: ["diff", "compare", "text", "changes", "patch"],
+  guide: {
+    whatItDoes:
+      "Compares two blocks of text line by line or word by word and highlights what changed.",
+    steps: [
+      "Paste original text on the left and updated text on the right.",
+      "Pick Compare by lines or Compare by words.",
+      "Scan the green additions and red removals below.",
+    ],
+    tips: ["Use Compare by words to spot tiny edits inside long paragraphs."],
+    goodToKnow: "Updates instantly as you edit with zero network calls.",
+  },
+
   component: DiffCheckerView,
 };
 

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "repeated-phrase-finder",
   name: "Repeated Phrase Finder",
   category: "text",
-  description: "Repeated Phrase Finder is planned for a future release of Toolbox.",
+  description: "Repeated Phrase Finder is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "repeated-phrase-finder",

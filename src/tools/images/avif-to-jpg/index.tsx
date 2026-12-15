@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "avif-to-jpg",
   name: "AVIF To JPG",
   category: "images",
-  description: "AVIF To JPG is planned for a future release of Toolbox.",
+  description: "AVIF To JPG is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["avif-to-jpg", "avif", "to", "jpg", "images", "avif to jpg"],
   component: PlannedView,

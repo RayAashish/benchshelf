@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "video-inspector",
   name: "Video Inspector",
   category: "media",
-  description: "Video Inspector is planned for a future release of Toolbox.",
+  description: "Video Inspector is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["video-inspector", "video", "inspector", "media", "video inspector"],
   component: PlannedView,

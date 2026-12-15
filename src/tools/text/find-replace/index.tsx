@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "find-replace",
   name: "Find Replace",
   category: "text",
-  description: "Find Replace is planned for a future release of Toolbox.",
+  description: "Find Replace is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["find-replace", "find", "replace", "text", "find replace"],
   component: PlannedView,

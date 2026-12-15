@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "linkedin-banner-image",
   name: "Linkedin Banner Image",
   category: "social",
-  description: "Linkedin Banner Image is planned for a future release of Toolbox.",
+  description: "Linkedin Banner Image is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "linkedin-banner-image",

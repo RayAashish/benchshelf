@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-n-up",
   name: "PDF N Up",
   category: "pdf",
-  description: "PDF N Up is planned for a future release of Toolbox.",
+  description: "PDF N Up is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-n-up", "pdf", "n", "up", "pdf n up"],
   component: PlannedView,

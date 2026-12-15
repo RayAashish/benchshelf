@@ -21,6 +21,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".jpg", ".jpeg"],
   keywords: ["jpg", "jpeg", "png", "convert", "image"],
+  guide: {
+    whatItDoes: "Converts JPG / JPEG photos cleanly into lossless PNG images.",
+    steps: [
+      "Drop your .jpg or .jpeg photo in step 1.",
+      "Pick your quality/compression setting.",
+      "Press Convert to PNG and save.",
+    ],
+    tips: ["Use PNG when a portal specifically requires lossless graphics or further editing."],
+    goodToKnow: "Original JPG remains untouched.",
+  },
+
   component: JpgToPngView,
 };
 

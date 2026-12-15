@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "reading-time",
   name: "Reading Time Estimator",
   category: "text",
-  description: "Reading Time Estimator is planned for a future release of Toolbox.",
+  description: "Reading Time Estimator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["reading-time", "reading", "time", "text", "reading time estimator"],
   component: PlannedView,

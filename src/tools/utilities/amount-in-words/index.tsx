@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "amount-in-words",
   name: "Amount in Words (Cheque Writer)",
   category: "utilities",
-  description: "Amount in Words (Cheque Writer) is planned for a future release of Toolbox.",
+  description: "Amount in Words (Cheque Writer) is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "amount-in-words",

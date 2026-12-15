@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "margin",
   name: "Margin Calculator",
   category: "business",
-  description: "Margin Calculator is planned for a future release of Toolbox.",
+  description: "Margin Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["margin", "business", "margin calculator"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "extract-phone-numbers",
   name: "Extract Phone Numbers",
   category: "text",
-  description: "Extract Phone Numbers is planned for a future release of Toolbox.",
+  description: "Extract Phone Numbers is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "extract-phone-numbers",

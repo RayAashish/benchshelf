@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "file-size-analyzer",
   name: "File Size Analyzer",
   category: "files",
-  description: "File Size Analyzer is planned for a future release of Toolbox.",
+  description: "File Size Analyzer is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["file-size-analyzer", "file", "size", "analyzer", "files", "file size analyzer"],
   component: PlannedView,

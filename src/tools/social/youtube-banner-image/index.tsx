@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "youtube-banner-image",
   name: "Youtube Banner Image",
   category: "social",
-  description: "Youtube Banner Image is planned for a future release of Toolbox.",
+  description: "Youtube Banner Image is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "youtube-banner-image",

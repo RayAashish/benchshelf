@@ -143,6 +143,17 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".jpg", ".jpeg", ".png", ".webp", ".gif", ".bmp"],
   keywords: ["base64", "data uri", "data url", "encode", "image", "inline"],
+  guide: {
+    whatItDoes: "Turns an image file into a Base64 string or CSS/HTML Data URL ready to copy.",
+    steps: [
+      "Drop any JPG, PNG, WebP, or SVG image in step 1.",
+      "Choose Data URL (for HTML/CSS) or raw Base64.",
+      "Copy the encoded output or save it to a text file.",
+    ],
+    tips: ["Keep images small (under ~50 KB) when embedding directly in CSS or email templates."],
+    goodToKnow: "Useful for offline HTML reports and local prototyping.",
+  },
+
   component: ImageToBase64View,
 };
 

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-dimensions",
   name: "Image Dimensions",
   category: "images",
-  description: "Image Dimensions is planned for a future release of Toolbox.",
+  description: "Image Dimensions is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["image-dimensions", "image", "dimensions", "images", "image dimensions"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "video-frames",
   name: "Video Frame Extractor",
   category: "media",
-  description: "Video Frame Extractor is planned for a future release of Toolbox.",
+  description: "Video Frame Extractor is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["video-frames", "video", "frames", "media", "video frame extractor"],
   component: PlannedView,

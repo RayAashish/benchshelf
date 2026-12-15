@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "cpm-calculator",
   name: "CPM Calculator",
   category: "business",
-  description: "CPM Calculator is planned for a future release of Toolbox.",
+  description: "CPM Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["cpm-calculator", "cpm", "calculator", "business", "cpm calculator"],
   component: PlannedView,

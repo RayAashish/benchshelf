@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "fuel-cost-calculator",
   name: "Fuel Cost Calculator",
   category: "utilities",
-  description: "Fuel Cost Calculator is planned for a future release of Toolbox.",
+  description: "Fuel Cost Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "fuel-cost-calculator",

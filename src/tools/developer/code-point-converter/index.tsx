@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "code-point-converter",
   name: "Code Point Converter",
   category: "developer",
-  description: "Code Point Converter is planned for a future release of Toolbox.",
+  description: "Code Point Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "code-point-converter",

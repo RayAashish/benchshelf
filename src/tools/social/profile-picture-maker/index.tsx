@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "profile-picture-maker",
   name: "Profile Picture Maker",
   category: "social",
-  description: "Profile Picture Maker is planned for a future release of Toolbox.",
+  description: "Profile Picture Maker is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "profile-picture-maker",

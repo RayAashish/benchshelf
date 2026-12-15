@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "purchase-order",
   name: "Purchase Order Generator",
   category: "business",
-  description: "Purchase Order Generator is planned for a future release of Toolbox.",
+  description: "Purchase Order Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["purchase-order", "purchase", "order", "business", "purchase order generator"],
   component: PlannedView,

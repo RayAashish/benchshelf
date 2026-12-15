@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "percentage-change",
   name: "Percentage Change",
   category: "utilities",
-  description: "Percentage Change is planned for a future release of Toolbox.",
+  description: "Percentage Change is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["percentage-change", "percentage", "change", "utilities", "percentage change"],
   component: PlannedView,

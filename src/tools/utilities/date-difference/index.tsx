@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "date-difference",
   name: "Date Difference",
   category: "utilities",
-  description: "Date Difference is planned for a future release of Toolbox.",
+  description: "Date Difference is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["date-difference", "date", "difference", "utilities", "date difference"],
   component: PlannedView,

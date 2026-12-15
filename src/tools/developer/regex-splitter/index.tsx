@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "regex-splitter",
   name: "Regex Splitter",
   category: "developer",
-  description: "Regex Splitter is planned for a future release of Toolbox.",
+  description: "Regex Splitter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["regex-splitter", "regex", "splitter", "developer", "regex splitter"],
   component: PlannedView,

@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "trim-whitespace",
   name: "Trim Whitespace",
   category: "text",
-  description: "Trim Whitespace is planned for a future release of Toolbox.",
+  description: "Trim Whitespace is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["trim-whitespace", "trim", "whitespace", "text", "trim whitespace"],
   component: PlannedView,

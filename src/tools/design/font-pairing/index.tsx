@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "font-pairing",
   name: "Font Pairing",
   category: "design",
-  description: "Font Pairing is planned for a future release of Toolbox.",
+  description: "Font Pairing is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["font-pairing", "font", "pairing", "design", "font pairing"],
   component: PlannedView,

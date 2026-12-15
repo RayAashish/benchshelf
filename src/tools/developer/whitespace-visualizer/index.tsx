@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "whitespace-visualizer",
   name: "Whitespace Visualizer",
   category: "developer",
-  description: "Whitespace Visualizer is planned for a future release of Toolbox.",
+  description: "Whitespace Visualizer is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "whitespace-visualizer",

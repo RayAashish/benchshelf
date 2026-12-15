@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pomodoro-timer",
   name: "Pomodoro Timer",
   category: "utilities",
-  description: "Pomodoro Timer is planned for a future release of Toolbox.",
+  description: "Pomodoro Timer is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pomodoro-timer", "pomodoro", "timer", "utilities", "pomodoro timer"],
   component: PlannedView,

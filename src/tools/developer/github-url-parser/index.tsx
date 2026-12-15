@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "github-url-parser",
   name: "GitHub URL Parser",
   category: "developer",
-  description: "GitHub URL Parser is planned for a future release of Toolbox.",
+  description: "GitHub URL Parser is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["github-url-parser", "github", "url", "parser", "developer", "github url parser"],
   component: PlannedView,

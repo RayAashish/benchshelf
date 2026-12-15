@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "mock-csv",
   name: "Mock CSV Generator",
   category: "data",
-  description: "Mock CSV Generator is planned for a future release of Toolbox.",
+  description: "Mock CSV Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["mock-csv", "mock", "csv", "data", "mock csv generator"],
   component: PlannedView,

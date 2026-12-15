@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "fraction-calculator",
   name: "Fraction Calculator",
   category: "utilities",
-  description: "Fraction Calculator is planned for a future release of Toolbox.",
+  description: "Fraction Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["fraction-calculator", "fraction", "calculator", "utilities", "fraction calculator"],
   component: PlannedView,

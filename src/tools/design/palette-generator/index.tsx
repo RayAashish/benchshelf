@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "palette-generator",
   name: "Palette Generator",
   category: "design",
-  description: "Palette Generator is planned for a future release of Toolbox.",
+  description: "Palette Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["palette-generator", "palette", "generator", "design", "palette generator"],
   component: PlannedView,

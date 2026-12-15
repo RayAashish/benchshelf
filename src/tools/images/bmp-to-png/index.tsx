@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "bmp-to-png",
   name: "BMP To PNG",
   category: "images",
-  description: "BMP To PNG is planned for a future release of Toolbox.",
+  description: "BMP To PNG is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["bmp-to-png", "bmp", "to", "png", "images", "bmp to png"],
   component: PlannedView,

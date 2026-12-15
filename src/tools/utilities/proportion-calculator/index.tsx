@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "proportion-calculator",
   name: "Proportion Calculator",
   category: "utilities",
-  description: "Proportion Calculator is planned for a future release of Toolbox.",
+  description: "Proportion Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "proportion-calculator",

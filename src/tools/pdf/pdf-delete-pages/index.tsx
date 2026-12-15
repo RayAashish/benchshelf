@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-delete-pages",
   name: "Delete PDF Pages",
   category: "pdf",
-  description: "Delete PDF Pages is planned for a future release of Toolbox.",
+  description: "Delete PDF Pages is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-delete-pages", "pdf", "delete", "pages", "delete pdf pages"],
   component: PlannedView,

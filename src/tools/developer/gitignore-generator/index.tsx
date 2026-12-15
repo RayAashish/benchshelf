@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "gitignore-generator",
   name: "Gitignore Generator",
   category: "developer",
-  description: "Gitignore Generator is planned for a future release of Toolbox.",
+  description: "Gitignore Generator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["gitignore-generator", "gitignore", "generator", "developer", "gitignore generator"],
   component: PlannedView,

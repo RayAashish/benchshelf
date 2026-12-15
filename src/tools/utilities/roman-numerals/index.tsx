@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "roman-numerals",
   name: "Roman Numeral Converter",
   category: "utilities",
-  description: "Roman Numeral Converter is planned for a future release of Toolbox.",
+  description: "Roman Numeral Converter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["roman-numerals", "roman", "numerals", "utilities", "roman numeral converter"],
   component: PlannedView,

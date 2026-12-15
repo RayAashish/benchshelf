@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "markdown-formatter",
   name: "Markdown Formatter",
   category: "text",
-  description: "Markdown Formatter is planned for a future release of Toolbox.",
+  description: "Markdown Formatter is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["markdown-formatter", "markdown", "formatter", "text", "markdown formatter"],
   component: PlannedView,

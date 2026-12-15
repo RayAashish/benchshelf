@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "text-favicon",
   name: "Letter / Emoji Favicon",
   category: "images",
-  description: "Letter / Emoji Favicon is planned for a future release of Toolbox.",
+  description: "Letter / Emoji Favicon is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["text-favicon", "text", "favicon", "images", "letter / emoji favicon"],
   component: PlannedView,

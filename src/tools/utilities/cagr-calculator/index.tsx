@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "cagr-calculator",
   name: "CAGR Calculator",
   category: "utilities",
-  description: "CAGR Calculator is planned for a future release of Toolbox.",
+  description: "CAGR Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["cagr-calculator", "cagr", "calculator", "utilities", "cagr calculator"],
   component: PlannedView,

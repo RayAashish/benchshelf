@@ -1,22 +1,34 @@
+export { BeforeAfterPreview } from "./BeforeAfterPreview";
+export { BrandLogo } from "./BrandLogo";
+export { CommandPalette, HighlightedText } from "./CommandPalette";
 export { DropZone } from "./DropZone";
 export { FileCard } from "./FileCard";
-export { ImageConvertView } from "./ImageConvertView";
 export {
+  ArrowDownIcon,
   ArrowLeftIcon,
+  ArrowUpIcon,
   CategoryIcon,
   ChevronDownIcon,
+  CloseIcon,
+  FolderIcon,
+  HelpCircleIcon,
+  LockIcon,
   MonitorIcon,
   MoonIcon,
+  PinIcon,
   SearchIcon,
+  SlidersIcon,
   SunIcon,
 } from "./Icons";
+export { ImageConvertView } from "./ImageConvertView";
 export { MoreOptions } from "./MoreOptions";
 export { MultiFileList } from "./MultiFileList";
+export { PinButton } from "./PinButton";
 export { PlannedToolPlaceholder } from "./PlannedToolPlaceholder";
 export { PrimaryButton } from "./PrimaryButton";
 export { ResultBar } from "./ResultBar";
 export { SegmentedChoice, type SegmentedOption } from "./SegmentedChoice";
 export { StepLabel } from "./StepLabel";
 export { TextFileInputField } from "./TextFileInputField";
-export { ToolLayout } from "./ToolLayout";
+export { ActiveToolProvider, ToolLayout, useActiveTool } from "./ToolLayout";
 export { TopBar } from "./TopBar";

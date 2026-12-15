@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "remove-white-background",
   name: "Remove White Background",
   category: "images",
-  description: "Remove White Background is planned for a future release of Toolbox.",
+  description: "Remove White Background is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "remove-white-background",

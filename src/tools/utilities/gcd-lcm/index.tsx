@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "gcd-lcm",
   name: "GCD & LCM Calculator",
   category: "utilities",
-  description: "GCD & LCM Calculator is planned for a future release of Toolbox.",
+  description: "GCD & LCM Calculator is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["gcd-lcm", "gcd", "lcm", "utilities", "gcd & lcm calculator"],
   component: PlannedView,

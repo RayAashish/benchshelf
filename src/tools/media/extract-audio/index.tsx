@@ -133,6 +133,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".mp4", ".mov", ".mkv", ".webm", ".avi", ".mp3", ".wav"],
   keywords: ["audio", "extract", "mp3", "m4a", "wav", "flac", "sound", "video"],
+  guide: {
+    whatItDoes:
+      "Extracts the audio track out of an MP4, MOV, or MKV video locally as MP3, WAV, or M4A.",
+    steps: [
+      "Drop a video file in step 1.",
+      "Choose MP3, WAV, or M4A format in step 2.",
+      "Press Extract audio and save your sound file.",
+    ],
+    tips: ["MP3 is lightweight and plays everywhere; WAV keeps uncompressed audio."],
+    goodToKnow: "Powered by the bundled static ffmpeg sidecar built inside Benchshelf.",
+  },
+
   component: ExtractAudioView,
 };
 

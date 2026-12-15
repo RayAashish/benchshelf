@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-protect",
   name: "PDF Protect",
   category: "pdf",
-  description: "PDF Protect is planned for a future release of Toolbox.",
+  description: "PDF Protect is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-protect", "pdf", "protect", "pdf protect"],
   component: PlannedView,

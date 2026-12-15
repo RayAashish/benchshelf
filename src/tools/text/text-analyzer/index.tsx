@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "text-analyzer",
   name: "Text Analyzer",
   category: "text",
-  description: "Text Analyzer is planned for a future release of Toolbox.",
+  description: "Text Analyzer is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["text-analyzer", "text", "analyzer", "text analyzer"],
   component: PlannedView,

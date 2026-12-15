@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-unlock",
   name: "Unlock PDF",
   category: "pdf",
-  description: "Unlock PDF is planned for a future release of Toolbox.",
+  description: "Unlock PDF is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-unlock", "pdf", "unlock", "unlock pdf"],
   component: PlannedView,

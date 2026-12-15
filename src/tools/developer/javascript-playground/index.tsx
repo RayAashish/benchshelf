@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "javascript-playground",
   name: "JavaScript Playground",
   category: "developer",
-  description: "JavaScript Playground is planned for a future release of Toolbox.",
+  description: "JavaScript Playground is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: [
     "javascript-playground",

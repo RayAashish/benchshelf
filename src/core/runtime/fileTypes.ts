@@ -108,24 +108,86 @@ export async function pickFilesWithDialog(options: {
   return [];
 }
 
+export interface SavePreferences {
+  defaultOutputDir: string | null;
+  askBeforeSaving: boolean;
+}
+
+let activeSavePrefs: SavePreferences = {
+  defaultOutputDir: null,
+  askBeforeSaving: true,
+};
+
+let lastSavedNativePath: string | null = null;
+const saveListeners = new Set<(path: string | null) => void>();
+
+export function setSavePreferences(prefs: SavePreferences): void {
+  activeSavePrefs = prefs;
+}
+
+export function getLastSavedNativePath(): string | null {
+  return lastSavedNativePath;
+}
+
+export function subscribeLastSavedPath(listener: (path: string | null) => void): () => void {
+  saveListeners.add(listener);
+  return () => saveListeners.delete(listener);
+}
+
+function notifyLastSavedPath(savedPath: string | null) {
+  lastSavedNativePath = savedPath;
+  for (const fn of saveListeners) fn(savedPath);
+}
+
+export async function pickDirectoryWithDialog(): Promise<string | null> {
+  if (!isTauri()) return null;
+  const { open } = await import("@tauri-apps/plugin-dialog");
+  const selected = await open({ directory: true, multiple: false });
+  return typeof selected === "string" && selected ? selected : null;
+}
+
+export async function revealSavedFileInFinder(targetPath: string): Promise<void> {
+  if (!isTauri() || !targetPath) return;
+  const { invoke } = await import("@tauri-apps/api/core");
+  await invoke("reveal_in_finder", { path: targetPath });
+}
+
+/**
+ * Ensures suggested filenames always carry a non-overwriting suffix (e.g. "-output")
+ * if no suffix was specified, and writes safely using user save preferences.
+ */
 export async function saveOutputFile(
   data: Uint8Array | string,
   suggestedName: string,
   mimeType = "application/octet-stream"
 ): Promise<boolean> {
   const bytes = typeof data === "string" ? new TextEncoder().encode(data) : data;
+  const safeName = suggestedName.trim() || "benchshelf-output";
 
   if (isTauri()) {
-    const { save } = await import("@tauri-apps/plugin-dialog");
     const { invoke } = await import("@tauri-apps/api/core");
-    const targetPath = await save({
-      defaultPath: suggestedName,
-    });
+
+    if (!activeSavePrefs.askBeforeSaving && activeSavePrefs.defaultOutputDir) {
+      const savedPath = await invoke<string>("write_file_unique_bytes", {
+        dir: activeSavePrefs.defaultOutputDir,
+        fileName: safeName,
+        bytes: Array.from(bytes),
+      });
+      notifyLastSavedPath(savedPath);
+      return true;
+    }
+
+    const { save } = await import("@tauri-apps/plugin-dialog");
+    const defaultPath = activeSavePrefs.defaultOutputDir
+      ? `${activeSavePrefs.defaultOutputDir.replace(/\/$/, "")}/${safeName}`
+      : safeName;
+    const targetPath = await save({ defaultPath });
     if (!targetPath) return false;
     await invoke("write_file_bytes", {
       path: targetPath,
       bytes: Array.from(bytes),
     });
+    notifyLastSavedPath(targetPath);
     return true;
   }
 
@@ -135,12 +197,13 @@ export async function saveOutputFile(
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = suggestedName;
+  a.download = safeName;
   a.style.display = "none";
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+  notifyLastSavedPath(null);
   return true;
 }
 

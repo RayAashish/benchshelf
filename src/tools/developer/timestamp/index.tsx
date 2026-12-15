@@ -107,6 +107,18 @@ export const tool: Tool = {
   description: "Convert Unix timestamps (seconds or milliseconds) to human dates and back.",
   status: "ready",
   keywords: ["timestamp", "epoch", "unix", "date", "time", "iso", "utc"],
+  guide: {
+    whatItDoes:
+      "Converts Unix timestamps (seconds or milliseconds) to readable local and UTC dates.",
+    steps: [
+      "Type a Unix timestamp or ISO date string, or click Set to now.",
+      "Read local time, UTC time, ISO 8601, and numeric epochs below.",
+      "Click Copy beside any format.",
+    ],
+    tips: ["Automatically detects both 10-digit seconds and 13-digit millisecond epochs."],
+    goodToKnow: "Uses your Mac's system time zone for accurate local display.",
+  },
+
   component: TimestampView,
 };
 

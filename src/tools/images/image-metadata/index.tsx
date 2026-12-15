@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "image-metadata",
   name: "Image Metadata",
   category: "images",
-  description: "Image Metadata is planned for a future release of Toolbox.",
+  description: "Image Metadata is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["image-metadata", "image", "metadata", "images", "image metadata"],
   component: PlannedView,

@@ -7,7 +7,11 @@ export type AppRoute =
   | { name: "group"; groupId: string }
   | { name: "category"; category: Category }
   | { name: "dropped" }
-  | { name: "tool"; toolId: string };
+  | { name: "tool"; toolId: string }
+  | { name: "privacy" }
+  | { name: "about" }
+  | { name: "help" }
+  | { name: "settings" };
 
 export function parseHashRoute(hash: string): AppRoute {
   const clean = hash.replace(/^#\/?/, "").split("?")[0].trim();
@@ -19,6 +23,18 @@ export function parseHashRoute(hash: string): AppRoute {
   }
   if (parts[0] === "dropped") {
     return { name: "dropped" };
+  }
+  if (parts[0] === "privacy") {
+    return { name: "privacy" };
+  }
+  if (parts[0] === "about") {
+    return { name: "about" };
+  }
+  if (parts[0] === "help") {
+    return { name: "help" };
+  }
+  if (parts[0] === "settings") {
+    return { name: "settings" };
   }
   if (parts[0] === "group" && parts[1] && HOME_CARDS.some((c) => c.id === parts[1])) {
     return { name: "group", groupId: parts[1] };
@@ -40,6 +56,14 @@ export function routeToHash(route: AppRoute): string {
       return "#/categories";
     case "dropped":
       return "#/dropped";
+    case "privacy":
+      return "#/privacy";
+    case "about":
+      return "#/about";
+    case "help":
+      return "#/help";
+    case "settings":
+      return "#/settings";
     case "group":
       return `#/group/${route.groupId}`;
     case "category":

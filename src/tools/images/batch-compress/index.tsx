@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "batch-compress",
   name: "Batch Compress",
   category: "images",
-  description: "Batch Compress is planned for a future release of Toolbox.",
+  description: "Batch Compress is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["batch-compress", "batch", "compress", "images", "batch compress"],
   component: PlannedView,

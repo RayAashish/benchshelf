@@ -1,0 +1,164 @@
+import { describe, expect, it } from "vitest";
+import { getAllTools, searchToolsWithMatches } from "../src/core/registry";
+import { findMatchRanges, normalizeSearchText } from "../src/core/search/searchEngine";
+import { SEARCH_SYNONYMS } from "../src/core/search/synonyms";
+
+interface SearchCase {
+  query: string;
+  expectedTop3: string[];
+}
+
+const SEARCH_CASES: SearchCase[] = [
+  // Exact & near-exact matches
+  { query: "Compress image", expectedTop3: ["image-compress", "image-compress-to-size"] },
+  { query: "Merge PDF", expectedTop3: ["pdf-merge"] },
+  { query: "Split PDF", expectedTop3: ["pdf-split"] },
+  { query: "JSON Formatter", expectedTop3: ["json-formatter"] },
+  { query: "Word Counter", expectedTop3: ["word-count"] },
+  { query: "QR Code Generator", expectedTop3: ["qr"] },
+  { query: "Base64", expectedTop3: ["base64", "image-to-base64"] },
+  { query: "Regex Tester", expectedTop3: ["regex-tester"] },
+  { query: "JWT Decoder", expectedTop3: ["jwt-decoder"] },
+  { query: "Color Picker", expectedTop3: ["color"] },
+  { query: "Password Generator", expectedTop3: ["password"] },
+  { query: "SHA256", expectedTop3: ["sha256"] },
+  { query: "ZIP", expectedTop3: ["zip-create", "zip-extract"] },
+  { query: "EMI Calculator", expectedTop3: ["emi-calculator"] },
+  { query: "Invoice Generator", expectedTop3: ["invoice-generator"] },
+  { query: "Resume Builder", expectedTop3: ["resume"] },
+
+  // Word-order inversions
+  { query: "pdf merge", expectedTop3: ["pdf-merge"] },
+  { query: "pdf split", expectedTop3: ["pdf-split"] },
+  { query: "image resize", expectedTop3: ["image-resize", "image-resize-exact"] },
+  { query: "image crop", expectedTop3: ["image-crop"] },
+  { query: "image rotate", expectedTop3: ["image-rotate"] },
+  { query: "video trim", expectedTop3: ["video-trim"] },
+  { query: "audio extract", expectedTop3: ["extract-audio"] },
+  { query: "json yaml", expectedTop3: ["yaml-json"] },
+  { query: "csv to json", expectedTop3: ["csv-json"] },
+  { query: "json to csv", expectedTop3: ["json-csv"] },
+
+  // Prefixes & partial words
+  { query: "pdf mer", expectedTop3: ["pdf-merge"] },
+  { query: "compres", expectedTop3: ["image-compress", "pdf-compress", "video-compress"] },
+  { query: "favic", expectedTop3: ["favicon-generator"] },
+  { query: "markd", expectedTop3: ["markdown-preview"] },
+  { query: "timest", expectedTop3: ["timestamp"] },
+  { query: "passp", expectedTop3: ["passport-photo-maker"] },
+  { query: "signat", expectedTop3: ["signature-resizer"] },
+  { query: "heic", expectedTop3: ["heic-to-jpg"] },
+  { query: "exi", expectedTop3: ["exif-remover"] },
+  { query: "grad", expectedTop3: ["gradient"] },
+
+  // Typos (transpositions, dropped chars, extra chars)
+  { query: "compres imge", expectedTop3: ["image-compress", "image-compress-to-size"] },
+  { query: "resze photo", expectedTop3: ["image-resize", "image-resize-exact"] },
+  { query: "mrege pdf", expectedTop3: ["pdf-merge"] },
+  { query: "pasword", expectedTop3: ["password"] },
+  { query: "invoce", expectedTop3: ["invoice-generator"] },
+  { query: "percntage", expectedTop3: ["percentage-calculator"] },
+  { query: "regx", expectedTop3: ["regex-tester"] },
+  { query: "uui", expectedTop3: ["uuid-generator"] },
+  { query: "webp to jgp", expectedTop3: ["webp-to-jpg"] },
+  { query: "png to jgp", expectedTop3: ["png-to-jpg"] },
+  { query: "jgp to png", expectedTop3: ["jpg-to-png"] },
+  { query: "screnshot text", expectedTop3: ["ocr-image-to-text"] },
+
+  // Plurals, singulars, and diacritics
+  { query: "pdfs", expectedTop3: ["pdf-merge", "pdf-split", "pdf-compress", "images-to-pdf"] },
+  { query: "photos", expectedTop3: ["image-compress", "image-resize", "images-to-pdf"] },
+  { query: "passwords", expectedTop3: ["password"] },
+  { query: "résumé", expectedTop3: ["resume"] },
+  { query: "percentages", expectedTop3: ["percentage-calculator"] },
+  { query: "colors", expectedTop3: ["color"] },
+  { query: "favicons", expectedTop3: ["favicon-generator"] },
+  { query: "hashes", expectedTop3: ["sha256"] },
+
+  // Everyday non-technical synonyms & intents
+  { query: "shrink photo", expectedTop3: ["image-compress", "image-compress-to-size"] },
+  { query: "make photo smaller", expectedTop3: ["image-compress", "image-compress-to-size"] },
+  { query: "reduce pdf size", expectedTop3: ["pdf-compress", "pdf-compress-to-size"] },
+  { query: "join pdf files", expectedTop3: ["pdf-merge"] },
+  { query: "combine pdf", expectedTop3: ["pdf-merge"] },
+  { query: "put pdfs together", expectedTop3: ["pdf-merge"] },
+  { query: "cut video clip", expectedTop3: ["video-trim"] },
+  { query: "turn sideways photo", expectedTop3: ["image-rotate"] },
+  { query: "flip picture", expectedTop3: ["image-rotate"] },
+  { query: "picture to text", expectedTop3: ["ocr-image-to-text"] },
+  { query: "extract text from image", expectedTop3: ["ocr-image-to-text"] },
+  { query: "ocr", expectedTop3: ["ocr-image-to-text"] },
+  { query: "remove gps location from photo", expectedTop3: ["exif-remover"] },
+  { query: "strip photo metadata", expectedTop3: ["exif-remover"] },
+  { query: "get audio from video", expectedTop3: ["extract-audio"] },
+  { query: "mp4 to mp3", expectedTop3: ["extract-audio", "video-converter"] },
+  { query: "unzip archive", expectedTop3: ["zip-extract"] },
+  { query: "zip folder", expectedTop3: ["zip-create"] },
+  { query: "compare two texts", expectedTop3: ["diff-checker"] },
+  { query: "uppercase lowercase", expectedTop3: ["case-converter"] },
+  { query: "remove duplicates", expectedTop3: ["unique-lines"] },
+  { query: "alphabetize lines", expectedTop3: ["sort-lines"] },
+  { query: "loan calculator", expectedTop3: ["emi-calculator"] },
+  { query: "km to miles", expectedTop3: ["units"] },
+
+  // Official forms & government application needs (Section 8)
+  { query: "under 100kb", expectedTop3: ["image-compress-to-size", "pdf-compress-to-size"] },
+  { query: "under 50kb", expectedTop3: ["image-compress-to-size", "signature-resizer"] },
+  { query: "passport photo", expectedTop3: ["passport-photo-maker", "photo-sheet-print"] },
+  { query: "visa photo", expectedTop3: ["passport-photo-maker"] },
+  { query: "signature size", expectedTop3: ["signature-resizer"] },
+  { query: "change dpi to 300", expectedTop3: ["set-dpi", "image-resize-exact"] },
+  { query: "resize in mm", expectedTop3: ["image-resize-exact"] },
+  { query: "iphone photo to jpg", expectedTop3: ["heic-to-jpg"] },
+  { query: "4x6 passport sheet", expectedTop3: ["photo-sheet-print"] },
+  { query: "clean document scan", expectedTop3: ["document-scan-cleanup"] },
+  { query: "convert photos to a4 pdf", expectedTop3: ["images-to-pdf"] },
+
+  // Alias keywords redirect cleanly onto primary tool
+  { query: "qr generator", expectedTop3: ["qr"] },
+  { query: "timestamp converter", expectedTop3: ["timestamp"] },
+];
+
+describe("search engine & synonym map", () => {
+  it("provides at least 150 synonym/intent entries", () => {
+    expect(SEARCH_SYNONYMS.length).toBeGreaterThanOrEqual(150);
+  });
+
+  it("achieves at least 95% top-3 accuracy across 90+ queries", () => {
+    let passed = 0;
+    const missed: Array<{ query: string; expected: string[]; got: string[] }> = [];
+
+    for (const tc of SEARCH_CASES) {
+      const top3 = searchToolsWithMatches(tc.query, { limit: 3 }).map((m) => m.tool.id);
+      const hit = tc.expectedTop3.some((id) => top3.includes(id));
+      if (hit) {
+        passed++;
+      } else {
+        missed.push({ query: tc.query, expected: tc.expectedTop3, got: top3 });
+      }
+    }
+
+    const accuracy = passed / SEARCH_CASES.length;
+    expect(
+      accuracy,
+      `Search accuracy ${(accuracy * 100).toFixed(1)}% below 95%. Missed: ${JSON.stringify(missed)}`
+    ).toBeGreaterThanOrEqual(0.95);
+  });
+
+  it("prioritizes pinned and recent tools on empty queries and computes match highlight ranges", () => {
+    const readyCount = getAllTools().length;
+    expect(readyCount).toBeGreaterThanOrEqual(60);
+
+    const emptyWithPins = searchToolsWithMatches("", {
+      pinnedIds: ["pdf-merge", "qr"],
+      recentIds: ["base64"],
+      limit: 5,
+    });
+    expect(emptyWithPins[0].tool.id).toBe("pdf-merge");
+    expect(emptyWithPins[1].tool.id).toBe("qr");
+
+    expect(normalizeSearchText("RésÜmé")).toBe("resume");
+    expect(findMatchRanges("Compress image", "comp")).toEqual([{ start: 0, end: 4 }]);
+    expect(searchToolsWithMatches("zzzzqwxnonexistenttool999")).toEqual([]);
+  });
+});

@@ -8,6 +8,7 @@ import {
   saveOutputFile,
   type ToolboxFile,
 } from "../runtime/fileTypes";
+import { BeforeAfterPreview } from "./BeforeAfterPreview";
 import { DropZone } from "./DropZone";
 import { FileCard } from "./FileCard";
 import { MoreOptions } from "./MoreOptions";
@@ -54,7 +55,7 @@ export function ImageConvertView({
   allowBackgroundChoice = false,
   actionLabel = "Convert",
 }: ImageConvertViewProps) {
-  const { consumePendingFile } = useFileTransfer();
+  const { pendingFile, consumePendingFile } = useFileTransfer();
   const [file, setFile] = useState<ToolboxFile | null>(() => consumePendingFile());
   const [targetFormat, setTargetFormat] = useState<ImageFormat>(
     fixedTargetFormat ?? defaultTargetFormat
@@ -64,12 +65,22 @@ export function ImageConvertView({
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<{
+    beforeBytes: Uint8Array;
+    beforeWidth?: number;
     bytes: Uint8Array;
     filename: string;
     inputSize: number;
     width: number;
     height: number;
+    mime: string;
   } | null>(null);
+
+  useEffect(() => {
+    if (pendingFile) {
+      const next = consumePendingFile();
+      if (next) setFile(next);
+    }
+  }, [pendingFile, consumePendingFile]);
 
   useEffect(() => {
     setResult(null);
@@ -92,12 +103,19 @@ export function ImageConvertView({
         quality: QUALITY_MAP[qualityPreset],
         background: fmt === "jpg" ? background : undefined,
       });
+      const candidateName = replaceExtension(file.name, fmt);
+      const safeName =
+        candidateName === file.name
+          ? replaceExtension(file.name, fmt, "-converted")
+          : candidateName;
       setResult({
+        beforeBytes: inputBytes,
         bytes: processed.bytes,
-        filename: replaceExtension(file.name, fmt),
+        filename: safeName,
         inputSize: inputBytes.byteLength,
         width: processed.width,
         height: processed.height,
+        mime: FORMAT_TO_MIME[fmt],
       });
     } catch (err) {
       setResult(null);
@@ -187,15 +205,24 @@ export function ImageConvertView({
         </PrimaryButton>
 
         {result && summary && (
-          <ResultBar
-            headline={summary.headline}
-            detail={`${summary.detail} (${result.width} × ${result.height})`}
-            actionLabel="Save"
-            onAction={() => {
-              const fmt = fixedTargetFormat ?? targetFormat;
-              void saveOutputFile(result.bytes, result.filename, FORMAT_TO_MIME[fmt]);
-            }}
-          />
+          <div className="space-y-4">
+            <ResultBar
+              headline={summary.headline}
+              detail={`${summary.detail} (${result.width} × ${result.height})`}
+              actionLabel="Save"
+              onAction={() => {
+                const fmt = fixedTargetFormat ?? targetFormat;
+                void saveOutputFile(result.bytes, result.filename, FORMAT_TO_MIME[fmt]);
+              }}
+            />
+            <BeforeAfterPreview
+              beforeBytes={result.beforeBytes}
+              beforeMime={file?.type || "image/jpeg"}
+              afterBytes={result.bytes}
+              afterMime={result.mime}
+              afterMeta={`${result.width} × ${result.height}`}
+            />
+          </div>
         )}
       </div>
     </ToolLayout>

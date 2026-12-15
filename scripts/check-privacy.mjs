@@ -3,14 +3,35 @@
  * Privacy & offline security enforcement check.
  * Fails if:
  *  - Frontend or Rust source uses outbound fetch/XHR/WebSocket/sendBeacon or telemetry SDKs
+ *  - Any npm or Cargo dependency introduces HTTP/network/telemetry/unexpected Tauri plugins
  *  - External font/CDN links appear in index.html or CSS
- *  - tauri.conf.json CSP allows remote origins
- *  - capabilities/default.json grants http or unrestricted network/shell permissions
+ *  - tauri.conf.json CSP allows remote origins or unsafe-eval
+ *  - capabilities/default.json grants http, updater, shell, or unapproved opener URLs
  */
 import fs from "node:fs";
 import path from "node:path";
 
 const rootDir = process.cwd();
+
+const ALLOWED_TAURI_NPM_PLUGINS = new Set([
+  "@tauri-apps/plugin-dialog",
+  "@tauri-apps/plugin-opener",
+  "@tauri-apps/plugin-store",
+]);
+
+const ALLOWED_CARGO_PLUGINS = new Set([
+  "tauri-plugin-dialog",
+  "tauri-plugin-opener",
+  "tauri-plugin-store",
+]);
+
+const ALLOWED_CAPABILITY_PERMS = new Set([
+  "core:default",
+  "dialog:allow-open",
+  "dialog:allow-save",
+  "store:default",
+  "opener:allow-open-url",
+]);
 
 export function runPrivacyChecks(baseDir = rootDir) {
   const failures = [];
@@ -34,13 +55,23 @@ export function runPrivacyChecks(baseDir = rootDir) {
     "fathom",
     "@tauri-apps/plugin-http",
     "@tauri-apps/plugin-updater",
+    "@tauri-apps/plugin-websocket",
     "axios",
     "node-fetch",
     "got",
+    "undici",
+    "superagent",
+    "cross-fetch",
+    "isomorphic-fetch",
+    "socket.io",
   ];
   for (const dep of Object.keys(allDeps)) {
-    if (bannedDeps.some((b) => dep.toLowerCase().includes(b))) {
+    const lower = dep.toLowerCase();
+    if (bannedDeps.some((b) => lower.includes(b))) {
       failures.push(`Forbidden network/telemetry dependency in package.json: ${dep}`);
+    }
+    if (lower.startsWith("@tauri-apps/plugin-") && !ALLOWED_TAURI_NPM_PLUGINS.has(dep)) {
+      failures.push(`Unapproved Tauri npm plugin in package.json: ${dep}`);
     }
   }
 
@@ -50,13 +81,16 @@ export function runPrivacyChecks(baseDir = rootDir) {
     failures.push("index.html must not reference any external http(s) URLs.");
   }
 
-  // 3. Check tauri.conf.json CSP forbids remote origins
+  // 3. Check tauri.conf.json CSP forbids remote origins & unsafe JS eval
   const tauriConf = JSON.parse(
     fs.readFileSync(path.join(baseDir, "src-tauri", "tauri.conf.json"), "utf8")
   );
   const csp = tauriConf?.app?.security?.csp ?? "";
   if (!csp.includes("default-src 'self'")) {
     failures.push("tauri.conf.json CSP must include \"default-src 'self'\".");
+  }
+  if (/(^|\s)'unsafe-eval'(\s|;|$)/.test(csp)) {
+    failures.push("tauri.conf.json CSP must not allow 'unsafe-eval'.");
   }
   const urlMatches = csp.match(/https?:\/\/[^\s;'"]+/gi) ?? [];
   for (const u of urlMatches) {
@@ -68,32 +102,41 @@ export function runPrivacyChecks(baseDir = rootDir) {
     failures.push("tauri.conf.json must not configure an auto-updater.");
   }
 
-  // 4. Check capabilities/default.json permissions
+  // 4. Check capabilities/default.json permissions strictly against allowlist
   const caps = JSON.parse(
     fs.readFileSync(path.join(baseDir, "src-tauri", "capabilities", "default.json"), "utf8")
   );
   for (const perm of caps.permissions ?? []) {
     const id = typeof perm === "string" ? perm : (perm?.identifier ?? "");
-    if (id.startsWith("http:") || id.startsWith("updater:") || id.startsWith("shell:")) {
-      failures.push(`Forbidden Tauri capability permission: ${id}`);
+    if (!ALLOWED_CAPABILITY_PERMS.has(id)) {
+      failures.push(`Unapproved or network-capable Tauri capability permission: ${id}`);
     }
     if (id === "opener:allow-open-url") {
       const allowed = perm.allow ?? [];
       for (const entry of allowed) {
-        if (!String(entry?.url ?? "").startsWith("https://buymeacoffee.com")) {
+        const url = String(entry?.url ?? "");
+        if (
+          !url.startsWith("https://buymeacoffee.com") &&
+          !url.startsWith("https://github.com/RayAashish/benchshelf/issues")
+        ) {
           failures.push(
-            `opener:allow-open-url may only allow Buy me a coffee, found: ${entry?.url}`
+            `opener:allow-open-url may only allow Buy me a coffee or Benchshelf GitHub issues, found: ${url}`
           );
         }
       }
     }
   }
 
-  // 5. Scan src/ and src-tauri/src/ for outbound network APIs or unexpected https:// URLs
+  // 5. Scan src/ for outbound network APIs or unexpected https:// URLs
   const allowedRemoteStrings = new Set([
+    "https://buymeacoffee.com/benchshelf",
     "https://buymeacoffee.com/toolbox",
+    "https://github.com/RayAashish/benchshelf",
+    "https://github.com/RayAashish/benchshelf/issues/new",
+    "https://github.com/RayAashish/benchshelf/releases",
     "http://www.w3.org/2000/svg",
-    "https://github.com/...", // none expected
+    "http://asset.localhost",
+    "http://ipc.localhost",
   ]);
 
   function walk(dir, extensions, visitor) {
@@ -130,8 +173,7 @@ export function runPrivacyChecks(baseDir = rootDir) {
     }
     networkPattern.lastIndex = 0;
 
-    // Ignore comments/strings in tool UI placeholders like "https://example.com" ONLY if not used in fetch/href
-    const urlHits = text.match(/https?:\/\/[^\s"'`)>]+/gi) ?? [];
+    const urlHits = text.match(/https?:\/\/[^\s"'`)>?;]+/gi) ?? [];
     for (const url of urlHits) {
       if (
         allowedRemoteStrings.has(url) ||
@@ -139,7 +181,12 @@ export function runPrivacyChecks(baseDir = rootDir) {
         url.startsWith("http://127.0.0.1") ||
         url.startsWith("https://example.com") ||
         url.startsWith("https://api.example.com") ||
-        url.startsWith("http://www.w3.org/")
+        url.startsWith("http://www.w3.org/") ||
+        url.startsWith("https://github.com/RayAashish/benchshelf") ||
+        url.startsWith("https://travel.state.gov") ||
+        url.startsWith("https://www.gov.uk") ||
+        url.startsWith("https://www.canada.ca") ||
+        url.startsWith("https://www.passportindia.gov.in")
       ) {
         continue;
       }
@@ -147,7 +194,7 @@ export function runPrivacyChecks(baseDir = rootDir) {
     }
   });
 
-  // Check Rust sources & Cargo.toml for HTTP client crates or reqwest/ureq
+  // 6. Check Rust sources & Cargo.toml for HTTP client crates or unapproved plugins
   const cargoToml = fs.readFileSync(path.join(baseDir, "src-tauri", "Cargo.toml"), "utf8");
   for (const bannedCrate of [
     "reqwest",
@@ -157,9 +204,16 @@ export function runPrivacyChecks(baseDir = rootDir) {
     "attohttpc",
     "tauri-plugin-http",
     "tauri-plugin-updater",
+    "tauri-plugin-websocket",
   ]) {
     if (cargoToml.includes(bannedCrate)) {
       failures.push(`Forbidden HTTP/updater Rust crate in Cargo.toml: ${bannedCrate}`);
+    }
+  }
+  const cargoPlugins = cargoToml.match(/\btauri-plugin-[a-z0-9-]+/g) ?? [];
+  for (const plugin of cargoPlugins) {
+    if (!ALLOWED_CARGO_PLUGINS.has(plugin)) {
+      failures.push(`Unapproved Tauri Rust plugin in Cargo.toml: ${plugin}`);
     }
   }
 

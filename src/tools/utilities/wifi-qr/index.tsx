@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "wifi-qr",
   name: "Wi-Fi QR Code",
   category: "utilities",
-  description: "Wi-Fi QR Code is planned for a future release of Toolbox.",
+  description: "Wi-Fi QR Code is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["wifi-qr", "wifi", "qr", "utilities", "wi-fi qr code"],
   component: PlannedView,

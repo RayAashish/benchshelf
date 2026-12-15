@@ -16,6 +16,7 @@ import {
 } from "../../../core/runtime/fileTypes";
 import type { Tool } from "../../../core/types";
 import {
+  BeforeAfterPreview,
   DropZone,
   FileCard,
   MoreOptions,
@@ -81,6 +82,8 @@ function ImageResizeView() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<{
+    beforeBytes: Uint8Array;
+    beforeMime: string;
     bytes: Uint8Array;
     filename: string;
     width: number;
@@ -135,6 +138,8 @@ function ImageResizeView() {
       });
 
       setResult({
+        beforeBytes: inputBytes,
+        beforeMime: FORMAT_TO_MIME[out.format],
         bytes: out.bytes,
         filename: replaceExtension(file.name, out.format, `-${out.width}x${out.height}`),
         width: out.width,
@@ -248,14 +253,23 @@ function ImageResizeView() {
         </PrimaryButton>
 
         {result && (
-          <ResultBar
-            headline={`Done. Resized to ${result.width} × ${result.height} px`}
-            detail={`File size: ${formatBytes(result.bytes.byteLength)}`}
-            actionLabel="Save"
-            onAction={() =>
-              void saveOutputFile(result.bytes, result.filename, FORMAT_TO_MIME[result.format])
-            }
-          />
+          <div className="space-y-4">
+            <ResultBar
+              headline={`Done. Resized to ${result.width} × ${result.height} px`}
+              detail={`File size: ${formatBytes(result.bytes.byteLength)}`}
+              actionLabel="Save"
+              onAction={() =>
+                void saveOutputFile(result.bytes, result.filename, FORMAT_TO_MIME[result.format])
+              }
+            />
+            <BeforeAfterPreview
+              beforeBytes={result.beforeBytes}
+              beforeMime={result.beforeMime}
+              afterBytes={result.bytes}
+              afterMime={FORMAT_TO_MIME[result.format]}
+              afterMeta={`${result.width} × ${result.height} px`}
+            />
+          </div>
         )}
       </div>
     </ToolLayout>
@@ -270,6 +284,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".jpg", ".jpeg", ".png", ".webp", ".bmp"],
   keywords: ["resize", "scale", "dimensions", "width", "height", "image"],
+  guide: {
+    whatItDoes:
+      "Scales a photo to custom pixel dimensions while optionally keeping its original shape.",
+    steps: [
+      "Drop an image in step 1.",
+      "Enter your target width or height in pixels.",
+      "Press Resize image and save your new copy.",
+    ],
+    tips: ["Need mm, cm, inches, or 300 DPI metadata? Try Resize to exact size."],
+    goodToKnow: "Uses high-quality Lanczos resampling on desktop.",
+  },
+
   component: ImageResizeView,
 };
 

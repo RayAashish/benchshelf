@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "batch-convert",
   name: "Batch Convert",
   category: "images",
-  description: "Batch Convert is planned for a future release of Toolbox.",
+  description: "Batch Convert is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["batch-convert", "batch", "convert", "images", "batch convert"],
   component: PlannedView,

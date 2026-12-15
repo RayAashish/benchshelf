@@ -122,6 +122,18 @@ export const tool: Tool = {
   status: "ready",
   accepts: [".pdf"],
   keywords: ["pdf", "compress", "shrink", "optimize", "size"],
+  guide: {
+    whatItDoes:
+      "Shrinks PDF size by packing streams cleanly and optionally lowering scan image weight.",
+    steps: [
+      "Drop your PDF in step 1.",
+      "Pick Smallest, Balanced, or Best quality (lossless).",
+      "Press Compress PDF and save the smaller file.",
+    ],
+    tips: ["If you need a specific limit like 'under 200 KB', use Compress PDF to size."],
+    goodToKnow: "Runs directly inside Benchshelf; zero pages are uploaded.",
+  },
+
   component: PdfCompressView,
 };
 

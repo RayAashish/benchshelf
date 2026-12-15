@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "gif-frames",
   name: "GIF Frames",
   category: "images",
-  description: "GIF Frames is planned for a future release of Toolbox.",
+  description: "GIF Frames is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["gif-frames", "gif", "frames", "images", "gif frames"],
   component: PlannedView,

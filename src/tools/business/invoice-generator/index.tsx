@@ -306,6 +306,21 @@ export const tool: Tool = {
   description: "Create a clean, printable PDF invoice without signing in anywhere.",
   status: "ready",
   keywords: ["invoice", "bill", "pdf", "billing", "business", "receipt"],
+  guide: {
+    whatItDoes:
+      "Builds a clean PDF invoice with your line items, tax, and totals right on your computer.",
+    steps: [
+      "Enter your business name, client details, invoice number, and due date.",
+      "Add one or more line items with quantities and prices.",
+      "Press Generate invoice PDF and save the finished file.",
+    ],
+    tips: [
+      "Keep notes short so the invoice stays neatly on one page.",
+      "Set tax percentage to 0 if tax is already included.",
+    ],
+    goodToKnow: "Benchshelf never saves your invoices on any server or tracks client names.",
+  },
+
   component: InvoiceGeneratorView,
 };
 

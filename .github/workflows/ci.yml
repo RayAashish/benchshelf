@@ -59,8 +59,10 @@ jobs:
       - name: Install frontend dependencies
         run: pnpm install --frozen-lockfile || pnpm install
 
-      - name: Fetch static ffmpeg sidecar
-        run: pnpm fetch:ffmpeg
+      - name: Stage local offline runtime assets and ffmpeg sidecar
+        run: |
+          pnpm prepare:assets
+          pnpm fetch:ffmpeg
 
       - name: Run typecheck, lint, format check, and privacy check
         run: |

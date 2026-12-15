@@ -9,7 +9,7 @@ export const tool: Tool = {
   id: "pdf-redact",
   name: "Redact PDF (secure)",
   category: "pdf",
-  description: "Redact PDF (secure) is planned for a future release of Toolbox.",
+  description: "Redact PDF (secure) is planned for a future release of Benchshelf.",
   status: "planned",
   keywords: ["pdf-redact", "pdf", "redact", "redact pdf (secure)"],
   component: PlannedView,
