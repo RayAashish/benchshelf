@@ -7,9 +7,9 @@ Toolbox uses [Semantic Versioning](https://semver.org/) (`vMAJOR.MINOR.PATCH`). 
 Pushing a version tag matching `v*` (for example `v0.1.0`) triggers `.github/workflows/release.yml`:
 
 1. Runs verification checks and downloads pinned static `ffmpeg` sidecar binaries for `aarch64-apple-darwin` (Apple Silicon) and `x86_64-apple-darwin` (Intel).
-2. Builds macOS `.app` and `.dmg` installers using `tauri-apps/tauri-action`.
+2. Builds macOS `.app` and `.dmg` installers on `macos-15-intel` (`aarch64-apple-darwin` and `x86_64-apple-darwin`) using `tauri-apps/tauri-action`.
 3. Creates a GitHub Release with auto-generated release notes and attaches both macOS `.dmg` artifacts.
-4. Windows (`.msi` / `.exe`) and Linux (`.AppImage` / `.deb`) jobs are included in `release.yml` behind an explicit switch (`if: false`) ready to enable in Phase 2.
+4. Windows (`.msi` / `.exe`) and Linux (`.AppImage` / `.deb`) jobs are included in `release.yml` behind the `workflow_dispatch` `enable_cross_platform` switch (`if: ${{ inputs.enable_cross_platform == true }}`) ready to enable in Phase 2.
 
 ## Steps to Cut a Release
 
