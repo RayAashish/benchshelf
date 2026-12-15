@@ -217,4 +217,82 @@ describe("core UI & runtime coverage helpers", () => {
     );
     expect(frames).toHaveLength(1);
   });
+
+  it("exercises Wave C media Tauri IPC, progress/cancel, header parsers, and recorder helpers", async () => {
+    const { cancelMediaJob, processMediaFile } = await import("../src/core/engines/mediaEngine");
+    const { inspectMediaBytes, inspectMediaFile } =
+      await import("../src/core/engines/mediaInspectEngine");
+    const { resolveTargetOutputPath } = await import("../src/core/runtime/fileTypes");
+    const { describeCapturePermissionError } = await import("../src/core/engines/recorderEngine");
+
+    (window as unknown as Record<string, unknown>).__TAURI_INTERNALS__ = {};
+    setSavePreferences({ defaultOutputDir: "/Users/test/Exports", askBeforeSaving: false });
+    mockInvoke.mockResolvedValueOnce("/Users/test/Exports/out-1.mp4");
+    expect(await resolveTargetOutputPath("out.mp4")).toBe("/Users/test/Exports/out-1.mp4");
+
+    // media_process IPC roundtrip
+    mockInvoke.mockResolvedValueOnce("/Users/test/Exports/muted.mp4");
+    mockInvoke.mockResolvedValueOnce({
+      outputPath: "/Users/test/Exports/muted.mp4",
+      inputSize: 1000,
+      outputSize: 600,
+      frameCount: null,
+    });
+    const procOut = await processMediaFile({
+      file: {
+        name: "clip.mp4",
+        size: 1000,
+        type: "video/mp4",
+        nativePath: "/Users/test/clip.mp4",
+      },
+      operation: "mute-video",
+      suggestedName: "muted.mp4",
+      jobId: "job-1",
+    });
+    expect(procOut.outputPath).toBe("/Users/test/Exports/muted.mp4");
+
+    mockInvoke.mockResolvedValueOnce(true);
+    expect(await cancelMediaJob("job-1")).toBe(true);
+
+    // media_probe IPC
+    mockInvoke.mockResolvedValueOnce({
+      fileSize: 1000,
+      formatSummary: "mov,mp4",
+      durationSeconds: 5.5,
+      bitrateKbps: 250,
+      hasVideo: true,
+      hasAudio: true,
+      videoCodec: "h264",
+      width: 1280,
+      height: 720,
+      fps: 30,
+      audioCodec: "aac",
+      sampleRate: 44100,
+      channels: "stereo",
+      metadata: [["encoder", "Lavf"]],
+    });
+    const probed = await inspectMediaFile({
+      name: "clip.mp4",
+      size: 1000,
+      type: "video/mp4",
+      nativePath: "/Users/test/clip.mp4",
+    });
+    expect(probed.width).toBe(1280);
+    setSavePreferences({ defaultOutputDir: null, askBeforeSaving: true });
+
+    // Container signature checks in pure TS
+    const flac = new Uint8Array(48);
+    flac.set([0x66, 0x4c, 0x61, 0x43]);
+    flac[18] = 0x0a;
+    expect(inspectMediaBytes("track.flac", flac).container).toBe("FLAC");
+    expect(
+      inspectMediaBytes("voice.ogg", new Uint8Array([0x4f, 0x67, 0x67, 0x53, 0, 0])).container
+    ).toBe("OGG Audio");
+    expect(
+      describeCapturePermissionError(new DOMException("none", "NotFoundError"), "webcam")
+    ).toContain("No camera");
+    expect(
+      describeCapturePermissionError(new DOMException("no", "NotAllowedError"), "screen")
+    ).toContain("Screen Recording");
+  });
 });

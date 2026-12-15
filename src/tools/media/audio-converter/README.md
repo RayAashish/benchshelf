@@ -1,3 +1,4 @@
-Audio Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Audio Converter
+
+Convert audio files between MP3, WAV, M4A, FLAC, and OGG on your computer.
+Outputs stay strictly offline inside Benchshelf.

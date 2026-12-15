@@ -1,3 +1,4 @@
-Video Frame Extractor (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Video Frame Extractor
+
+Extract a sequence of frames from a video clip into a tidy ZIP archive.
+Outputs stay strictly offline inside Benchshelf.

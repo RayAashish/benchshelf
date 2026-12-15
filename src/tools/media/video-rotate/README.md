@@ -1,3 +1,4 @@
-Video Rotate (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Video Rotate
+
+Rotate sideways phone videos 90 or 180 degrees or mirror them horizontally.
+Outputs stay strictly offline inside Benchshelf.

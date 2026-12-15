@@ -131,6 +131,18 @@ const SEARCH_CASES: SearchCase[] = [
   { query: "compare two images slider", expectedTop3: ["image-compare"] },
   { query: "bates numbering", expectedTop3: ["pdf-bates"] },
   { query: "sign pdf contract", expectedTop3: ["pdf-sign"] },
+
+  // Wave C media tools
+  { query: "mute mp4 video", expectedTop3: ["mute-video"] },
+  { query: "mp4 to animated gif", expectedTop3: ["video-to-gif"] },
+  { query: "record voice memo", expectedTop3: ["voice-recorder"] },
+  { query: "record webcam video", expectedTop3: ["webcam-recorder"] },
+  { query: "merge two mp3 files", expectedTop3: ["audio-joiner"] },
+  { query: "normalize podcast loudness", expectedTop3: ["normalize-audio"] },
+  { query: "remove silence from audio", expectedTop3: ["remove-silence"] },
+  { query: "audio waveform image", expectedTop3: ["audio-waveform"] },
+  { query: "speed up video", expectedTop3: ["video-speed"] },
+  { query: "video screenshot frame", expectedTop3: ["video-frame"] },
 ];
 
 describe("search engine & synonym map", () => {

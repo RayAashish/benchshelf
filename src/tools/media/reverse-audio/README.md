@@ -1,3 +1,4 @@
-Reverse Audio (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Reverse Audio
+
+Play any audio recording backward and save the reversed track locally.
+Outputs stay strictly offline inside Benchshelf.

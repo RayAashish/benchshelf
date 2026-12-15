@@ -3,9 +3,21 @@
 All notable changes to Benchshelf are documented in this file.
 This project uses [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-12-15
+
+### Added
+
+- **Wave C complete (`media` suite — 32 new tools -> 36 ready in media, 230 ready total)**:
+  - **Audio processing (`ffmpeg` sidecar)**: `audio-converter` (MP3, WAV, M4A, FLAC, OGG), `audio-trim`, multi-file `audio-joiner`, `audio-volume`, EBU R128 `normalize-audio`, `audio-fade`, `audio-speed`, pitch-preserving `audio-tempo`, duration-preserving `audio-pitch`, `reverse-audio`, `remove-silence`, and `stereo-to-mono`.
+  - **Video processing (`ffmpeg` sidecar)**: `mute-video`, `video-crop`, `video-resize`, `video-rotate`, `video-speed`, single `video-frame` grabber, `video-frames` burst-to-ZIP exporter, `video-thumbnails` contact sheet, and two-pass palette `video-to-gif`.
+  - **Inspectors & visualizers**: `media-info`, `audio-inspector`, `video-inspector` (`media_probe` in desktop + pure TS header analysis fallback), `audio-waveform`, and `audio-spectrogram`.
+  - **Offline WAV synths & local capture**: Pure PCM-16 WAV `binaural-beats`, `dtmf-generator`, and `frequency-sweep` plus explicit-click `voice-recorder`, `webcam-recorder`, and `screen-recorder` with friendly macOS permission guidance.
+  - **Progress, cancellation & Finder save routing**: Real `ffmpeg` progress streaming (`media-progress`), safe process cancellation (`media_cancel`), and default save folder / non-overwriting paths (`resolve_unique_output_path`) for media exports.
+
 ## [0.3.0] - 2026-12-15
 
 ### Added
+
 - **Wave B complete (`images` + `pdf` suites — 138 new tools, 198 ready total)**:
   - **Images (85 new tools -> 105 ready)**:
     - 25+ pixel/colour filters (`blur-image`, `sharpen-image`, `grayscale-image`, `sepia-filter`, `invert-image`, `posterize-image`, `solarize-image`, `threshold-image`, `edge-detection`, `emboss-image`, `film-grain`, `gamma-correction`, `hue-shift`, `colorize-image`, `duotone-generator`, `vignette-effect`, `halftone-generator`, `image-pixelate`, `pixel-art-maker`, `photo-to-sketch`, chroma key & white-background knockout, CVD vision simulation & 2×2 comparison sheets, tone presets, and multi-control **Photo Editor**).
@@ -20,11 +32,13 @@ This project uses [Semantic Versioning](https://semver.org/).
 - **Search upgrade**: Added Damerau-Levenshtein transposition distance (catching short swap typos like `jgp` and `mrege`) and non-contiguous multi-word synonym phrase expansion (`src/core/search/searchEngine.ts`).
 
 ### Fixed
+
 - Automatically ensured empty/blank PDF pages generate a valid invisible content stream before `pdf-lib` page embedding (`cropOrResizePdfPages`, `arrangePdfNUp`, `createPdfBooklet`).
 
 ## [0.2.0] - 2026-12-15
 
 ### Added
+
 - **Official-form & government-document suite (10 new tools + extended Images to PDF)**:
   - **Resize to exact size** (`px`, `mm`, `cm`, `in` with DPI selector, Fit/Fill/Stretch, aspect lock, live pixel readout).
   - **Compress to target size** (`KB`/`MB` limit via quality binary search + gentle downscale + optional minimum KB bound).
@@ -48,9 +62,11 @@ This project uses [Semantic Versioning](https://semver.org/).
 - **Exclusions & Architecture docs**: Excluded `developer/http-client` cleanly in `docs/EXCLUDED.md`; documented brand research in `docs/BRANDING.md` and preset citations in `docs/PRESETS.md`.
 
 ### Changed
+
 - Renamed application from **Toolbox** to **Benchshelf** (`app.benchshelf.desktop`) with original geometric light/dark/monochrome SVG & macOS `.icns` icon set.
 
 ## [0.1.0] - 2026-12-15
 
 ### Added
+
 - Initial release (then named Toolbox) with Tauri v2 + Rust + React + TypeScript shell, strict offline privacy checks, and 50 `v1` tools.

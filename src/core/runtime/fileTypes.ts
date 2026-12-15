@@ -134,9 +134,33 @@ export function subscribeLastSavedPath(listener: (path: string | null) => void):
   return () => saveListeners.delete(listener);
 }
 
-function notifyLastSavedPath(savedPath: string | null) {
+export function notifyLastSavedPath(savedPath: string | null) {
   lastSavedNativePath = savedPath;
   for (const fn of saveListeners) fn(savedPath);
+}
+
+/**
+ * Resolves a native desktop save path honoring user settings ("Default save folder"
+ * and "Ask where to save"), guaranteeing non-overwriting filenames.
+ */
+export async function resolveTargetOutputPath(suggestedName: string): Promise<string | null> {
+  if (!isTauri()) return null;
+  const safeName = suggestedName.trim() || "benchshelf-output";
+  const { invoke } = await import("@tauri-apps/api/core");
+
+  if (!activeSavePrefs.askBeforeSaving && activeSavePrefs.defaultOutputDir) {
+    return invoke<string>("resolve_unique_output_path", {
+      dir: activeSavePrefs.defaultOutputDir,
+      fileName: safeName,
+    });
+  }
+
+  const { save } = await import("@tauri-apps/plugin-dialog");
+  const defaultPath = activeSavePrefs.defaultOutputDir
+    ? `${activeSavePrefs.defaultOutputDir.replace(/\/$/, "")}/${safeName}`
+    : safeName;
+  const picked = await save({ defaultPath });
+  return picked || null;
 }
 
 export async function pickDirectoryWithDialog(): Promise<string | null> {

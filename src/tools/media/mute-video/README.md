@@ -1,3 +1,4 @@
-Mute Video (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Mute Video
+
+Remove the sound track completely from any video file without losing picture quality.
+Outputs stay strictly offline inside Benchshelf.

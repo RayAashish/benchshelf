@@ -1,3 +1,4 @@
-Audio Tempo (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Audio Tempo
+
+Change music or speech tempo smoothly without altering the original pitch.
+Outputs stay strictly offline inside Benchshelf.

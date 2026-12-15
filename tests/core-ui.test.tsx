@@ -4,12 +4,16 @@ import { describe, expect, it, vi } from "vitest";
 import App from "../src/App";
 import { ALL_CATEGORIES } from "../src/core/constants";
 import {
+  AudioSynthView,
   BatchImageView,
   CategoryIcon,
   DropZone,
   FileCard,
   ImageConvertView,
   ImageFilterView,
+  MediaInspectorView,
+  MediaProcessView,
+  MediaRecorderView,
   MoreOptions,
   MultiFileList,
   PdfInspectView,
@@ -319,5 +323,233 @@ describe("core UI components & runtime helpers", () => {
     fireEvent.drop(screen.getByTestId("drop-zone"), { dataTransfer: { files: [pdfFile] } });
     fireEvent.click(screen.getByRole("button", { name: "Transform now" }));
     expect(await screen.findByText("Transformed 1 page")).toBeInTheDocument();
+  });
+
+  it("renders Wave C shared media views (MediaProcessView, MediaInspectorView, AudioSynthView, MediaRecorderView)", async () => {
+    const { encodeWavPcm16 } = await import("../src/core/engines/audioSynthEngine");
+    const wavBytes = encodeWavPcm16(new Float32Array(2205), null, 44100);
+    const wavFile = new File([new Uint8Array(wavBytes).buffer], "clip.wav", { type: "audio/wav" });
+    Object.defineProperty(wavFile, "arrayBuffer", {
+      value: async () => wavBytes.buffer.slice(0),
+    });
+
+    const prevCreate = URL.createObjectURL;
+    const prevRevoke = URL.revokeObjectURL;
+    URL.createObjectURL = vi.fn(() => "blob:wavec-mock");
+    URL.revokeObjectURL = vi.fn();
+    try {
+      const { rerender } = render(
+        <FileTransferProvider>
+          <AudioSynthView
+            toolId="dtmf-generator"
+            title="DTMF Test"
+            description="Dial tone synth"
+            mode="dtmf"
+          />
+        </FileTransferProvider>
+      );
+      fireEvent.click(screen.getByRole("button", { name: "Try an example" }));
+      fireEvent.click(screen.getByRole("button", { name: "Generate WAV audio" }));
+      expect(await screen.findByText(/Done\. Generated/i)).toBeInTheDocument();
+
+      rerender(
+        <FileTransferProvider>
+          <MediaInspectorView
+            toolId="audio-waveform"
+            title="Waveform Test"
+            description="Draw wave"
+            accept={[".wav"]}
+            mode="waveform"
+          />
+        </FileTransferProvider>
+      );
+      fireEvent.drop(screen.getByTestId("drop-zone"), { dataTransfer: { files: [wavFile] } });
+      fireEvent.click(screen.getByRole("button", { name: "Draw waveform" }));
+      expect(await screen.findByText("Waveform ready")).toBeInTheDocument();
+
+      rerender(
+        <FileTransferProvider>
+          <MediaProcessView
+            toolId="audio-converter"
+            title="Audio Convert Test"
+            description="Convert audio"
+            accept={[".wav"]}
+            operation="audio-convert"
+            actionLabel="Convert audio"
+            outputExtension="mp3"
+          />
+        </FileTransferProvider>
+      );
+      fireEvent.drop(screen.getByTestId("drop-zone"), { dataTransfer: { files: [wavFile] } });
+      fireEvent.click(screen.getByRole("button", { name: "Convert audio" }));
+      expect(await screen.findByText(/Done\./i)).toBeInTheDocument();
+
+      rerender(
+        <FileTransferProvider>
+          <MediaRecorderView
+            toolId="voice-recorder"
+            title="Voice Rec"
+            description="Record mic"
+            mode="voice"
+          />
+        </FileTransferProvider>
+      );
+      expect(screen.getByRole("button", { name: "Start recording" })).toBeInTheDocument();
+      fireEvent.click(screen.getByRole("button", { name: "Start recording" }));
+      expect(await screen.findByRole("alert")).toBeInTheDocument();
+
+      // Cover Binaural + Frequency Sweep synth modes
+      rerender(
+        <FileTransferProvider>
+          <AudioSynthView
+            toolId="binaural-beats"
+            title="Binaural"
+            description="Stereo tones"
+            mode="binaural"
+          />
+        </FileTransferProvider>
+      );
+      fireEvent.click(screen.getByRole("radio", { name: /Theta/i }));
+      fireEvent.click(screen.getByRole("button", { name: "Try an example" }));
+      fireEvent.click(screen.getByRole("button", { name: "Generate WAV audio" }));
+      expect(await screen.findByText(/Stereo WAV/i)).toBeInTheDocument();
+
+      rerender(
+        <FileTransferProvider>
+          <AudioSynthView
+            toolId="frequency-sweep"
+            title="Sweep"
+            description="Test sweep"
+            mode="sweep"
+          />
+        </FileTransferProvider>
+      );
+      fireEvent.click(screen.getByRole("radio", { name: /Linear/i }));
+      fireEvent.click(screen.getByRole("button", { name: "Try an example" }));
+      fireEvent.click(screen.getByRole("button", { name: "Generate WAV audio" }));
+      expect(await screen.findByText(/Hz to/i)).toBeInTheDocument();
+
+      // Cover full MediaProcessView controls (time window, dims/crop, factor, semitones, fades, gif/grid, pitch)
+      rerender(
+        <FileTransferProvider>
+          <MediaProcessView
+            toolId="video-crop"
+            title="Crop Video"
+            description="Crop and transform"
+            accept={[".mp4", ".wav"]}
+            operation="video-crop"
+            actionLabel="Process crop"
+            presets={[
+              { value: "p1", label: "Preset 1" },
+              { value: "p2", label: "Preset 2" },
+            ]}
+            showTimeWindow
+            showDimensions
+            showCropOffsets
+            showFactorInput={{ label: "Speed", min: 0.5, max: 2, step: 0.25, defaultValue: 1 }}
+            showSemitoneInput
+            showFadeInputs
+            showGifControls
+            showGridControls
+            showPreservePitchToggle
+            outputExtension="mp4"
+          />
+        </FileTransferProvider>
+      );
+      fireEvent.drop(screen.getByTestId("drop-zone"), { dataTransfer: { files: [wavFile] } });
+      fireEvent.click(screen.getByRole("radio", { name: /Preset 2/i }));
+      fireEvent.change(screen.getByLabelText("Width (px)"), { target: { value: "320" } });
+      fireEvent.change(screen.getByLabelText("Height (px)"), { target: { value: "240" } });
+      fireEvent.change(screen.getByLabelText("Left offset X (px)"), { target: { value: "10" } });
+      fireEvent.change(screen.getByLabelText("Top offset Y (px)"), { target: { value: "10" } });
+      fireEvent.change(screen.getByLabelText("Fade in (seconds)"), { target: { value: "0.5" } });
+      fireEvent.change(screen.getByLabelText("Fade out (seconds)"), { target: { value: "0.5" } });
+      fireEvent.click(screen.getByRole("button", { name: "More options" }));
+      fireEvent.click(screen.getByLabelText("Keep original voice pitch"));
+      fireEvent.click(screen.getByRole("button", { name: "Process crop" }));
+      expect(await screen.findByText(/Done\./i)).toBeInTheDocument();
+
+      // Cover MediaInspectorView in inspect & spectrogram modes
+      rerender(
+        <FileTransferProvider>
+          <MediaInspectorView
+            toolId="media-info"
+            title="Media Info"
+            description="Inspect tags"
+            accept={[".wav"]}
+            mode="inspect"
+          />
+        </FileTransferProvider>
+      );
+      fireEvent.drop(screen.getByTestId("drop-zone"), { dataTransfer: { files: [wavFile] } });
+      fireEvent.click(screen.getByRole("button", { name: "Inspect file" }));
+      expect(await screen.findByText("Inspected WAV (RIFF PCM)")).toBeInTheDocument();
+
+      // Cover active recording flow in MediaRecorderView with mocked MediaRecorder & MediaDevices
+      const origMediaDevices = navigator.mediaDevices;
+      const origRecorder = globalThis.MediaRecorder;
+      class MockRecorder {
+        static isTypeSupported = () => true;
+        state: "inactive" | "recording" | "paused" = "inactive";
+        mimeType = "audio/webm";
+        ondataavailable: ((e: { data: Blob }) => void) | null = null;
+        onstop: (() => void) | null = null;
+        start() {
+          this.state = "recording";
+        }
+        pause() {
+          this.state = "paused";
+        }
+        resume() {
+          this.state = "recording";
+        }
+        stop() {
+          this.state = "inactive";
+          const dataBlob = new Blob([new Uint8Array([1, 2, 3, 4])], { type: "audio/webm" });
+          Object.defineProperty(dataBlob, "arrayBuffer", {
+            value: async () => new Uint8Array([1, 2, 3, 4]).buffer,
+          });
+          this.ondataavailable?.({ data: dataBlob });
+          this.onstop?.();
+        }
+      }
+      Object.defineProperty(navigator, "mediaDevices", {
+        configurable: true,
+        value: {
+          getUserMedia: vi.fn(async () => ({
+            getTracks: () => [{ stop: vi.fn(), addEventListener: vi.fn() }],
+          })),
+        },
+      });
+      globalThis.MediaRecorder = MockRecorder as unknown as typeof MediaRecorder;
+      try {
+        rerender(
+          <FileTransferProvider>
+            <MediaRecorderView
+              toolId="webcam-recorder"
+              title="Webcam"
+              description="Camera capture"
+              mode="webcam"
+            />
+          </FileTransferProvider>
+        );
+        fireEvent.click(screen.getByRole("button", { name: "Start recording" }));
+        expect(await screen.findByRole("button", { name: "Pause" })).toBeInTheDocument();
+        fireEvent.click(screen.getByRole("button", { name: "Pause" }));
+        expect(screen.getByRole("button", { name: "Resume" })).toBeInTheDocument();
+        fireEvent.click(screen.getByRole("button", { name: "Resume" }));
+        fireEvent.click(screen.getByRole("button", { name: "Stop recording" }));
+        expect(await screen.findByRole("button", { name: "Save recording" })).toBeInTheDocument();
+      } finally {
+        Object.defineProperty(navigator, "mediaDevices", {
+          configurable: true,
+          value: origMediaDevices,
+        });
+        globalThis.MediaRecorder = origRecorder;
+      }
+    } finally {
+      URL.createObjectURL = prevCreate;
+      URL.revokeObjectURL = prevRevoke;
+    }
   });
 });

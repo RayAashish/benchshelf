@@ -1,3 +1,4 @@
-Video Resize (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Video Resize
+
+Scale any video down to 1080p, 720p, 480p, or custom dimensions locally.
+Outputs stay strictly offline inside Benchshelf.

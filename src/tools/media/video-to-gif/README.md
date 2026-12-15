@@ -1,3 +1,4 @@
-Video to GIF (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Video to GIF
+
+Turn a short video clip into a smooth looping animated GIF offline.
+Outputs stay strictly offline inside Benchshelf.

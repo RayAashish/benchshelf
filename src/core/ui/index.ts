@@ -1,3 +1,4 @@
+export { AudioSynthView } from "./AudioSynthView";
 export { BatchImageView } from "./BatchImageView";
 export { BeforeAfterPreview } from "./BeforeAfterPreview";
 export { BrandLogo } from "./BrandLogo";
@@ -5,6 +6,13 @@ export { CommandPalette, HighlightedText } from "./CommandPalette";
 export { DropZone } from "./DropZone";
 export { FileCard } from "./FileCard";
 export { ImageFilterView, type FilterControlDef } from "./ImageFilterView";
+export { MediaInspectorView } from "./MediaInspectorView";
+export {
+  MediaProcessView,
+  type MediaPresetOption,
+  type MediaProcessViewProps,
+} from "./MediaProcessView";
+export { MediaRecorderView } from "./MediaRecorderView";
 export {
   ArrowDownIcon,
   ArrowLeftIcon,

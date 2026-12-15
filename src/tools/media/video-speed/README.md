@@ -1,3 +1,4 @@
-Video Speed (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Video Speed
+
+Make a video play faster for timelapses or slower in smooth slow motion.
+Outputs stay strictly offline inside Benchshelf.

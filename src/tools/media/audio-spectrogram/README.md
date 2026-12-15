@@ -1,3 +1,4 @@
-Audio Spectrogram (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Audio Spectrogram
+
+Visualize frequencies across time as a clean logarithmic audio spectrogram.
+Outputs stay strictly offline inside Benchshelf.

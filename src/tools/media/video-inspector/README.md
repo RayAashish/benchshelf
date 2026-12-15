@@ -1,3 +1,4 @@
-Video Inspector (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Video Inspector
+
+Inspect video width, height, frame rate, codec, audio track, and duration.
+Outputs stay strictly offline inside Benchshelf.

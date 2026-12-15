@@ -20,9 +20,13 @@
 - **Performance & Release Polish**: Added `WeakMap` + cached MiniSearch index in `searchEngine.ts` plus Damerau-Levenshtein transposition distance and Wave B search synonyms; total **`198` ready tools** (`v0.3.0`).
 - **Verification**: `pnpm typecheck`, `pnpm lint`, `pnpm format:check`, `pnpm test:privacy`, `pnpm test:coverage` (`582` files / `848` tests / `80.89%` overall / `96.99%` `core/`), `cargo fmt`, `cargo clippy`, `cargo test --release` (`19/19`), `pnpm test:e2e` (`7/7`, offline, 0 Axe violations), and macOS `(deny network*)` smoke test on `Benchshelf.app` (`112.66 MiB`) / `Benchshelf_0.3.0_aarch64.dmg` (`61.31 MiB`).
 
+## Round 2 — Wave C (`v0.4.0`, Complete)
+
+- **Media (`36` ready tools, `0` remaining primary planned)**: Implemented all `32` remaining `media` tools via expanded Rust `ffmpeg` worker (`media_process`, `media_probe`, `media_cancel`, `-progress` events, `resolve_unique_output_path`) and shared TypeScript engines/UIs (`mediaEngine.ts`, `mediaInspectEngine.ts`, `audioSynthEngine.ts`, `recorderEngine.ts`, `MediaProcessView.tsx`, `MediaInspectorView.tsx`, `AudioSynthView.tsx`, `MediaRecorderView.tsx`): audio format converter, trim, multi-file joiner, volume, loudnorm, fade, speed, tempo, pitch shift, reverse, silence removal, stereo-to-mono, video mute/crop/resize/rotate/speed/frame/frames-ZIP/thumbnails/GIF, stream inspectors, waveforms/spectrograms, PCM-16 WAV synths (`binaural-beats`, `dtmf-generator`, `frequency-sweep`), and explicit-click `voice-recorder`, `webcam-recorder`, `screen-recorder`. Total **`230` ready tools** (`v0.4.0`).
+- **Verification**: `pnpm typecheck`, `pnpm lint`, `pnpm format:check`, `pnpm test:privacy`, `pnpm test:coverage` (`582` files / `876` tests / `82.51%` overall / `82.51%` `core/`), `cargo fmt`, `cargo clippy`, `cargo test --release` (`19/19`), `pnpm test:e2e` (`8/8`, offline, 0 Axe violations), and macOS `(deny network*)` smoke test on `Benchshelf.app` (`112.97 MiB`) / `Benchshelf_0.4.0_aarch64.dmg` (`61.42 MiB`).
+
 ## Next Up
 
-- **Wave C (`v0.4.0`)**: Remaining `media` tools (ffmpeg video/audio + macOS recorders).
 - **Wave D (`v0.5.0`)**: Remaining `data`, `developer`, and `text` tools.
 - **Wave E (`v0.6.0`)**: Remaining `design`, `files`, `security`, `utilities`, `business`, `social`, and `career` tools.
 - **Wave F (`v0.7.0`)**: Up to 30 `tier: "extra"` offline tools (`docs/ADDITIONS.md`) and final verification.

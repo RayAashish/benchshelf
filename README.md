@@ -11,10 +11,10 @@ A calm, simple desktop app for everyday file, photo, official-form, PDF, video, 
 - **100% private & offline**: Every operation runs locally on your Mac using Rust and locally bundled engines (including offline OCR and HEIC decoding). Nothing ever leaves your computer. See [docs/PRIVACY.md](docs/PRIVACY.md).
 - **Calm, obvious interface**: Drop any file on the home screen to see matching tools, pin up to 20 favourites, or press `⌘K` to search using everyday words and typos.
 - **Plain-language guides inside every tool**: Collapsible step-by-step instructions plus **"Try an example"** buttons on text/data/developer tools.
-- **198 ready tools in v0.3.0** (100% of `images` & `pdf` completed, plus 13 search aliases & 357 upcoming stubs previewable with `?showPlanned=1`):
+- **230 ready tools in v0.4.0** (100% of `images`, `pdf`, and `media` completed, plus 13 search aliases & 325 upcoming stubs previewable with `?showPlanned=1`):
   - **Photos & Official Forms (105 ready)**: All 25+ pixel/colour filters (`blur`, `sharpen`, `grayscale`, `sepia`, `invert`, `posterize`, `solarize`, `threshold`, `edge`, `emboss`, `grain`, `gamma`, `hue`, `colorize`, `duotone`, `vignette`, `halftone`, `pixelate`, `pixel-art`, `sketch`, chroma key, white knockout, CVD simulation sheets, tone studio), all format converters (`JPG`, `PNG`, `WebP`, `BMP`, `GIF`, `AVIF`, `HEIC`, vector `SVG`, `.ico`, multi-platform app icons), animated GIF maker/extractor, 6 bulk ZIP batch pipelines, geometry/stitch/contact/sprite sheets, colour extractors, offline OCR redaction, local webcam snapshot, and neural segmentation (`remove-background` via bundled `u2netp.onnx`), plus all official-form tools.
   - **PDF (60 ready)**: Full `pdf-inspector` / structure / page dimensions / fonts / colour spaces / attachments / word counter, visual thumbnail drag-and-drop organizer, merge/split/extract/delete/blank-page removal/interleave/N-up/booklet imposition, stamps/Bates numbers/watermarks/metadata scrubber, signature pad + secure rasterized redaction, PDF compare diff, offline viewer/presenter, `text`/`Markdown`/`HTML`/`.docx`/`.pptx` converters, and AES-256 `qpdf` password security (`protect`, `unlock`, `restrict`, `change-password`).
-  - **Video & Audio (4)**: Compress video, Convert video, Trim video, Extract audio (via bundled `ffmpeg`).
+  - **Video & Audio (36 ready)**: Compress/convert/trim/mute/crop/resize/rotate/speed/GIF/contact-sheet/frame/frames-ZIP video tools, audio converter/trimmer/joiner/volume/loudnorm/fade/speed/tempo/pitch-shift/reverse/silence-trimmer/stereo-to-mono, stream inspectors (`media-info`, `audio-inspector`, `video-inspector`), waveform & spectrogram visualizers, offline WAV synths (`binaural-beats`, `dtmf-generator`, `frequency-sweep`), and explicit-click local voice/webcam/screen recorders.
   - **Data (3)**: CSV to JSON, JSON to CSV, YAML ⇄ JSON.
   - **Developer (8)**: JSON Formatter, Base64, URL Encoder/Decoder, UUID Generator, Timestamp Converter, Regex Tester, Diff Checker, JWT Decoder.
   - **Text (5)**: Word Counter, Case Converter, Sort Lines, Remove Duplicate Lines, Markdown Preview.
@@ -33,16 +33,16 @@ A calm, simple desktop app for everyday file, photo, official-form, PDF, video, 
 
 ## Download
 
-Download the latest macOS installer (`.dmg`) from [GitHub Releases](https://github.com/RayAashish/benchshelf/releases/tag/v0.3.0):
+Download the latest macOS installer (`.dmg`) from [GitHub Releases](https://github.com/RayAashish/benchshelf/releases/tag/v0.4.0):
 
-- **Apple Silicon (M1 / M2 / M3 / M4)**: `Benchshelf_0.3.0_aarch64.dmg`
-- **Intel Mac (x86_64)**: `Benchshelf_0.3.0_x64.dmg`
+- **Apple Silicon (M1 / M2 / M3 / M4)**: `Benchshelf_0.4.0_aarch64.dmg`
+- **Intel Mac (x86_64)**: `Benchshelf_0.4.0_x64.dmg`
 
 Updates are manual downloads from GitHub Releases; Benchshelf never checks the network on its own.
 
 ### Opening an unsigned build on macOS
 
-If a release is built without Apple notarization secrets, macOS Gatekeeper may show *"Benchshelf cannot be opened because the developer cannot be verified."* To open it:
+If a release is built without Apple notarization secrets, macOS Gatekeeper may show _"Benchshelf cannot be opened because the developer cannot be verified."_ To open it:
 
 1. Drag **Benchshelf.app** into **Applications**.
 2. **Right-click** (or Control-click) **Benchshelf.app** and choose **Open**.
