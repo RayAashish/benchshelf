@@ -26,11 +26,21 @@ const manifest = JSON.parse(fs.readFileSync(path.join(rootDir, "tools-manifest.j
   tools: ManifestEntry[];
 };
 
-describe("569-tool manifest contract", () => {
+describe("manifest contract", () => {
   it("loads all manifest tools into the registry", () => {
     const allDiscovered = getAllDiscoveredToolsIncludingPlanned();
-    expect(manifest.tools).toHaveLength(569);
-    expect(allDiscovered).toHaveLength(569);
+    expect(manifest.total).toBeGreaterThanOrEqual(569);
+    expect(manifest.tools).toHaveLength(manifest.total);
+    expect(allDiscovered).toHaveLength(manifest.total);
+
+    const extras = manifest.tools.filter((t) => t.tier === "extra");
+    expect(extras.length).toBeLessThanOrEqual(30);
+    if (extras.length > 0) {
+      const additionsMd = fs.readFileSync(path.join(rootDir, "docs", "ADDITIONS.md"), "utf8");
+      for (const extra of extras) {
+        expect(additionsMd, `Missing ${extra.slug} in docs/ADDITIONS.md`).toContain(extra.slug);
+      }
+    }
   });
 
   it("hides planned, alias, and excluded tools from default registry and enforces required guides", () => {

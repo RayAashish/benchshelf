@@ -4,9 +4,9 @@ Benchshelf uses [Semantic Versioning](https://semver.org/) (`vMAJOR.MINOR.PATCH`
 
 ## Release Workflow (`.github/workflows/release.yml`)
 
-Pushing a version tag matching `v*` (for example `v0.2.0`) triggers `.github/workflows/release.yml`:
+Pushing a version tag matching `v*` (for example `v0.7.0`) triggers `.github/workflows/release.yml`:
 
-1. Prepares locally bundled offline OCR/HEIF assets (`pnpm prepare:assets`) and downloads pinned static `ffmpeg` sidecar binaries for `aarch64-apple-darwin` (Apple Silicon) and `x86_64-apple-darwin` (Intel).
+1. Prepares locally bundled offline OCR/HEIF/ONNX assets (`pnpm prepare:assets`) and downloads pinned static `ffmpeg`, `qpdf`, and neural background-removal (`u2netp.onnx`) assets (`pnpm fetch:ffmpeg`, `pnpm fetch:qpdf`, `pnpm fetch:models`) for `aarch64-apple-darwin` (Apple Silicon) and `x86_64-apple-darwin` (Intel).
 2. Builds macOS `.app` and `.dmg` installers on `macos-15-intel` (`aarch64-apple-darwin` and `x86_64-apple-darwin`) using `tauri-apps/tauri-action`.
 3. Creates a GitHub Release named `Benchshelf vX.Y.Z` with auto-generated release notes and attaches both macOS `.dmg` artifacts.
 4. Windows (`.msi` / `.exe`) and Linux (`.AppImage` / `.deb`) jobs are included in `release.yml` behind the `workflow_dispatch` `enable_cross_platform` switch (`if: ${{ inputs.enable_cross_platform == true }}`) ready to enable when requested.
@@ -19,8 +19,8 @@ Pushing a version tag matching `v*` (for example `v0.2.0`) triggers `.github/wor
 4. Commit and push to `main`.
 5. Tag and push:
    ```bash
-   git tag v0.2.0
-   git push origin v0.2.0
+   git tag -a v0.7.0 -m "Release v0.7.0"
+   git push origin v0.7.0
    ```
 6. Watch the `Release` workflow in GitHub Actions and verify both `.dmg` files download and verify cleanly with `hdiutil verify`.
 

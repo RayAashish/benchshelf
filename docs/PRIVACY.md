@@ -7,7 +7,7 @@ Benchshelf is built on one non-negotiable rule: **everything runs locally on you
 - **No servers or cloud APIs**: There is no backend service to upload files to.
 - **No telemetry, analytics, or crash reporting**: No Sentry, PostHog, Google Analytics, or usage pings.
 - **No auto-updater network pings**: Benchshelf never phones home to check for updates. Updates are manual downloads from GitHub Releases.
-- **No remote fonts, CDNs, or remote images**: The Inter font (`@fontsource/inter`), PDF.js worker (`pdfjs-dist`), offline OCR (`tesseract.js` + `eng.traineddata.gz` in `public/ocr/`), and HEIC WebAssembly (`libheif-js` in `public/heif/`) are bundled directly inside the application.
+- **No remote fonts, CDNs, or remote images**: The Inter font (`@fontsource/inter`), PDF.js worker (`pdfjs-dist`), offline OCR (`tesseract.js` + `eng.traineddata.gz` in `public/ocr/`), neural background removal (`onnxruntime-web` + `u2netp.onnx`), QR generation/scanning (`qrcode` / `jsqr`), and HEIC WebAssembly (`libheif-js` in `public/heif/`) are bundled directly inside the application.
 
 ## What Is Stored Locally
 
@@ -31,8 +31,8 @@ File contents, file paths, and user text inputs are **never** persisted to disk 
    - Grants `opener:allow-open-url` scoped **strictly** to `https://buymeacoffee.com/*` and `https://github.com/RayAashish/benchshelf/issues*`.
    - Grants **no** `http` plugin, **no** `updater` plugin, and **no** webview `shell` execution permissions.
 
-3. **Bundled `ffmpeg` Sidecar**:
-   Media tools invoke a static `ffmpeg` binary bundled inside the app package directly from Rust (`std::process::Command`), never downloading binaries at runtime.
+3. **Bundled Sidecars (`ffmpeg` & `qpdf`)**:
+   Media tools and `pdf-protect`/`pdf-unlock`/`pdf-restrict`/`pdf-change-password` invoke static `ffmpeg` and Apache-2.0 `qpdf` + `libqpdf.30.dylib` binaries bundled inside the app package directly from Rust (`std::process::Command`), never downloading binaries at runtime.
 
 4. **Explicit Outbound Links Only**:
    The only outbound links are user-triggered opens in your default browser: **Buy me a coffee** (`https://buymeacoffee.com/benchshelf`) and **Report a problem** (`https://github.com/RayAashish/benchshelf/issues/new`, whose template warns users never to attach private files).

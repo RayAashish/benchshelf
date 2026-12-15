@@ -971,4 +971,70 @@ describe("core UI components & runtime helpers", () => {
     fireEvent.click(screen.getByRole("button", { name: "Generate clean WAV file" }));
     expect(await screen.findByText("Ready (215 KB WAV)")).toBeInTheDocument();
   });
+
+  it("renders Wave F extra offline tools cleanly", async () => {
+    const { ExtraInteractiveView, ExtraToolsView } = await import("../src/core/ui");
+    const { rerender } = render(
+      <FileTransferProvider>
+        <div />
+      </FileTransferProvider>
+    );
+
+    for (const kind of [
+      "smart-file-converter",
+      "media-metadata-editor",
+      "image-tiling-poster",
+      "pdf-form-filler",
+    ] as const) {
+      rerender(
+        <FileTransferProvider>
+          <ExtraInteractiveView toolId={kind} title={kind} description={kind} />
+        </FileTransferProvider>
+      );
+    }
+    fireEvent.click(screen.getByRole("button", { name: "Try a sample form" }));
+    expect(await screen.findByLabelText("full_name")).toBeInTheDocument();
+
+    for (const ex of [
+      "clothing-shoe-size",
+      "flashcard-maker",
+      "css-grid-generator",
+      "checksum-verifier",
+      "file-splitter",
+      "batch-text-extract",
+      "clipboard-cleaner",
+      "age-eligibility-calculator",
+      "expense-splitter",
+      "reading-pace-planner",
+      "gpa-calculator",
+      "sleep-cycle-calculator",
+      "recipe-scaler",
+      "secret-scanner",
+      "sri-hash-generator",
+      "meeting-agenda-notes",
+      "timesheet-tracker",
+      "interview-prep-cards",
+      "readability-checker",
+      "batch-csv-qr",
+    ] as const) {
+      rerender(
+        <FileTransferProvider>
+          <ExtraToolsView toolId={ex} title={ex} description={ex} />
+        </FileTransferProvider>
+      );
+      if (
+        ![
+          "clothing-shoe-size",
+          "flashcard-maker",
+          "css-grid-generator",
+          "checksum-verifier",
+          "file-splitter",
+          "batch-text-extract",
+        ].includes(ex)
+      ) {
+        fireEvent.click(screen.getByRole("button", { name: "Run locally" }));
+      }
+    }
+    expect(await screen.findByText(/PNG QR codes/i)).toBeInTheDocument();
+  });
 });

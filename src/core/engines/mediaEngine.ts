@@ -39,7 +39,8 @@ export type MediaOperation =
   | "video-frame"
   | "video-frames"
   | "video-thumbnails"
-  | "video-to-gif";
+  | "video-to-gif"
+  | "edit-metadata";
 
 export interface MediaProcessResult {
   outputPath?: string;
@@ -80,6 +81,8 @@ export interface MediaRequest {
   preservePitch?: boolean;
   hasAudio?: boolean;
   durationSeconds?: number;
+  metadataEntries?: Array<[string, string]>;
+  stripMetadata?: boolean;
   suggestedName: string;
   jobId?: string;
   onProgress?: (update: MediaProgressUpdate) => void;
@@ -280,6 +283,8 @@ export async function processMediaFile(req: MediaRequest): Promise<MediaProcessR
           preservePitch: req.preservePitch,
           hasAudio: req.hasAudio,
           durationSeconds: req.durationSeconds,
+          metadataEntries: req.metadataEntries,
+          stripMetadata: req.stripMetadata,
           jobId,
         },
       });

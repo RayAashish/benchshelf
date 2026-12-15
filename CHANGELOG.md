@@ -3,6 +3,16 @@
 All notable changes to Benchshelf are documented in this file.
 This project uses [Semantic Versioning](https://semver.org/).
 
+## [0.7.0] - 2026-12-15
+
+### Added
+
+- **Wave F complete (`24` new `tier: "extra"` offline tools -> `579` ready tools total, `0` remaining planned primary tools, logged in `docs/ADDITIONS.md`)**:
+  - **Files & Security (`4`)**: `checksum-verifier` (compare SHA-256/SHA-512/SHA-1 hashes against published checksums), `file-splitter` (fixed-chunk split ZIP & binary rejoin), `secret-scanner` (local detection of leaked AWS/GitHub/Stripe/Slack/PEM keys), and `sri-hash-generator` (Subresource Integrity SHA-256/384/512 attributes).
+  - **PDF, Images & Media (`3`)**: `pdf-form-filler` (interactive AcroForm inspection, field filling & optional flattening with offline sample form), `image-tiling-poster` (split large photos into multi-sheet printable ZIP tiles), and lossless container `media-metadata-editor` via bundled `ffmpeg` (`media_edit_metadata` Rust command).
+  - **Utilities, Text, Design, Business & Career (`17`)**: Magic-byte `smart-file-converter` router, `batch-csv-qr` (bulk QR ZIP from CSV), `batch-text-extract`, `clipboard-cleaner`, `readability-checker`, `css-grid-generator`, `meeting-agenda-notes` PDF exporter, `timesheet-tracker`, `interview-prep-cards` STAR deck, `age-eligibility-calculator`, `expense-splitter`, `reading-pace-planner`, `gpa-calculator`, `sleep-cycle-calculator`, `recipe-scaler`, `clothing-shoe-size`, and `flashcard-maker`.
+  - **Tooling & Contract**: Added `--extra` flag to `scripts/new-tool.mjs` and updated `tests/contract.test.ts` to validate `tier: "extra"` count `<= 30` and mandatory logging in `docs/ADDITIONS.md`.
+
 ## [0.6.0] - 2026-12-15
 
 ### Added

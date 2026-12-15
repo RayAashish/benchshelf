@@ -171,6 +171,12 @@ const SEARCH_CASES: SearchCase[] = [
   { query: "split twitter thread", expectedTop3: ["thread-splitter"] },
   { query: "write cover letter pdf", expectedTop3: ["cover-letter"] },
   { query: "ats resume keyword match", expectedTop3: ["keyword-match"] },
+  { query: "verify sha256 checksum download", expectedTop3: ["checksum-verifier"] },
+  { query: "fill pdf form boxes", expectedTop3: ["pdf-form-filler"] },
+  { query: "clean pasted clipboard text", expectedTop3: ["clipboard-cleaner"] },
+  { query: "split group trip budget expenses", expectedTop3: ["expense-splitter"] },
+  { query: "scan code for api key leak", expectedTop3: ["secret-scanner"] },
+  { query: "study flashcards deck", expectedTop3: ["flashcard-maker"] },
 ];
 
 describe("search engine & synonym map", () => {

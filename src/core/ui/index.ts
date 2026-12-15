@@ -5,6 +5,8 @@ export { BrandLogo } from "./BrandLogo";
 export { BusinessToolView, type BusinessToolKind } from "./BusinessToolView";
 export { CommandPalette, HighlightedText } from "./CommandPalette";
 export { DropZone } from "./DropZone";
+export { ExtraInteractiveView, type ExtraInteractiveKind } from "./ExtraInteractiveViews";
+export { ExtraToolsView, type ExtraToolKind } from "./ExtraToolsView";
 export { FileCard } from "./FileCard";
 export { ImageFilterView, type FilterControlDef } from "./ImageFilterView";
 export { MediaInspectorView } from "./MediaInspectorView";
