@@ -1,3 +1,3 @@
-Remove Background (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Remove Background separates subjects locally using bundled offline U2-Net ONNX matting.
+Inputs: JPG, PNG, or WebP photo.
+Outputs: Transparent PNG cutout or solid-colour portrait.

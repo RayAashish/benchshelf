@@ -1,3 +1,3 @@
-Laptop Mockup (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Laptop Mockup surrounds screenshots in a clean bezel and metallic base.
+Inputs: PNG, JPG, or WebP screenshot.
+Outputs: Framed PNG mockup.

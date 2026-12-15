@@ -1655,7 +1655,7 @@
       "slug": "add-caption",
       "name": "Add Caption",
       "path": "src/tools/images/add-caption",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1663,7 +1663,7 @@
       "slug": "add-text-to-image",
       "name": "Add Text To Image",
       "path": "src/tools/images/add-text-to-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1695,7 +1695,7 @@
       "slug": "background-generator",
       "name": "Background Generator",
       "path": "src/tools/images/background-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1767,7 +1767,7 @@
       "slug": "browser-mockup",
       "name": "Browser Mockup",
       "path": "src/tools/images/browser-mockup",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1815,7 +1815,7 @@
       "slug": "css-pattern-generator",
       "name": "CSS Pattern Generator",
       "path": "src/tools/images/css-pattern-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2119,7 +2119,7 @@
       "slug": "image-watermark",
       "name": "Image Watermark",
       "path": "src/tools/images/image-watermark",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2151,7 +2151,7 @@
       "slug": "laptop-mockup",
       "name": "Laptop Mockup",
       "path": "src/tools/images/laptop-mockup",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2159,7 +2159,7 @@
       "slug": "macos-window-frame",
       "name": "macOS Window Frame",
       "path": "src/tools/images/macos-window-frame",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2167,7 +2167,7 @@
       "slug": "meme-generator",
       "name": "Meme Generator",
       "path": "src/tools/images/meme-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2175,7 +2175,7 @@
       "slug": "mesh-gradient-generator",
       "name": "Mesh Gradient Generator",
       "path": "src/tools/images/mesh-gradient-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2183,7 +2183,7 @@
       "slug": "noise-texture-generator",
       "name": "Noise Texture Generator",
       "path": "src/tools/images/noise-texture-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2191,7 +2191,7 @@
       "slug": "pattern-generator",
       "name": "Pattern Generator",
       "path": "src/tools/images/pattern-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2215,7 +2215,7 @@
       "slug": "phone-mockup",
       "name": "Phone Mockup",
       "path": "src/tools/images/phone-mockup",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2247,7 +2247,7 @@
       "slug": "placeholder-image",
       "name": "Placeholder Image Generator",
       "path": "src/tools/images/placeholder-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2279,7 +2279,7 @@
       "slug": "remove-background",
       "name": "Remove Background",
       "path": "src/tools/images/remove-background",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2327,7 +2327,7 @@
       "slug": "screenshot-studio",
       "name": "Screenshot Studio",
       "path": "src/tools/images/screenshot-studio",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2407,7 +2407,7 @@
       "slug": "webcam-photo",
       "name": "Webcam Photo",
       "path": "src/tools/images/webcam-photo",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2431,7 +2431,7 @@
       "slug": "windows-window-frame",
       "name": "Windows Window Frame",
       "path": "src/tools/images/windows-window-frame",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4556,5 +4556,5 @@
     }
   ],
   "v2Count": 10,
-  "readyCount": 127
+  "readyCount": 145
 }
