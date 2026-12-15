@@ -1,3 +1,4 @@
-File Inspector (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# File Inspector
+
+Check exact byte size, detected format, extension match, and SHA-256 checksum locally.
+Inputs: One or more local files. Outputs: Processed file, ZIP, or local report.

@@ -1,18 +1,38 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { BusinessToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Quote Generator"} />;
+const GUIDE = {
+  whatItDoes: "Generate a structured quote generator locally and save a clean PDF.",
+  steps: [
+    "Fill in document number, dates, and sender/recipient names.",
+    "Add or edit line items and optional discount/tax percentages.",
+    "Click Build printable PDF and save your document.",
+  ],
+  tips: [
+    "Click + Add line for extra rows and × to delete unwanted rows.",
+    "Everything generates directly into PDF with zero remote servers.",
+  ],
+  goodToKnow: "No invoice or customer details leave your computer.",
+};
+
+export function Component() {
+  return (
+    <BusinessToolView
+      toolId="quote"
+      title="Quote Generator"
+      description="Write a clear customer price quote with optional discount, tax, and valid-until date."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "quote",
   name: "Quote Generator",
   category: "business",
-  description: "Quote Generator is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["quote", "business", "quote generator"],
-  component: PlannedView,
+  description:
+    "Write a clear customer price quote with optional discount, tax, and valid-until date.",
+  status: "ready",
+  keywords: ["quote", "estimate", "proposal", "pricing"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

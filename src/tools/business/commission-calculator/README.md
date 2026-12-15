@@ -1,3 +1,4 @@
-Commission Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Commission Calculator
+
+Calculate sales commission payout and total pay including base salary.
+Inputs: Business metrics. Outputs: Live summary KPI cards and plain-text export.

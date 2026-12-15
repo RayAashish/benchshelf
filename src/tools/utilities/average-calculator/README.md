@@ -1,3 +1,4 @@
-Average Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Average Calculator
+
+Find mean, median, mode, min, max, sum, and range for any list of numbers.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

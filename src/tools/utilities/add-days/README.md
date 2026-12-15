@@ -1,3 +1,4 @@
-Add / Subtract Days (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Add / Subtract Days
+
+Add or subtract days, weeks, months, or years from any starting date.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

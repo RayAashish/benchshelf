@@ -1,3 +1,4 @@
-Line Break Formatter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Line Break Formatter
+
+Keep clean blank paragraph spacing intact when pasting captions into social apps.
+Inputs: Post draft or link text. Outputs: Formatted copy, split posts, or character limits.

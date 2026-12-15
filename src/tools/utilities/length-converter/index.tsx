@@ -1,18 +1,38 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { UtilitiesToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Length Converter"} />;
+const GUIDE = {
+  whatItDoes: "Convert meters, kilometers, miles, feet, yards, inches, and centimeters.",
+  steps: [
+    "Enter or adjust your numbers, dates, or units in step 1.",
+    "Review the computed breakdown cards immediately below.",
+    "Click Save result if you want a plain-text copy.",
+  ],
+  tips: [
+    "Update any value to compare options side by side.",
+    "Works smoothly offline with Wi-Fi turned off.",
+  ],
+  goodToKnow:
+    "Uses standard deterministic formulas on your computer; zero external rate feeds or telemetry.",
+};
+
+export function Component() {
+  return (
+    <UtilitiesToolView
+      toolId="length-converter"
+      title="Length Converter"
+      description="Convert meters, kilometers, miles, feet, yards, inches, and centimeters."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "length-converter",
   name: "Length Converter",
   category: "utilities",
-  description: "Length Converter is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["length-converter", "length", "converter", "utilities", "length converter"],
-  component: PlannedView,
+  description: "Convert meters, kilometers, miles, feet, yards, inches, and centimeters.",
+  status: "ready",
+  keywords: ["length converter", "meters", "miles", "feet", "inches"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

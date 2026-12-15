@@ -1,3 +1,4 @@
-Passphrase Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Passphrase Generator
+
+Generate memorable multi-word diceware passphrases with offline entropy estimates.
+Inputs: Strength and formatting options. Outputs: Generated secure tokens.

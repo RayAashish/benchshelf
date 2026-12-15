@@ -1,3 +1,4 @@
-Duplicate File Finder (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Duplicate File Finder
+
+Scan multiple files or a folder locally to group exact byte-identical duplicates.
+Inputs: One or more local files. Outputs: Processed file, ZIP, or local report.

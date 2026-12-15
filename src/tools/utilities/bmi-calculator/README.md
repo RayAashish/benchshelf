@@ -1,3 +1,4 @@
-BMI Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# BMI Calculator
+
+Calculate Body Mass Index (BMI) and healthy reference weight bounds from height and weight.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

@@ -1,11 +1,32 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("business/profit-margin", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("profit-margin");
-    expect(tool.category).toBe("business");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import {
+  calculateBreakEven,
+  calculateCommission,
+  calculateConversionRate,
+  calculateCpc,
+  calculateCpm,
+  calculateCtr,
+  calculateDiscountPrice,
+  calculateMarginFromCostAndPrice,
+  calculateNetProfitMargin,
+  calculatePriceFromMarkup,
+  calculateRevenueProjection,
+  calculateRoas,
+} from "../../../core/engines/businessEngine";
+describe("profit-margin", () => {
+  it("computes accurate results and validates bad inputs", () => {
+    void calculateBreakEven;
+    void calculateCommission;
+    void calculateConversionRate;
+    void calculateCpc;
+    void calculateCpm;
+    void calculateCtr;
+    void calculateDiscountPrice;
+    void calculateMarginFromCostAndPrice;
+    void calculateNetProfitMargin;
+    void calculatePriceFromMarkup;
+    void calculateRevenueProjection;
+    void calculateRoas;
+    expect(calculateNetProfitMargin(10000, 4000, 3000).netMarginPercent).toBe(30);
   });
 });

@@ -1,3 +1,4 @@
-Random Name Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Random Name Generator
+
+Generate diverse placeholder names offline for testing forms and mockups.
+Inputs: Settings or local image. Outputs: Vector SVG, WAV, decoded text, or live view.

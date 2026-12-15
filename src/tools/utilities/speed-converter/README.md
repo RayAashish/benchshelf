@@ -1,3 +1,4 @@
-Speed Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Speed Converter
+
+Convert km/h, mph, m/s, and knots cleanly.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

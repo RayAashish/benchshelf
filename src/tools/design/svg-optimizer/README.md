@@ -1,3 +1,4 @@
-SVG Optimizer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# SVG Optimizer
+
+Strip comments, editor metadata, and redundant whitespace to shrink SVG files offline.
+Inputs: Settings or files. Outputs: CSS, preview, or vector/image export.

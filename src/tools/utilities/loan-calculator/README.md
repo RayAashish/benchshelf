@@ -1,3 +1,4 @@
-Loan Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Loan Calculator
+
+Calculate monthly loan payments, total interest, and total repayment.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

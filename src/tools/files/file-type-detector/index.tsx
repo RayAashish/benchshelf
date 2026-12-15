@@ -1,18 +1,39 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { FilesToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"File Type Detector"} />;
+const GUIDE = {
+  whatItDoes: "Inspect binary magic numbers to verify what a file actually is.",
+  steps: [
+    "Choose any mystery or renamed file.",
+    "Click Analyze to compare its binary header against its extension.",
+    "View detected MIME type and match warning.",
+  ],
+  tips: [
+    "Useful when a file arrives with a missing or wrong extension.",
+    "Handles images, PDFs, archives, media containers, fonts, and plain text.",
+  ],
+  goodToKnow: "Signature inspection runs locally on header bytes.",
+};
+
+export function Component() {
+  return (
+    <FilesToolView
+      toolId="file-type-detector"
+      title="File Type Detector"
+      description="Identify the true format of a file from its binary signature even if renamed."
+      accepts={[]}
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "file-type-detector",
   name: "File Type Detector",
   category: "files",
-  description: "File Type Detector is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["file-type-detector", "file", "type", "detector", "files", "file type detector"],
-  component: PlannedView,
-};
+  description: "Identify the true format of a file from its binary signature even if renamed.",
+  status: "ready",
 
-export default tool;
+  keywords: ["file type", "magic bytes", "mime", "signature", "spoofed extension"],
+  guide: GUIDE,
+  component: Component,
+};

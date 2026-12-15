@@ -1,3 +1,4 @@
-Relative Time (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Relative Time
+
+Describe how far apart two timestamps are in plain words such as 'in 17 days'.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

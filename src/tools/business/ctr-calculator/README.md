@@ -1,3 +1,4 @@
-CTR Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CTR Calculator
+
+Calculate Click-Through Rate (CTR) percentage from clicks and impressions.
+Inputs: Business metrics. Outputs: Live summary KPI cards and plain-text export.

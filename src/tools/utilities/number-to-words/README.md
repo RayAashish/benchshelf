@@ -1,3 +1,4 @@
-Number to Words (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Number to Words
+
+Spell whole integers clearly in plain English words.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

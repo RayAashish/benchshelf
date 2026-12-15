@@ -444,4 +444,42 @@ test.describe("Benchshelf Round 2 UX, privacy, pinning, Command Palette, and Sec
 
     expect(blocked).toEqual([]);
   });
+
+  test("Wave E design, files, career, business, social, and utilities flows work offline with zero axe violations", async ({
+    page,
+  }) => {
+    await page.addInitScript(() => {
+      window.localStorage.setItem("benchshelf.store.welcomeCompleted", "true");
+    });
+    const blocked = await installOfflineGuard(page);
+
+    // Contrast checker
+    await page.goto("/#/tool/contrast-checker");
+    await expect(page.getByText(/Contrast Ratio:/i)).toBeVisible();
+    const designAxe = await new AxeBuilder({ page }).analyze();
+    expect(designAxe.violations).toEqual([]);
+
+    // Business break-even calculator
+    await page.goto("/#/tool/break-even-calculator");
+    await expect(page.getByRole("status")).toContainText("Break-even at 80 units");
+
+    // Career keyword matcher
+    await page.goto("/#/tool/keyword-match");
+    await page.getByRole("button", { name: "Try an example" }).click();
+    await page.getByRole("button", { name: "Compare keywords" }).click();
+    await expect(page.getByRole("status")).toContainText("keyword overlap");
+
+    // Wi-Fi QR generator offline
+    await page.goto("/#/tool/wifi-qr");
+    await page.getByRole("button", { name: "Generate QR code" }).click();
+    await expect(page.getByRole("status")).toContainText("QR code ready");
+
+    // World clock offline + Axe audit
+    await page.goto("/#/tool/world-clock");
+    await expect(page.getByText(/Tokyo/i)).toBeVisible();
+    const utilAxe = await new AxeBuilder({ page }).analyze();
+    expect(utilAxe.violations).toEqual([]);
+
+    expect(blocked).toEqual([]);
+  });
 });

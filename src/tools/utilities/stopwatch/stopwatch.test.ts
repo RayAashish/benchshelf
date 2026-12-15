@@ -1,11 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/stopwatch", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("stopwatch");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { formatSecondsToDuration } from "../../../core/engines/dateTimeEngine";
+describe("stopwatch", () => {
+  it("runs local engine logic cleanly", async () => {
+    expect(formatSecondsToDuration(65)).toBe("00:01:05");
   });
 });

@@ -1,18 +1,37 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { BusinessToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Proforma Invoice"} />;
+const GUIDE = {
+  whatItDoes: "Generate a structured proforma invoice locally and save a clean PDF.",
+  steps: [
+    "Fill in document number, dates, and sender/recipient names.",
+    "Add or edit line items and optional discount/tax percentages.",
+    "Click Build printable PDF and save your document.",
+  ],
+  tips: [
+    "Click + Add line for extra rows and × to delete unwanted rows.",
+    "Everything generates directly into PDF with zero remote servers.",
+  ],
+  goodToKnow: "No invoice or customer details leave your computer.",
+};
+
+export function Component() {
+  return (
+    <BusinessToolView
+      toolId="proforma-invoice"
+      title="Proforma Invoice"
+      description="Prepare a proforma invoice quote with validity date and totals as PDF."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "proforma-invoice",
   name: "Proforma Invoice",
   category: "business",
-  description: "Proforma Invoice is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["proforma-invoice", "proforma", "invoice", "business", "proforma invoice"],
-  component: PlannedView,
+  description: "Prepare a proforma invoice quote with validity date and totals as PDF.",
+  status: "ready",
+  keywords: ["proforma", "proforma invoice", "customs", "quote"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

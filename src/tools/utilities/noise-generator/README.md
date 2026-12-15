@@ -1,3 +1,4 @@
-White / Pink / Brown Noise (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# White / Pink / Brown Noise
+
+Generate smooth white, pink, or brown background noise as local WAV audio.
+Inputs: Settings or local image. Outputs: Vector SVG, WAV, decoded text, or live view.

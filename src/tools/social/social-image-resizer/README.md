@@ -1,3 +1,4 @@
-Social Image Resizer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Social Image Resizer
+
+Export one photo into all major Instagram, LinkedIn, and YouTube sizes inside one ZIP.
+Inputs: Local photo. Outputs: Exact-pixel PNG/JPG ZIP pack.

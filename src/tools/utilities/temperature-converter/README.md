@@ -1,3 +1,4 @@
-Temperature Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Temperature Converter
+
+Convert Celsius, Fahrenheit, and Kelvin instantaneously.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

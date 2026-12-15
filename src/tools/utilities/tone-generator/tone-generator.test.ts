@@ -1,11 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/tone-generator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("tone-generator");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { generateToneWav } from "../../../core/engines/utilitiesInteractiveEngine";
+describe("tone-generator", () => {
+  it("runs local engine logic cleanly", async () => {
+    const res = generateToneWav(440, "sine", 1, 22050);
+    expect(String.fromCharCode(...res.wavBytes.subarray(0, 4))).toBe("RIFF");
   });
 });

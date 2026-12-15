@@ -1,11 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/dice-roller", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("dice-roller");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { rollDice } from "../../../core/engines/utilitiesInteractiveEngine";
+describe("dice-roller", () => {
+  it("runs local engine logic cleanly", async () => {
+    const r = rollDice(6, 10);
+    expect(r.rolls.length).toBe(10);
+    expect(r.rolls.every((x) => x >= 1 && x <= 6)).toBe(true);
   });
 });

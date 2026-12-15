@@ -1,24 +1,40 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { UtilitiesToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Inflation Calculator"} />;
+const GUIDE = {
+  whatItDoes:
+    "Estimate future equivalent costs and purchasing power using your chosen inflation rate.",
+  steps: [
+    "Enter or adjust your numbers, dates, or units in step 1.",
+    "Review the computed breakdown cards immediately below.",
+    "Click Save result if you want a plain-text copy.",
+  ],
+  tips: [
+    "Update any value to compare options side by side.",
+    "Works smoothly offline with Wi-Fi turned off.",
+  ],
+  goodToKnow:
+    "Uses standard deterministic formulas on your computer; zero external rate feeds or telemetry.",
+};
+
+export function Component() {
+  return (
+    <UtilitiesToolView
+      toolId="inflation-calculator"
+      title="Inflation Calculator"
+      description="Estimate future equivalent costs and purchasing power using your chosen inflation rate."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "inflation-calculator",
   name: "Inflation Calculator",
   category: "utilities",
-  description: "Inflation Calculator is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: [
-    "inflation-calculator",
-    "inflation",
-    "calculator",
-    "utilities",
-    "inflation calculator",
-  ],
-  component: PlannedView,
+  description:
+    "Estimate future equivalent costs and purchasing power using your chosen inflation rate.",
+  status: "ready",
+  keywords: ["inflation", "purchasing power", "future value"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

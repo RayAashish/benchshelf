@@ -864,4 +864,86 @@ export const SEARCH_SYNONYMS: SynonymEntry[] = [
     terms: ["ssh", "key", "generator"],
     preferredIds: ["ssh-key-generator", "key-pair-generator"],
   },
+
+  // Wave E additions: design, files, security, utilities, business, social, career
+  {
+    phrase: "check text contrast wcag",
+    terms: ["contrast", "checker", "wcag", "accessibility"],
+    preferredIds: ["contrast-checker"],
+  },
+  {
+    phrase: "frosted glass backdrop filter",
+    terms: ["glassmorphism", "blur", "css"],
+    preferredIds: ["glassmorphism-generator"],
+  },
+  {
+    phrase: "optimize shrink svg",
+    terms: ["svg", "optimizer", "minify"],
+    preferredIds: ["svg-optimizer"],
+  },
+  {
+    phrase: "lock file with password",
+    terms: ["encrypt", "file", "aes", "password"],
+    preferredIds: ["encrypt-file"],
+  },
+  {
+    phrase: "unlock encrypted file",
+    terms: ["decrypt", "file", "unlock"],
+    preferredIds: ["decrypt-file"],
+  },
+  {
+    phrase: "rename many files",
+    terms: ["batch", "rename", "bulk", "files"],
+    preferredIds: ["batch-rename"],
+  },
+  {
+    phrase: "find duplicate files",
+    terms: ["duplicate", "files", "deduplicate"],
+    preferredIds: ["duplicate-files"],
+  },
+  {
+    phrase: "create wifi qr code",
+    terms: ["wifi", "qr", "password"],
+    preferredIds: ["wifi-qr"],
+  },
+  {
+    phrase: "scan decode qr image",
+    terms: ["qr", "scanner", "decode"],
+    preferredIds: ["qr-scanner"],
+  },
+  {
+    phrase: "dice roller coin flip",
+    terms: ["dice", "roller", "coin"],
+    preferredIds: ["dice-roller"],
+  },
+  {
+    phrase: "world city clocks",
+    terms: ["world", "clock", "timezone"],
+    preferredIds: ["world-clock", "timezone-converter"],
+  },
+  {
+    phrase: "price quote estimate pdf",
+    terms: ["quote", "estimate", "pdf"],
+    preferredIds: ["quote", "proforma-invoice"],
+  },
+  {
+    phrase: "split long x thread",
+    terms: ["thread", "splitter", "twitter"],
+    preferredIds: ["thread-splitter"],
+  },
+  {
+    phrase: "instagram portrait size",
+    terms: ["instagram", "post", "image", "resize"],
+    preferredIds: ["instagram-post-image", "social-image-resizer"],
+  },
+  {
+    phrase: "write cover letter pdf",
+    terms: ["cover", "letter", "pdf", "job"],
+    preferredIds: ["cover-letter"],
+  },
+  {
+    phrase: "ats resume keyword check",
+    terms: ["keyword", "match", "resume"],
+    preferredIds: ["keyword-match"],
+  },
 ];

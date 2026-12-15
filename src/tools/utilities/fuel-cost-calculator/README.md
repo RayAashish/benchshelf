@@ -1,3 +1,4 @@
-Fuel Cost Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Fuel Cost Calculator
+
+Estimate trip fuel needed and cost from distance, consumption, and local fuel price.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

@@ -1,11 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/noise-generator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("noise-generator");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { generateNoiseWav } from "../../../core/engines/utilitiesInteractiveEngine";
+describe("noise-generator", () => {
+  it("runs local engine logic cleanly", async () => {
+    const res = generateNoiseWav("pink", 1, 22050);
+    expect(String.fromCharCode(...res.wavBytes.subarray(0, 4))).toBe("RIFF");
   });
 });

@@ -1,3 +1,4 @@
-Text Shadow Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Text Shadow Generator
+
+Preview CSS text shadows live with offset, blur, opacity, and color controls.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

@@ -1,3 +1,4 @@
-GCD & LCM Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# GCD & LCM Calculator
+
+Find the Greatest Common Divisor (GCD) and Least Common Multiple (LCM) of multiple numbers.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

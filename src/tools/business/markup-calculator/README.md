@@ -1,3 +1,4 @@
-Markup Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Markup Calculator
+
+Set a target markup percentage over cost to find selling price and margin.
+Inputs: Business metrics. Outputs: Live summary KPI cards and plain-text export.

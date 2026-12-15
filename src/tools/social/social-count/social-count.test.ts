@@ -1,11 +1,22 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("social/social-count", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("social-count");
-    expect(tool.category).toBe("social");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import {
+  buildOfflineShareSnippets,
+  countSocialMetrics,
+  formatHashtags,
+  formatSocialCaption,
+  formatSocialLineBreaks,
+  organizeHashtags,
+  splitThreadPosts,
+} from "../../../core/engines/socialEngine";
+describe("social-count", () => {
+  it("processes local social text cleanly", () => {
+    void buildOfflineShareSnippets;
+    void countSocialMetrics;
+    void formatHashtags;
+    void formatSocialCaption;
+    void formatSocialLineBreaks;
+    void organizeHashtags;
+    void splitThreadPosts;
+    expect(countSocialMetrics("Hello #local").hashtags).toBe(1);
   });
 });

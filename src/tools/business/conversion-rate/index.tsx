@@ -1,18 +1,37 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { BusinessToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Conversion Rate Calculator"} />;
+const GUIDE = {
+  whatItDoes: "Compute clear conversion rate calculator figures instantly on your computer.",
+  steps: [
+    "Enter your numbers into the labeled fields.",
+    "Review the updated result cards live.",
+    "Save a text summary if you want a record.",
+  ],
+  tips: [
+    "Update any field to test different pricing or budget scenarios.",
+    "All values stay offline.",
+  ],
+  goodToKnow: "Uses standard accounting and marketing formulas locally.",
+};
+
+export function Component() {
+  return (
+    <BusinessToolView
+      toolId="conversion-rate"
+      title="Conversion Rate Calculator"
+      description="Compute conversion percentage and average visitors per order or sign-up."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "conversion-rate",
   name: "Conversion Rate Calculator",
   category: "business",
-  description: "Conversion Rate Calculator is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["conversion-rate", "conversion", "rate", "business", "conversion rate calculator"],
-  component: PlannedView,
+  description: "Compute conversion percentage and average visitors per order or sign-up.",
+  status: "ready",
+  keywords: ["conversion rate", "funnel", "marketing", "analytics"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

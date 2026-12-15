@@ -1,3 +1,4 @@
-Purchase Order Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Purchase Order Generator
+
+Build a numbered purchase order for vendors and save a printable PDF.
+Inputs: Document metadata and line items. Outputs: Plain-text copy and Letter PDF.

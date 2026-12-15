@@ -1,18 +1,35 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { UtilitiesInteractiveView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"UPC-A Barcode"} />;
+const GUIDE = {
+  whatItDoes: "Generate valid 12-digit UPC-A product barcodes with automatic check digits.",
+  steps: [
+    "Enter or adjust your inputs in step 1.",
+    "Review the live preview or run the action.",
+    "Copy or save your result locally.",
+  ],
+  tips: ["Everything works with Wi-Fi turned off.", "Original files remain untouched."],
+  goodToKnow: "All generation, decoding, timers, and randomness execute strictly on your computer.",
+};
+
+export function Component() {
+  return (
+    <UtilitiesInteractiveView
+      toolId="upc-barcode"
+      title="UPC-A Barcode"
+      description="Generate valid 12-digit UPC-A product barcodes with automatic check digits."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "upc-barcode",
   name: "UPC-A Barcode",
   category: "utilities",
-  description: "UPC-A Barcode is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["upc-barcode", "upc", "barcode", "utilities", "upc-a barcode"],
-  component: PlannedView,
-};
+  description: "Generate valid 12-digit UPC-A product barcodes with automatic check digits.",
+  status: "ready",
 
-export default tool;
+  keywords: ["upc", "upc-a", "retail barcode", "sku"],
+  guide: GUIDE,
+  component: Component,
+};

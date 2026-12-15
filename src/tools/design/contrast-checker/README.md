@@ -1,3 +1,4 @@
-Contrast Checker (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Contrast Checker
+
+Check text and background color contrast against WCAG AA and AAA readability rules.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

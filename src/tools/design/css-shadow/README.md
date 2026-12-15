@@ -1,3 +1,4 @@
-CSS Shadow (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSS Shadow
+
+Design soft, crisp box shadows with offset, blur, spread, and inset controls.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

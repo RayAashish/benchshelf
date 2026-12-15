@@ -1,11 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/random-picker", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("random-picker");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { pickRandomItems } from "../../../core/engines/utilitiesInteractiveEngine";
+describe("random-picker", () => {
+  it("runs local engine logic cleanly", async () => {
+    const picks = pickRandomItems("Apple, Banana, Pear", 2);
+    expect(new Set(picks).size).toBe(2);
   });
 });

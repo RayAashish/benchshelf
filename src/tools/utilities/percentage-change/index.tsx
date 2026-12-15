@@ -1,18 +1,38 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { UtilitiesToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Percentage Change"} />;
+const GUIDE = {
+  whatItDoes: "Find percentage increase or decrease between an original and new value.",
+  steps: [
+    "Enter or adjust your numbers, dates, or units in step 1.",
+    "Review the computed breakdown cards immediately below.",
+    "Click Save result if you want a plain-text copy.",
+  ],
+  tips: [
+    "Update any value to compare options side by side.",
+    "Works smoothly offline with Wi-Fi turned off.",
+  ],
+  goodToKnow:
+    "Uses standard deterministic formulas on your computer; zero external rate feeds or telemetry.",
+};
+
+export function Component() {
+  return (
+    <UtilitiesToolView
+      toolId="percentage-change"
+      title="Percentage Change"
+      description="Find percentage increase or decrease between an original and new value."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "percentage-change",
   name: "Percentage Change",
   category: "utilities",
-  description: "Percentage Change is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["percentage-change", "percentage", "change", "utilities", "percentage change"],
-  component: PlannedView,
+  description: "Find percentage increase or decrease between an original and new value.",
+  status: "ready",
+  keywords: ["percentage change", "growth percent", "difference"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

@@ -1,11 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("utilities/ean-barcode", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("ean-barcode");
-    expect(tool.category).toBe("utilities");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { encodeEan13Svg } from "../../../core/engines/barcodeQrEngine";
+describe("ean-barcode", () => {
+  it("runs local engine logic cleanly", async () => {
+    const res = encodeEan13Svg("590123412345");
+    expect(res.code).toBe("5901234123457");
+    expect(res.svg).toContain("<rect");
   });
 });

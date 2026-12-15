@@ -1,3 +1,4 @@
-Instagram Post Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Instagram Post Image
+
+Resize photos cleanly to Instagram square (1080×1080), portrait (4:5), or landscape sizes.
+Inputs: Local photo. Outputs: Exact-pixel PNG/JPG.

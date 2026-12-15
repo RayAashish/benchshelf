@@ -1,3 +1,4 @@
-Youtube Thumbnail Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Youtube Thumbnail Image
+
+Resize and format crisp 1280×720 HD YouTube video thumbnails offline.
+Inputs: Local photo. Outputs: Exact-pixel PNG/JPG.

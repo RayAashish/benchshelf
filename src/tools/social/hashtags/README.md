@@ -1,3 +1,4 @@
-Hashtag Organizer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Hashtag Organizer
+
+Deduplicate and group hashtag lists into short, medium, and descriptive sets.
+Inputs: Post draft or link text. Outputs: Formatted copy, split posts, or character limits.

@@ -1,3 +1,4 @@
-Inflation Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Inflation Calculator
+
+Estimate future equivalent costs and purchasing power using your chosen inflation rate.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

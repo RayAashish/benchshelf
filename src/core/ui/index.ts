@@ -2,6 +2,7 @@ export { AudioSynthView } from "./AudioSynthView";
 export { BatchImageView } from "./BatchImageView";
 export { BeforeAfterPreview } from "./BeforeAfterPreview";
 export { BrandLogo } from "./BrandLogo";
+export { BusinessToolView, type BusinessToolKind } from "./BusinessToolView";
 export { CommandPalette, HighlightedText } from "./CommandPalette";
 export { DropZone } from "./DropZone";
 export { FileCard } from "./FileCard";
@@ -38,9 +39,13 @@ export { PdfTransformView } from "./PdfTransformView";
 export { PinButton } from "./PinButton";
 export { PlannedToolPlaceholder } from "./PlannedToolPlaceholder";
 export { PrimaryButton } from "./PrimaryButton";
+export { CoverLetterView, KeywordMatchView } from "./CareerToolView";
+export { DesignWorkbenchView, type DesignToolKind } from "./DesignWorkbenchView";
+export { FilesToolView, type FilesToolKind } from "./FilesToolView";
 export { ReferenceToolView, type ReferenceRow } from "./ReferenceToolView";
 export { ResultBar } from "./ResultBar";
 export { SegmentedChoice, type SegmentedOption } from "./SegmentedChoice";
+export { SocialToolView, type SocialToolKind } from "./SocialToolView";
 export { StepLabel } from "./StepLabel";
 export { TextFileInputField } from "./TextFileInputField";
 export {
@@ -50,3 +55,8 @@ export {
 } from "./TextTransformView";
 export { ToolLayout, ActiveToolProvider, useActiveTool } from "./ToolLayout";
 export { TopBar } from "./TopBar";
+export {
+  UtilitiesInteractiveView,
+  type UtilitiesInteractiveKind,
+} from "./UtilitiesInteractiveView";
+export { UtilitiesToolView } from "./UtilitiesToolView";

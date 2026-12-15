@@ -1,3 +1,4 @@
-CSS Button Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSS Button Generator
+
+Style a clean button with live padding, color, and hover states in ready HTML and CSS.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

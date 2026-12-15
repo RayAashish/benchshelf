@@ -1,3 +1,4 @@
-Caption Formatter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Caption Formatter
+
+Clean trailing spaces and preserve clean paragraph breaks in social captions.
+Inputs: Post draft or link text. Outputs: Formatted copy, split posts, or character limits.

@@ -1,3 +1,4 @@
-Freelance Rate Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Freelance Rate Calculator
+
+Calculate sustainable freelance hourly and day rates accounting for overhead and taxes.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

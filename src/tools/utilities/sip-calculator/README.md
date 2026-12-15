@@ -1,3 +1,4 @@
-SIP Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# SIP Calculator
+
+Estimate systematic monthly investment plan returns offline.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

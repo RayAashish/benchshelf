@@ -1,24 +1,39 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { DesignWorkbenchView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Glassmorphism Generator"} />;
+const GUIDE = {
+  whatItDoes: "Generate modern frosted-glass panels with adjustable blur and border tint.",
+  steps: [
+    "Adjust background blur and tint opacity.",
+    "Fine-tune the top-edge translucent highlight border.",
+    "Copy the multi-line CSS block.",
+  ],
+  tips: [
+    "Place frosted panels over colorful gradients or photos so blur stays visible.",
+    "Include -webkit-backdrop-filter for Safari compatibility.",
+  ],
+  goodToKnow: "Pure CSS output computed locally.",
+};
+
+export function Component() {
+  return (
+    <DesignWorkbenchView
+      toolId="glassmorphism-generator"
+      title="Glassmorphism Generator"
+      description="Create frosted-glass CSS cards using backdrop-filter blur and translucent borders."
+      accepts={undefined}
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "glassmorphism-generator",
   name: "Glassmorphism Generator",
   category: "design",
-  description: "Glassmorphism Generator is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: [
-    "glassmorphism-generator",
-    "glassmorphism",
-    "generator",
-    "design",
-    "glassmorphism generator",
-  ],
-  component: PlannedView,
-};
+  description: "Create frosted-glass CSS cards using backdrop-filter blur and translucent borders.",
+  status: "ready",
 
-export default tool;
+  keywords: ["glassmorphism", "frosted glass", "backdrop-filter", "blur", "css"],
+  guide: GUIDE,
+  component: Component,
+};

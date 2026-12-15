@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("design/palette-generator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("palette-generator");
-    expect(tool.category).toBe("design");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { generateColorPalette } from "../../../core/engines/designEngine";
+describe("palette-generator", () => {
+  it("creates 10-step Tailwind scale and CSS variables", () => {
+    const res = generateColorPalette("#2F5BEA", "tailwind-scale");
+    expect(res.swatches.length).toBe(10);
+    expect(res.cssVariables).toContain("--color-500:");
+  });
+  it("supports analogous, complementary, split, triadic, and monochromatic harmonies", () => {
+    for (const h of ["analogous", "complementary", "split", "triadic", "monochromatic"] as const) {
+      expect(generateColorPalette("#2F5BEA", h).swatches.length).toBe(5);
+    }
   });
 });

@@ -1,3 +1,4 @@
-CSS Blob Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSS Blob Generator
+
+Create organic SVG blobs and soft CSS shapes you can copy or save as SVG.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

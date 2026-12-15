@@ -1,18 +1,37 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { BusinessToolView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Discount Calculator"} />;
+const GUIDE = {
+  whatItDoes: "Compute clear discount calculator figures instantly on your computer.",
+  steps: [
+    "Enter your numbers into the labeled fields.",
+    "Review the updated result cards live.",
+    "Save a text summary if you want a record.",
+  ],
+  tips: [
+    "Update any field to test different pricing or budget scenarios.",
+    "All values stay offline.",
+  ],
+  goodToKnow: "Uses standard accounting and marketing formulas locally.",
+};
+
+export function Component() {
+  return (
+    <BusinessToolView
+      toolId="discount"
+      title="Discount Calculator"
+      description="Compute sale price, stacked discounts, savings, and optional sales tax."
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "discount",
   name: "Discount Calculator",
   category: "business",
-  description: "Discount Calculator is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["discount", "business", "discount calculator"],
-  component: PlannedView,
+  description: "Compute sale price, stacked discounts, savings, and optional sales tax.",
+  status: "ready",
+  keywords: ["discount", "sale price", "percent off", "savings"],
+  guide: GUIDE,
+  component: Component,
 };
-
-export default tool;

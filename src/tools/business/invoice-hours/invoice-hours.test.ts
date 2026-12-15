@@ -1,11 +1,41 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("business/invoice-hours", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("invoice-hours");
-    expect(tool.category).toBe("business");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import {
+  computeBusinessDocTotals,
+  formatBusinessDocText,
+  renderBusinessDocumentPdf,
+} from "../../../core/engines/businessEngine";
+describe("invoice-hours", () => {
+  it("computes subtotal/tax/total and generates valid PDF bytes", async () => {
+    const items = [{ description: "Item A", qtyOrHours: 2, unitPriceOrRate: 50 }];
+    const totals = computeBusinessDocTotals(items, 10, 8);
+    expect(totals.subtotal).toBe(100);
+    expect(totals.total).toBe(97.2);
+    const payload = {
+      kind: "invoice-hours" as const,
+      docNumber: "1001",
+      issueDate: "2026-03-15",
+      fromName: "Shop",
+      toName: "Client",
+      currencySymbol: "$",
+      items,
+      discountPercent: 10,
+      taxPercent: 8,
+    };
+    expect(formatBusinessDocText(payload)).toContain("#1001");
+    const pdf = await renderBusinessDocumentPdf(payload);
+    expect(String.fromCharCode(...pdf.subarray(0, 5))).toBe("%PDF-");
+  });
+  it("rejects empty line item lists cleanly", async () => {
+    await expect(
+      renderBusinessDocumentPdf({
+        kind: "invoice-hours" as const,
+        docNumber: "1",
+        issueDate: "2026-03-15",
+        fromName: "A",
+        toName: "B",
+        currencySymbol: "$",
+        items: [],
+      })
+    ).rejects.toThrow();
   });
 });

@@ -1,3 +1,4 @@
-Mortgage Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Mortgage Calculator
+
+Estimate monthly home loan principal & interest from price and down payment.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

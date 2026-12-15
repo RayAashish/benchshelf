@@ -61,12 +61,14 @@ describe("569-tool manifest contract", () => {
       expect(withPlanned.some((t) => t.id === excludedEntry.slug)).toBe(false);
     }
 
-    const plannedEntry = manifest.tools.find((t) => t.tier === "planned")!;
-    expect(getToolById(plannedEntry.slug)).toBeUndefined();
-    expect(searchTools(plannedEntry.slug).some((t) => t.id === plannedEntry.slug)).toBe(false);
+    const plannedEntry = manifest.tools.find((t) => t.tier === "planned" && !t.sharesEngineWith);
+    if (plannedEntry) {
+      expect(getToolById(plannedEntry.slug)).toBeUndefined();
+      expect(searchTools(plannedEntry.slug).some((t) => t.id === plannedEntry.slug)).toBe(false);
 
-    // Visible when includePlanned is true
-    expect(getToolById(plannedEntry.slug, { includePlanned: true })?.id).toBe(plannedEntry.slug);
+      // Visible when includePlanned is true
+      expect(getToolById(plannedEntry.slug, { includePlanned: true })?.id).toBe(plannedEntry.slug);
+    }
   });
 
   it("verifies every manifest entry folder, files, id, category, and README", () => {

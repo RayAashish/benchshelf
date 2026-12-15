@@ -1,25 +1,40 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { DesignWorkbenchView } from "../../../core/ui";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Neo-Brutalism Generator"} />;
+const GUIDE = {
+  whatItDoes: "Build crisp neo-brutalist card styles with solid hard-edge drop shadows.",
+  steps: [
+    "Pick border thickness, shadow offset, and corner radius.",
+    "Inspect the live preview card.",
+    "Copy or save the CSS block.",
+  ],
+  tips: [
+    "Solid unblurred shadows (0px blur) give neo-brutalism its signature punch.",
+    "Keep text contrast high against bold accent fills.",
+  ],
+  goodToKnow: "Runs locally with instant preview.",
+};
+
+export function Component() {
+  return (
+    <DesignWorkbenchView
+      toolId="neo-brutalism-generator"
+      title="Neo-Brutalism Generator"
+      description="Generate high-contrast neo-brutalist CSS cards with thick borders and hard shadows."
+      accepts={undefined}
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "neo-brutalism-generator",
   name: "Neo-Brutalism Generator",
   category: "design",
-  description: "Neo-Brutalism Generator is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: [
-    "neo-brutalism-generator",
-    "neo",
-    "brutalism",
-    "generator",
-    "design",
-    "neo-brutalism generator",
-  ],
-  component: PlannedView,
-};
+  description:
+    "Generate high-contrast neo-brutalist CSS cards with thick borders and hard shadows.",
+  status: "ready",
 
-export default tool;
+  keywords: ["neo brutalism", "brutalism", "hard shadow", "bold border", "css"],
+  guide: GUIDE,
+  component: Component,
+};

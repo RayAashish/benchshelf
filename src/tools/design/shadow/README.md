@@ -1,3 +1,4 @@
-Shadow Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Shadow Generator
+
+Build layered elevation shadows visually and copy clean CSS rules.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

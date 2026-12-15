@@ -1,3 +1,4 @@
-Discount Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Discount Calculator
+
+Compute sale price, stacked discounts, savings, and optional sales tax.
+Inputs: Business metrics. Outputs: Live summary KPI cards and plain-text export.

@@ -1,3 +1,4 @@
-Type Scale (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Type Scale
+
+Generate modular heading-to-body typography scales using classic typographic ratios.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

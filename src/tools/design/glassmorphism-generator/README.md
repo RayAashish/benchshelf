@@ -1,3 +1,4 @@
-Glassmorphism Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Glassmorphism Generator
+
+Create frosted-glass CSS cards using backdrop-filter blur and translucent borders.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

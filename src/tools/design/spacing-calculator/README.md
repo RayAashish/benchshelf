@@ -1,3 +1,4 @@
-Spacing Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Spacing Calculator
+
+Generate consistent 4px or 8px spatial scales as CSS custom properties.
+Inputs: Settings. Outputs: CSS, preview, or vector/image export.

@@ -1,3 +1,4 @@
-Share Link Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Share Link Generator
+
+Build offline share URLs and HTML links for email, LinkedIn, X, and Reddit.
+Inputs: Post draft or link text. Outputs: Formatted copy, split posts, or character limits.

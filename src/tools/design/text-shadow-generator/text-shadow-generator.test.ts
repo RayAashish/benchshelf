@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
-
-describe("design/text-shadow-generator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("text-shadow-generator");
-    expect(tool.category).toBe("design");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+import { buildTextShadowCss } from "../../../core/engines/designEngine";
+describe("text-shadow-generator", () => {
+  it("formats crisp CSS text-shadow values", () => {
+    const res = buildTextShadowCss({
+      offsetX: 0,
+      offsetY: 2,
+      blur: 8,
+      color: "#2F5BEA",
+      opacity: 0.35,
+    });
+    expect(res.css).toBe("text-shadow: 0px 2px 8px rgba(47, 91, 234, 0.35);");
   });
 });

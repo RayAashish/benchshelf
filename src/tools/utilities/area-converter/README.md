@@ -1,3 +1,4 @@
-Area Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Area Converter
+
+Convert square meters, square feet, acres, hectares, and square kilometers.
+Inputs: Numeric or date fields. Outputs: Instant local summary cards and plain-text export.

@@ -1,3 +1,4 @@
-Instagram Story Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Instagram Story Image
+
+Fit or fill photos for 1080×1920 Stories and Reels offline.
+Inputs: Local photo. Outputs: Exact-pixel PNG/JPG.

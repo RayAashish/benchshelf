@@ -1,3 +1,4 @@
-Scientific Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Scientific Calculator
+
+Evaluate trigonometry, roots, logarithms, and powers with a safe offline parser.
+Inputs: Settings or local image. Outputs: Vector SVG, WAV, decoded text, or live view.
