@@ -1,3 +1,4 @@
-TSV to CSV (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# TSV to CSV
+
+Convert tab-separated TSV spreadsheets back into standard comma-separated CSV.
+Runs strictly offline on your computer.

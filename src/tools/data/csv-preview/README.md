@@ -1,3 +1,4 @@
-CSV Preview (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Preview
+
+Inspect and format spreadsheet CSV/TSV exports into a clean readable grid.
+Runs strictly offline on your computer.

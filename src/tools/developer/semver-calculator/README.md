@@ -1,3 +1,4 @@
-SemVer Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# SemVer Calculator
+
+Check whether a package version matches caret (^) or tilde (~) SemVer ranges.
+Runs strictly offline on your computer.

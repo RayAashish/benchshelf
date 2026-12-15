@@ -1,3 +1,4 @@
-Query String Builder (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Query String Builder
+
+Turn simple key=value lines into a URL-encoded query string.
+Runs strictly offline on your computer.

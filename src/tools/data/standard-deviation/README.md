@@ -1,3 +1,4 @@
-Standard Deviation Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Standard Deviation Calculator
+
+Compute population and sample standard deviation, mean, median, and variance.
+Runs strictly offline on your computer.

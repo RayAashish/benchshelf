@@ -1,3 +1,4 @@
-SQL IN Clause Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# SQL IN Clause Generator
+
+Turn a newline or comma list of IDs or names into a SQL IN (...) clause.
+Runs strictly offline on your computer.

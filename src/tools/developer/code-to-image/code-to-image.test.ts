@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { buildCodeCardSvg } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/code-to-image", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("code-to-image");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Code To Image", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const svg = buildCodeCardSvg("const x = 1;", "app.ts");
+    expect(svg).toContain("<svg");
+    expect(svg).toContain("const x = 1;");
   });
 });

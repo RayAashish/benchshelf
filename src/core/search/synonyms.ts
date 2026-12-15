@@ -772,4 +772,96 @@ export const SEARCH_SYNONYMS: SynonymEntry[] = [
     terms: ["video", "frame", "screenshot"],
     preferredIds: ["video-frame", "video-frames"],
   },
+
+  // Wave D additions: data, developer, text
+  {
+    phrase: "analyze csv",
+    terms: ["csv", "analyzer", "profile"],
+    preferredIds: ["csv-analyzer"],
+  },
+  {
+    phrase: "json to ts",
+    terms: ["json", "typescript", "interface"],
+    preferredIds: ["json-to-typescript"],
+  },
+  {
+    phrase: "compare json",
+    terms: ["json", "diff", "compare"],
+    preferredIds: ["json-diff"],
+  },
+  {
+    phrase: "query json path",
+    terms: ["json", "path", "jq"],
+    preferredIds: ["json-path"],
+  },
+  {
+    phrase: "encrypt secret note",
+    terms: ["encrypt", "text", "aes", "password"],
+    preferredIds: ["encrypt-text"],
+  },
+  {
+    phrase: "decrypt note",
+    terms: ["decrypt", "text", "aes", "password"],
+    preferredIds: ["decrypt-text"],
+  },
+  {
+    phrase: "2fa authenticator",
+    terms: ["totp", "generator", "2fa", "code"],
+    preferredIds: ["totp-generator"],
+  },
+  {
+    phrase: "unix permissions",
+    terms: ["chmod", "calculator", "755"],
+    preferredIds: ["chmod-calculator"],
+  },
+  {
+    phrase: "cidr subnet",
+    terms: ["subnet", "calculator", "cidr", "ip"],
+    preferredIds: ["subnet-calculator", "cidr-splitter"],
+  },
+  {
+    phrase: "remove utm tracking",
+    terms: ["url", "cleaner", "utm"],
+    preferredIds: ["url-cleaner", "utm-cleaner"],
+  },
+  {
+    phrase: "curl to fetch",
+    terms: ["curl", "converter", "fetch"],
+    preferredIds: ["curl-converter", "fetch-generator"],
+  },
+  {
+    phrase: "pretty sql",
+    terms: ["sql", "formatter", "query"],
+    preferredIds: ["sql-formatter"],
+  },
+  {
+    phrase: "html to md",
+    terms: ["html", "markdown"],
+    preferredIds: ["html-to-markdown"],
+  },
+  {
+    phrase: "table of contents",
+    terms: ["markdown", "toc", "headings"],
+    preferredIds: ["markdown-toc"],
+  },
+  {
+    phrase: "grab emails from text",
+    terms: ["extract", "emails"],
+    preferredIds: ["extract-emails"],
+  },
+  {
+    phrase: "hide emails logs",
+    terms: ["redact", "text", "privacy"],
+    preferredIds: ["text-redactor"],
+  },
+  {
+    phrase: "stddev mean median",
+    terms: ["standard", "deviation", "statistics"],
+    preferredIds: ["standard-deviation", "statistics-calculator"],
+  },
+  {
+    phrase: "ssh keygen",
+    terms: ["ssh", "key", "generator"],
+    preferredIds: ["ssh-key-generator", "key-pair-generator"],
+  },
 ];

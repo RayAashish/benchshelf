@@ -1,3 +1,4 @@
-Bold Text Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Bold Text Generator
+
+Convert plain letters into bold Unicode characters you can paste anywhere.
+Runs strictly offline on your computer.

@@ -1,3 +1,4 @@
-8px Grid Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# 8px Grid Calculator
+
+Generate harmonious 8px UI spacing scales and responsive CSS column widths.
+Runs strictly offline on your computer.

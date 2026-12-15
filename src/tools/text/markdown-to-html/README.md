@@ -1,3 +1,4 @@
-Markdown to HTML (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Markdown to HTML
+
+Render Markdown documents into sanitized HTML markup locally.
+Runs strictly offline on your computer.

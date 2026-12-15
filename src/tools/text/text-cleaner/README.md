@@ -1,3 +1,4 @@
-Text Cleaner (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Text Cleaner
+
+Remove extra spaces, trim line edges, and drop blank rows in one clean pass.
+Runs strictly offline on your computer.

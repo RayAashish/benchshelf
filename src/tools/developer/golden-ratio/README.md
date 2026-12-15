@@ -1,3 +1,4 @@
-Golden Ratio Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Golden Ratio Calculator
+
+Compute golden-ratio (1.618) modular scale sizes from any base pixel or width.
+Runs strictly offline on your computer.

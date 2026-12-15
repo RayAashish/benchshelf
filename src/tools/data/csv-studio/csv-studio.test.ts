@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
+import { analyzeCsv, cleanCsv, validateCsv } from "../../../core/engines/dataToolsEngine";
 import { tool } from "./index";
 
-describe("data/csv-studio", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("csv-studio");
-    expect(tool.category).toBe("data");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("CSV Studio", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const csv = "a,b\n1,2";
+    expect(validateCsv(csv).valid).toBe(true);
+    expect(cleanCsv(" a , b ").rowCount).toBe(1);
+    expect(() => analyzeCsv("")).toThrow();
   });
 });

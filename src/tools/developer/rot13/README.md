@@ -1,3 +1,4 @@
-Rot13 (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Rot13
+
+Apply classic ROT13 or custom Caesar cipher letter shifts offline.
+Runs strictly offline on your computer.

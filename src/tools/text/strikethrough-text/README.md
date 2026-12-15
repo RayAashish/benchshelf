@@ -1,3 +1,4 @@
-Strikethrough Text (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Strikethrough Text
+
+Add a clean cross-out line through any plain text with combining Unicode strokes.
+Runs strictly offline on your computer.

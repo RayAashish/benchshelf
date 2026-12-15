@@ -1,3 +1,4 @@
-Markdown Toc (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Markdown Toc
+
+Generate a nested Markdown Table of Contents from all headings in a document.
+Runs strictly offline on your computer.

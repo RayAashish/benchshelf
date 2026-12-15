@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { styleUnicodeText } from "../../../core/engines/textToolsEngine";
 import { tool } from "./index";
 
-describe("text/cursive-text-generator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("cursive-text-generator");
-    expect(tool.category).toBe("text");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Cursive Text Generator", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(styleUnicodeText("Script", "cursive")).not.toBe("Script");
+    expect(() => styleUnicodeText("", "cursive")).toThrow();
+    expect(styleUnicodeText("a".repeat(1000), "cursive").length).toBeGreaterThan(1000);
   });
 });

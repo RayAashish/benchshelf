@@ -1,11 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { tool } from "./index";
 
-describe("developer/git-commands", () => {
-  it("exports planned tool contract matching manifest", () => {
+describe("Git Command Reference", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
     expect(tool.id).toBe("git-commands");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
   });
 });

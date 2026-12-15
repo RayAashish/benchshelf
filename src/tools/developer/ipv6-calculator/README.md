@@ -1,3 +1,4 @@
-IPv6 Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# IPv6 Calculator
+
+Expand compressed IPv6 :: addresses into all 8 16-bit hex groups cleanly.
+Runs strictly offline on your computer.

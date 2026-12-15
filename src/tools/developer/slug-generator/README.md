@@ -1,3 +1,4 @@
-Slug Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Slug Generator
+
+Turn any title or heading into a clean URL slug offline.
+Runs strictly offline on your computer.

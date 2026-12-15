@@ -1,3 +1,4 @@
-Binary Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Binary Converter
+
+Convert text to 8-bit binary bytes or convert numbers between binary and decimal.
+Runs strictly offline on your computer.

@@ -1,3 +1,4 @@
-Git Branch Name Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Git Branch Name Generator
+
+Turn any issue ID and feature title into a clean hyphenated git branch name.
+Runs strictly offline on your computer.

@@ -1,3 +1,4 @@
-px ⇄ rem / em Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# px ⇄ rem / em Converter
+
+Convert CSS pixel measurements into rem and em units for responsive typography.
+Runs strictly offline on your computer.

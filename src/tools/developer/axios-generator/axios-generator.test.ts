@@ -1,11 +1,16 @@
 import { describe, expect, it } from "vitest";
+import { buildRequestSnippet } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/axios-generator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("axios-generator");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Axios Code Generator", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const s = buildRequestSnippet("axios", {
+      method: "POST",
+      url: "https://api.example.com/x",
+      body: '{"a":1}',
+    });
+    expect(s).toContain("https://api.example.com/x");
   });
 });

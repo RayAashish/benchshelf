@@ -1,3 +1,4 @@
-Base32 Encoder (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Base32 Encoder
+
+Encode and decode RFC 4648 Base32 strings (used by 2FA secrets) locally.
+Runs strictly offline on your computer.

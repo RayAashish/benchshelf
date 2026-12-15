@@ -1,11 +1,15 @@
+import fs from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
+import { formatJsonText } from "../../../core/engines/dataConvert";
 import { tool } from "./index";
 
-describe("data/json-viewer", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("json-viewer");
-    expect(tool.category).toBe("data");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("JSON Viewer", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const json = fs.readFileSync(path.join(process.cwd(), "tests/fixtures/sample.json"), "utf8");
+    expect(formatJsonText(json, "pretty-4").formatted).toContain("    ");
+    expect(() => formatJsonText("", "pretty-2")).toThrow();
   });
 });

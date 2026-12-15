@@ -1,3 +1,4 @@
-Octal Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Octal Converter
+
+Convert decimal, binary, or hex numbers directly into base-8 octal and back.
+Runs strictly offline on your computer.

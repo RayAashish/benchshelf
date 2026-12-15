@@ -1,3 +1,4 @@
-Mock JSON Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Mock JSON Generator
+
+Generate structured mock JSON user/item arrays locally for frontend testing.
+Runs strictly offline on your computer.

@@ -1,3 +1,4 @@
-Regex Patterns (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Regex Patterns
+
+Browse and copy battle-tested regular expression patterns (email, UUID, ISO date, IPv4).
+Runs strictly offline on your computer.

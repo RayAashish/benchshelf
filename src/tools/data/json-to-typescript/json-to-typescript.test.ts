@@ -1,11 +1,17 @@
 import { describe, expect, it } from "vitest";
+import { jsonToTypeScript } from "../../../core/engines/dataToolsEngine";
 import { tool } from "./index";
 
-describe("data/json-to-typescript", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("json-to-typescript");
-    expect(tool.category).toBe("data");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("JSON to Typescript", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const ts = jsonToTypeScript('{"id":1,"meta":{"ok":true}}', "Config");
+    expect(ts).toContain("export interface Config");
+    expect(() => jsonToTypeScript("{bad")).toThrow();
+    const big = JSON.stringify(
+      Object.fromEntries(Array.from({ length: 200 }, (_, i) => [`f${i}`, "x"]))
+    );
+    expect(jsonToTypeScript(big, "Big")).toContain("f199: string;");
   });
 });

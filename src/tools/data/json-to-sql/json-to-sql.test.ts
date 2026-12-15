@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
+import { jsonToSql } from "../../../core/engines/dataToolsEngine";
 import { tool } from "./index";
 
-describe("data/json-to-sql", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("json-to-sql");
-    expect(tool.category).toBe("data");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("JSON to SQL", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(jsonToSql('[{"id":1,"name":"Ada"}]', "devs")).toContain("INSERT INTO devs");
+    expect(() => jsonToSql("[]")).toThrow();
+    const big = JSON.stringify(Array.from({ length: 200 }, (_, i) => ({ id: i, n: `u${i}` })));
+    expect(jsonToSql(big, "rows").split("INSERT INTO").length).toBe(201);
   });
 });

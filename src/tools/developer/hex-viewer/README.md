@@ -1,3 +1,4 @@
-Hex Viewer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Hex Viewer
+
+Inspect any text or file bytes as a classic offset / hex / ASCII dump.
+Runs strictly offline on your computer.

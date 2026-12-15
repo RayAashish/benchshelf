@@ -1,3 +1,4 @@
-CSV Studio (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Studio
+
+Clean, analyze, and validate CSV spreadsheets in one offline workspace.
+Runs strictly offline on your computer.

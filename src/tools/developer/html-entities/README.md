@@ -1,3 +1,4 @@
-HTML Entity Encoder (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# HTML Entity Encoder
+
+Encode reserved HTML characters (&, <, >, quotes) or decode entities back to plain text.
+Runs strictly offline on your computer.

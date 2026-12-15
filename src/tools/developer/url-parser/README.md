@@ -1,3 +1,4 @@
-URL Parser (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# URL Parser
+
+Break any URL into protocol, host, port, pathname, hash, and query fields.
+Runs strictly offline on your computer.

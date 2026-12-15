@@ -1,3 +1,4 @@
-GitHub URL Parser (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# GitHub URL Parser
+
+Extract owner, repository name, branch/tag ref, path, and SSH remote from a GitHub link.
+Runs strictly offline on your computer.

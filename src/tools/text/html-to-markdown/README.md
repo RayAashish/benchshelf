@@ -1,3 +1,4 @@
-HTML to Markdown (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# HTML to Markdown
+
+Convert HTML headings, links, lists, and emphasis cleanly into Markdown text.
+Runs strictly offline on your computer.

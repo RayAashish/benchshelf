@@ -1,3 +1,4 @@
-ASCII Table (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# ASCII Table
+
+Browse decimal, hex, binary, and printable symbols of the ASCII standard offline.
+Runs strictly offline on your computer.

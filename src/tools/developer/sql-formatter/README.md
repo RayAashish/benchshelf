@@ -1,3 +1,4 @@
-SQL Formatter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# SQL Formatter
+
+Break dense single-line SQL queries onto clean readable SELECT/FROM/WHERE clauses.
+Runs strictly offline on your computer.

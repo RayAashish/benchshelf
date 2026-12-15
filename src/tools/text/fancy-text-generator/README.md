@@ -1,3 +1,4 @@
-Fancy Text Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Fancy Text Generator
+
+Transform plain phrases into bold, italic, cursive, bubble, or small-caps styles.
+Runs strictly offline on your computer.

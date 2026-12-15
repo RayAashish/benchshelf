@@ -1,3 +1,4 @@
-CSS Playground (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSS Playground
+
+Test CSS styling rules interactively on a live element without leaving the app.
+Runs strictly offline on your computer.

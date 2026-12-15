@@ -1,18 +1,38 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { TextTransformView } from "../../../core/ui";
+import { convertCase } from "../../../core/engines/caseConvert";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Kebab Case"} />;
+function ToolView() {
+  return (
+    <TextTransformView
+      toolId={tool.id}
+      title={tool.name}
+      description={tool.description}
+      actionLabel="Convert case"
+      inputLabel="TEXT OR IDENTIFIER"
+      exampleInput="helloWorldExample"
+      run={({ input }) => ({
+        output: convertCase(input, "kebab"),
+        summary: "Converted case cleanly",
+      })}
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "kebab-case",
   name: "Kebab Case",
   category: "developer",
-  description: "Kebab Case is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["kebab-case", "kebab", "case", "developer", "kebab case"],
-  component: PlannedView,
+  description: "Turn titles or identifiers into URL-safe lowercase kebab-case.",
+  status: "ready",
+  tier: "v2",
+  accepts: [],
+  keywords: ["kebab case", "case converter", "identifier format"],
+  guide: {
+    whatItDoes: "Turn titles or identifiers into URL-safe lowercase kebab-case.",
+    steps: ["Paste words, variables, or multiple lines.", "Click Convert to kebab case."],
+    tips: ["Click Try an example to test formatting instantly."],
+    goodToKnow: "Runs directly in memory with zero network access.",
+  },
+  component: ToolView,
 };
-
-export default tool;

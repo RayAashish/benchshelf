@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
+import { convertExtraIdentifierCase } from "../../../core/engines/devCodecsEngine";
 import { tool } from "./index";
 
-describe("developer/git-branch-name", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("git-branch-name");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Git Branch Name Generator", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(convertExtraIdentifierCase("Fix bug #42!", "slug")).toBe("fix-bug-42");
+    expect(() => convertExtraIdentifierCase("", "slug")).toThrow();
   });
 });

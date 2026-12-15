@@ -1,3 +1,4 @@
-Text Redactor (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Text Redactor
+
+Mask email addresses, phone numbers, and IP addresses in text before sharing.
+Runs strictly offline on your computer.

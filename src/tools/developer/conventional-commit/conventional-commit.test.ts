@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
+import { convertExtraIdentifierCase } from "../../../core/engines/devCodecsEngine";
 import { tool } from "./index";
 
-describe("developer/conventional-commit", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("conventional-commit");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Conventional Commit Builder", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(convertExtraIdentifierCase("media tools", "slug")).toBe("media-tools");
+    expect(() => convertExtraIdentifierCase("", "slug")).toThrow();
   });
 });

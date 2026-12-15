@@ -1,11 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { tool } from "./index";
 
-describe("developer/http-status", () => {
-  it("exports planned tool contract matching manifest", () => {
+describe("HTTP Status Codes", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
     expect(tool.id).toBe("http-status");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
   });
 });

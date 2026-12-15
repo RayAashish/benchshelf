@@ -1,3 +1,4 @@
-CSV To SQL (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV To SQL
+
+Generate clean CREATE TABLE and INSERT INTO SQL statements from CSV data.
+Runs strictly offline on your computer.

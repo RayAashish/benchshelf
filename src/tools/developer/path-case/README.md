@@ -1,3 +1,4 @@
-Path Case (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Path Case
+
+Convert words or identifiers into slash/separated/file/paths.
+Runs strictly offline on your computer.

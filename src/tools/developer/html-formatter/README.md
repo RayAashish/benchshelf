@@ -1,3 +1,4 @@
-HTML Formatter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# HTML Formatter
+
+Indent messy or minified HTML markup cleanly into readable nested lines.
+Runs strictly offline on your computer.

@@ -1,3 +1,4 @@
-Markdown Editor (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Markdown Editor
+
+Write or edit Markdown side-by-side with sanitized live preview and export.
+Runs strictly offline on your computer.

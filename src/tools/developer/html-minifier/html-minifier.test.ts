@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
+import { minifyHtmlText } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/html-minifier", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("html-minifier");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("HTML Minifier", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(minifyHtmlText("<div><!-- x -->  <p>hi</p> </div>")).toBe("<div><p>hi</p></div>");
+    expect(() => minifyHtmlText("")).toThrow();
   });
 });

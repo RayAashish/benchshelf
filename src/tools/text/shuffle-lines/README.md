@@ -1,3 +1,4 @@
-Shuffle Lines (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Shuffle Lines
+
+Randomize the order of lines cleanly using your computer's secure RNG.
+Runs strictly offline on your computer.

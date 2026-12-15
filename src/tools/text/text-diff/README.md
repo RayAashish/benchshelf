@@ -1,3 +1,4 @@
-Text Diff (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Text Diff
+
+Compare two blocks of text line-by-line or word-by-word to spot every change.
+Runs strictly offline on your computer.

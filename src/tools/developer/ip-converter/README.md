@@ -1,3 +1,4 @@
-IP Address Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# IP Address Converter
+
+Convert IPv4 addresses between dotted notation, unsigned 32-bit integers, binary, and hex.
+Runs strictly offline on your computer.

@@ -1,3 +1,4 @@
-OG Image Maker (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# OG Image Maker
+
+Design clean 1200x630 Open Graph social share preview banners locally.
+Runs strictly offline on your computer.

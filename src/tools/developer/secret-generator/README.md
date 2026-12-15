@@ -1,3 +1,4 @@
-Secret Key Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Secret Key Generator
+
+Generate 256-bit and 512-bit cryptographic JWT/HMAC signing secrets locally.
+Runs strictly offline on your computer.

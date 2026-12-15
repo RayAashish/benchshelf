@@ -1,3 +1,4 @@
-YAML Formatter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# YAML Formatter
+
+Normalize and validate YAML indentation using strict offline YAML parsing.
+Runs strictly offline on your computer.

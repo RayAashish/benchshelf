@@ -1,3 +1,4 @@
-UTM Link Builder (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# UTM Link Builder
+
+Append properly encoded UTM source, medium, and campaign parameters to a link.
+Runs strictly offline on your computer.

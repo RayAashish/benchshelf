@@ -1,3 +1,4 @@
-CSV Missing (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Missing
+
+Scan CSV tables for empty cells, NULL markers, or N/A placeholders.
+Runs strictly offline on your computer.

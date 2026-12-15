@@ -1,3 +1,4 @@
-Extract Emails (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Extract Emails
+
+Pull every unique email address out of messy text, logs, or copied lists.
+Runs strictly offline on your computer.

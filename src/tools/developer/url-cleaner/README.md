@@ -1,3 +1,4 @@
-URL Cleaner (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# URL Cleaner
+
+Strip tracking tags (utm_*, fbclid, gclid) from shared links automatically.
+Runs strictly offline on your computer.

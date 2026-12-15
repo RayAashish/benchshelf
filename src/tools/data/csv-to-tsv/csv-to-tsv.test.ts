@@ -1,11 +1,15 @@
 import { describe, expect, it } from "vitest";
+import { convertCsvDelimiter } from "../../../core/engines/dataToolsEngine";
 import { tool } from "./index";
 
-describe("data/csv-to-tsv", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("csv-to-tsv");
-    expect(tool.category).toBe("data");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("CSV To TSV", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const out = convertCsvDelimiter('a,b\n"1,2",3', "	");
+    expect(out.output).toContain("	");
+    expect(() => convertCsvDelimiter("", "	")).toThrow();
+    const big = Array.from({ length: 300 }, () => "a,b,c").join("\n");
+    expect(convertCsvDelimiter(big, "	").rowCount).toBe(300);
   });
 });

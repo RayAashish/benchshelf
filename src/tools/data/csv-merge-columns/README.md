@@ -1,3 +1,4 @@
-CSV Merge Columns (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Merge Columns
+
+Combine the first two columns of a CSV file with your chosen separator.
+Runs strictly offline on your computer.

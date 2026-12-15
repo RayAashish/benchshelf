@@ -1,3 +1,4 @@
-HTML Minifier (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# HTML Minifier
+
+Remove HTML comments and whitespace between tags to shrink HTML snippets.
+Runs strictly offline on your computer.

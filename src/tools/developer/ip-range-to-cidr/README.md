@@ -1,3 +1,4 @@
-IP Range to CIDR (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# IP Range to CIDR
+
+Convert a start-to-end IPv4 address range into minimal non-overlapping CIDR blocks.
+Runs strictly offline on your computer.

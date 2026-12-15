@@ -1,11 +1,15 @@
 import { describe, expect, it } from "vitest";
+import { formatCsvTable } from "../../../core/engines/dataToolsEngine";
 import { tool } from "./index";
 
-describe("data/csv-formatter", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("csv-formatter");
-    expect(tool.category).toBe("data");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("CSV Formatter", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const tbl = formatCsvTable("Name,Age\nAlice,30");
+    expect(tbl).toContain("---");
+    expect(() => formatCsvTable("")).toThrow();
+    const big = ["c1,c2", ...Array.from({ length: 200 }, (_, i) => `row${i},${i}`)].join("\n");
+    expect(formatCsvTable(big).split("\n").length).toBe(202);
   });
 });

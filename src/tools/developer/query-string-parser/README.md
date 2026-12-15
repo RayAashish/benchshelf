@@ -1,3 +1,4 @@
-Query String Parser (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Query String Parser
+
+Convert URL query parameters (?a=1&b=hello) into structured readable JSON.
+Runs strictly offline on your computer.

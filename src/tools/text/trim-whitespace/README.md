@@ -1,3 +1,4 @@
-Trim Whitespace (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Trim Whitespace
+
+Strip leading and trailing spaces and tabs from every line cleanly.
+Runs strictly offline on your computer.

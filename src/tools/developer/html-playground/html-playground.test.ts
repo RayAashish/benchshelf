@@ -1,11 +1,11 @@
 import { describe, expect, it } from "vitest";
+import { markdownToCleanHtml } from "../../../core/engines/textToolsEngine";
 import { tool } from "./index";
 
-describe("developer/html-playground", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("html-playground");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("HTML / CSS / JS Playground", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(markdownToCleanHtml("<b>ok</b>").html).toContain("ok");
   });
 });

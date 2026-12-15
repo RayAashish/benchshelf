@@ -1,3 +1,4 @@
-CSV Cleaner (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Cleaner
+
+Trim messy spaces, drop blank rows, and pad ragged CSV rows evenly.
+Runs strictly offline on your computer.

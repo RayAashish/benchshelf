@@ -20,10 +20,12 @@ import {
   PdfTransformView,
   PlannedToolPlaceholder,
   PrimaryButton,
+  ReferenceToolView,
   ResultBar,
   SegmentedChoice,
   StepLabel,
   TextFileInputField,
+  TextTransformView,
   ToolLayout,
 } from "../src/core/ui";
 import { FileTransferProvider } from "../src/core/runtime/fileContext";
@@ -551,5 +553,112 @@ describe("core UI components & runtime helpers", () => {
       URL.createObjectURL = prevCreate;
       URL.revokeObjectURL = prevRevoke;
     }
+  });
+
+  it("renders Wave D shared TextTransformView and ReferenceToolView modes cleanly", async () => {
+    const { rerender } = render(
+      <FileTransferProvider>
+        <TextTransformView
+          toolId="test-transform"
+          title="Transform Test"
+          description="Transform and preview"
+          actionLabel="Run transform"
+          exampleInput="hello"
+          secondaryInputLabel="Second input"
+          exampleSecondaryInput="world"
+          presets={[
+            { value: "m1", label: "Mode 1" },
+            { value: "m2", label: "Mode 2" },
+          ]}
+          paramFields={[
+            { id: "count", label: "Count", type: "number", defaultValue: 2 },
+            {
+              id: "flag",
+              label: "Include tag",
+              type: "checkbox",
+              defaultValue: false,
+              advanced: true,
+            },
+          ]}
+          run={({ input, secondaryInput, preset, params }) => ({
+            output: `${input}-${secondaryInput}-${preset}-${params.count}`,
+            summary: "Done transform",
+            stats: [{ label: "Items", value: 2 }],
+            previewSvg: '<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"></svg>',
+          })}
+        />
+      </FileTransferProvider>
+    );
+
+    fireEvent.click(screen.getByRole("button", { name: "Try an example" }));
+    fireEvent.click(screen.getByRole("radio", { name: /Mode 2/i }));
+    fireEvent.click(screen.getByRole("button", { name: "More options" }));
+    fireEvent.click(screen.getByLabelText("Include tag"));
+    fireEvent.click(screen.getByRole("button", { name: "Run transform" }));
+    expect(await screen.findByText("Done transform")).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <ReferenceToolView
+          toolId="http-status"
+          title="HTTP Status"
+          description="Status codes"
+          mode="table"
+          rows={[
+            { code: "200", label: "OK", detail: "Success" },
+            { code: "404", label: "Not Found", detail: "Missing" },
+          ]}
+        />
+      </FileTransferProvider>
+    );
+    fireEvent.change(screen.getByPlaceholderText(/Filter by code/i), { target: { value: "404" } });
+    expect(screen.getByText("Not Found")).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <ReferenceToolView
+          toolId="keyboard-tester"
+          title="Keyboard Tester"
+          description="Inspect keys"
+          mode="keyboard"
+        />
+      </FileTransferProvider>
+    );
+    fireEvent.keyDown(window, { key: "K", code: "KeyK", shiftKey: true });
+    expect(screen.getByText("KeyK")).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <ReferenceToolView
+          toolId="browser-info"
+          title="System Info"
+          description="App specs"
+          mode="system-info"
+        />
+      </FileTransferProvider>
+    );
+    expect(screen.getByText(/100% Local/i)).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <ReferenceToolView
+          toolId="javascript-playground"
+          title="JS Sandbox"
+          description="Safe evaluator"
+          mode="playground"
+          playgroundKind="js"
+          defaultCode="const a = 3 + 4; console.log(a);"
+        />
+      </FileTransferProvider>
+    );
+    fireEvent.click(screen.getByRole("button", { name: "Run safely offline" }));
+    expect(await screen.findByText("7")).toBeInTheDocument();
+
+    rerender(
+      <FileTransferProvider>
+        <ReferenceToolView toolId="totp-generator" title="TOTP" description="2FA" mode="totp" />
+      </FileTransferProvider>
+    );
+    expect(await screen.findByText(/2FA Code:/i)).toBeInTheDocument();
   });
 });

@@ -1,3 +1,4 @@
-CSV Chart (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Chart
+
+Turn numeric CSV columns into a clean bar or line SVG chart on your computer.
+Runs strictly offline on your computer.

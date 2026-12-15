@@ -1,3 +1,4 @@
-Browser Info (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Browser Info
+
+Inspect app version, offline status, OS platform, display pixels, and CPU threads locally.
+Runs strictly offline on your computer.

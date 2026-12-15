@@ -1,3 +1,4 @@
-Subnet Splitter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Subnet Splitter
+
+Divide a parent IPv4 CIDR block cleanly into smaller fixed-size subnets.
+Runs strictly offline on your computer.

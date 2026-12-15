@@ -1,3 +1,4 @@
-CSV Analyzer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Analyzer
+
+Inspect CSV column types, empty cells, unique values, and numeric ranges locally.
+Runs strictly offline on your computer.

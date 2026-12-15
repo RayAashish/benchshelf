@@ -1,3 +1,4 @@
-CSV Delimiter Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Delimiter Converter
+
+Switch between comma, semicolon, tab, or pipe delimiters inside tabular data.
+Runs strictly offline on your computer.

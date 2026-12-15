@@ -1,18 +1,39 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { TextTransformView } from "../../../core/ui";
+import { styleUnicodeText } from "../../../core/engines/textToolsEngine";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Small Caps Text"} />;
+function ToolView() {
+  return (
+    <TextTransformView
+      toolId={tool.id}
+      title={tool.name}
+      description={tool.description}
+      actionLabel="Convert to small caps"
+      inputLabel="YOUR TEXT"
+      exampleInput="Privacy By Design"
+      monospace={false}
+      run={({ input }) => ({
+        output: styleUnicodeText(input, "small-caps"),
+        summary: "Small caps text ready",
+      })}
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "small-caps-text",
   name: "Small Caps Text",
   category: "text",
-  description: "Small Caps Text is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["small-caps-text", "small", "caps", "text", "small caps text"],
-  component: PlannedView,
+  description: "Convert lowercase letters into crisp Unicode small-capital letters.",
+  status: "ready",
+  tier: "v2",
+  accepts: [".txt", ".md", ".csv", ".log"],
+  keywords: ["small caps", "mini uppercase text", "unicode small caps"],
+  guide: {
+    whatItDoes: "Maps lowercase ASCII letters a-z into Unicode Latin small capitals.",
+    steps: ["Enter text.", "Click Convert to small caps."],
+    tips: ["Uppercase letters stay full-height for proper title accents."],
+    goodToKnow: "Copy and paste works across notes and chat apps.",
+  },
+  component: ToolView,
 };
-
-export default tool;

@@ -1,3 +1,4 @@
-Extract Mentions (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Extract Mentions
+
+Collect unique @usernames and handles mentioned anywhere inside pasted text.
+Runs strictly offline on your computer.

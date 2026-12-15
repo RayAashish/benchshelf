@@ -1,3 +1,4 @@
-Sentence Counter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Sentence Counter
+
+Count sentences and average words per sentence for clear, concise writing.
+Runs strictly offline on your computer.

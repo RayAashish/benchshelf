@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { calculateChmod } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/chmod-calculator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("chmod-calculator");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("chmod Calculator", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(calculateChmod("755").symbolic).toBe("rwxr-xr-x");
+    expect(calculateChmod("rw-r--r--").octal).toBe("644");
+    expect(() => calculateChmod("999")).toThrow();
   });
 });

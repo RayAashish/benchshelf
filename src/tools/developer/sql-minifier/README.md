@@ -1,3 +1,4 @@
-SQL Minifier (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# SQL Minifier
+
+Collapse formatted multi-line SQL queries into compact single-line strings.
+Runs strictly offline on your computer.

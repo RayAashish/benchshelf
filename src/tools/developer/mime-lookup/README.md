@@ -1,3 +1,4 @@
-MIME Type Lookup (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# MIME Type Lookup
+
+Look up standard MIME Content-Type values for file extensions offline.
+Runs strictly offline on your computer.

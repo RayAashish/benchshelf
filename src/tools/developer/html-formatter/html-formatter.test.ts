@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { formatXmlOrHtml } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/html-formatter", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("html-formatter");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("HTML Formatter", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const out = formatXmlOrHtml("<div><p>hi</p></div>", true);
+    expect(out).toContain("  <p>");
+    expect(() => formatXmlOrHtml("", true)).toThrow();
   });
 });

@@ -1,3 +1,4 @@
-Unicode Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Unicode Converter
+
+Encode characters into JavaScript \uXXXX Unicode escapes or decode them back.
+Runs strictly offline on your computer.

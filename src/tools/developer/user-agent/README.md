@@ -1,3 +1,4 @@
-User-Agent Inspector (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# User-Agent Inspector
+
+Decode browser engine, OS, and device type from any HTTP User-Agent string.
+Runs strictly offline on your computer.

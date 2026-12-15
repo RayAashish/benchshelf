@@ -1,3 +1,4 @@
-JavaScript Playground (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# JavaScript Playground
+
+Evaluate arithmetic, Math helpers, variables, and JSON statements cleanly under strict offline CSP.
+Runs strictly offline on your computer.

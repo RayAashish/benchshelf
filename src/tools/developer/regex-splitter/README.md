@@ -1,3 +1,4 @@
-Regex Splitter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Regex Splitter
+
+Split text into separate lines wherever a regular expression pattern matches.
+Runs strictly offline on your computer.
