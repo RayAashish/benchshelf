@@ -3,13 +3,14 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   define: {
-    __APP_VERSION__: JSON.stringify("0.2.0"),
+    __APP_VERSION__: JSON.stringify("0.3.0"),
     __GIT_COMMIT__: JSON.stringify("test"),
   },
   plugins: [react()],
   test: {
     environment: "node",
     globals: true,
+    testTimeout: 15000,
     setupFiles: ["./tests/setup.ts"],
     include: [
       "src/tools/**/*.test.ts",

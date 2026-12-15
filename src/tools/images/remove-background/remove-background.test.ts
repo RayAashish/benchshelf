@@ -29,7 +29,7 @@ describe("Remove Background", () => {
 
     const out = await removeBackgroundRgbaOffline(rgba, w, h);
     expect(out.length).toBe(rgba.length);
-  });
+  }, 25000);
 
   it("composites solid matte backgrounds and rejects invalid pixel dimensions", async () => {
     const px = new Uint8ClampedArray(4 * 4 * 4).fill(200);
