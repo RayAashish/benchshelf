@@ -295,4 +295,38 @@ describe("core UI & runtime coverage helpers", () => {
       describeCapturePermissionError(new DOMException("no", "NotAllowedError"), "screen")
     ).toContain("Screen Recording");
   });
+
+  it("exercises Wave D engines (CSV, JSON, text, crypto, URL, SQL, CIDR, IPv6, JS sandbox)", async () => {
+    const dataMod = await import("../src/core/engines/dataToolsEngine");
+    const devSql = await import("../src/core/engines/devWebSqlEngine");
+    const devCodecs = await import("../src/core/engines/devCodecsEngine");
+    const sec = await import("../src/core/engines/securityEngine");
+
+    expect(dataMod.cleanCsv(" a , b \n 1 ").rowCount).toBe(2);
+    expect(dataMod.findCsvMissing("a,b\n1,2").missingCount).toBe(0);
+    expect(dataMod.mergeCsvColumns("a,b\nx,y")).toContain("x y");
+    expect(dataMod.splitCsvFirstColumn("a\nMaya Patel")).toContain("Maya,Patel");
+    expect(dataMod.sortFilterCsv("n,s\na,2\nb,1", { columnIndex: 1, order: "desc" })).toContain(
+      "a,2"
+    );
+    expect(dataMod.buildCsvChartSvg("k,v\nJan,10\nFeb,20", "line")).toContain("<polyline");
+
+    expect(
+      devSql.buildUtmUrl("https://example.com", { source: "gh", medium: "web", campaign: "v1" })
+    ).toContain("utm_campaign=v1");
+    expect(devSql.inspectUserAgentString("Chrome/120 Windows NT")).toContain("Windows");
+    expect(devSql.minifyHtmlText("<div>  <p>hi</p> </div>")).toBe("<div><p>hi</p></div>");
+    expect(devSql.validateXmlText("<a/>")).toContain("Valid XML");
+    expect(devSql.evaluateSafeJsSnippet('const s = "a" + "b"; console.log(Math.max(2, 5));')).toBe(
+      "5"
+    );
+
+    expect(devCodecs.applyRot13("uryyb", 13)).toBe("hello");
+    expect(devCodecs.convertNumberBase("-255", 10, 16)).toBe("-FF");
+    expect(devCodecs.formatHexDump(new Uint8Array([0x41, 0x00, 0x7e]))).toContain("|A.~|");
+
+    const encBytes = await sec.encryptBytesAesGcm(new Uint8Array([1, 2, 3, 4]), "pw", 10_000);
+    expect(await sec.decryptBytesAesGcm(encBytes, "pw")).toEqual(new Uint8Array([1, 2, 3, 4]));
+    await expect(sec.decryptBytesAesGcm(encBytes, "wrong")).rejects.toThrow();
+  });
 });

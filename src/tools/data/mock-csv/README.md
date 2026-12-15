@@ -1,3 +1,4 @@
-Mock CSV Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Mock CSV Generator
+
+Generate realistic sample CSV rows of names, emails, cities, and scores offline.
+Runs strictly offline on your computer.

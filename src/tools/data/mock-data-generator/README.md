@@ -1,3 +1,4 @@
-Mock Data Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Mock Data Generator
+
+Create dummy CSV or JSON sample datasets locally for spreadsheets and app demos.
+Runs strictly offline on your computer.

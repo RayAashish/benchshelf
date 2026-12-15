@@ -1,3 +1,4 @@
-Number Base Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Number Base Converter
+
+Convert arbitrarily large integers between Binary, Octal, Decimal, and Hex.
+Runs strictly offline on your computer.

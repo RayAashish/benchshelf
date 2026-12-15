@@ -1,3 +1,4 @@
-Dot Case (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Dot Case
+
+Convert identifiers into dot.separated.keys for config files.
+Runs strictly offline on your computer.

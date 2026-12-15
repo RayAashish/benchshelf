@@ -1,3 +1,4 @@
-JSON Unflatten (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# JSON Unflatten
+
+Expand flat dot-notation keys back into a structured nested JSON object.
+Runs strictly offline on your computer.

@@ -1,3 +1,4 @@
-Conventional Commit Builder (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Conventional Commit Builder
+
+Compose structured Conventional Commit messages (feat:, fix:, docs:) consistently.
+Runs strictly offline on your computer.

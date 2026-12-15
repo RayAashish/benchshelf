@@ -1,3 +1,4 @@
-SQL INSERT Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# SQL INSERT Generator
+
+Convert a JSON object of column-values into an escaped SQL INSERT INTO query.
+Runs strictly offline on your computer.

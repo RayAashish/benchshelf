@@ -1,3 +1,4 @@
-CSV Split Column (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Split Column
+
+Split a combined CSV column (like Full Name) into two separate columns.
+Runs strictly offline on your computer.

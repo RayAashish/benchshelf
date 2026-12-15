@@ -207,7 +207,7 @@
       "slug": "csv-analyzer",
       "name": "CSV Analyzer",
       "path": "src/tools/data/csv-analyzer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -215,7 +215,7 @@
       "slug": "csv-chart",
       "name": "CSV Chart",
       "path": "src/tools/data/csv-chart",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -223,7 +223,7 @@
       "slug": "csv-cleaner",
       "name": "CSV Cleaner",
       "path": "src/tools/data/csv-cleaner",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -231,7 +231,7 @@
       "slug": "csv-delimiter-converter",
       "name": "CSV Delimiter Converter",
       "path": "src/tools/data/csv-delimiter-converter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -239,7 +239,7 @@
       "slug": "csv-duplicates",
       "name": "CSV Duplicate Remover",
       "path": "src/tools/data/csv-duplicates",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -247,7 +247,7 @@
       "slug": "csv-formatter",
       "name": "CSV Formatter",
       "path": "src/tools/data/csv-formatter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -263,7 +263,7 @@
       "slug": "csv-merge-columns",
       "name": "CSV Merge Columns",
       "path": "src/tools/data/csv-merge-columns",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -271,7 +271,7 @@
       "slug": "csv-missing",
       "name": "CSV Missing",
       "path": "src/tools/data/csv-missing",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -279,7 +279,7 @@
       "slug": "csv-preview",
       "name": "CSV Preview",
       "path": "src/tools/data/csv-preview",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -287,7 +287,7 @@
       "slug": "csv-sort-filter",
       "name": "CSV Sort Filter",
       "path": "src/tools/data/csv-sort-filter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -295,7 +295,7 @@
       "slug": "csv-split-column",
       "name": "CSV Split Column",
       "path": "src/tools/data/csv-split-column",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -303,7 +303,7 @@
       "slug": "csv-studio",
       "name": "CSV Studio",
       "path": "src/tools/data/csv-studio",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -311,7 +311,7 @@
       "slug": "csv-to-sql",
       "name": "CSV To SQL",
       "path": "src/tools/data/csv-to-sql",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -319,7 +319,7 @@
       "slug": "csv-to-tsv",
       "name": "CSV To TSV",
       "path": "src/tools/data/csv-to-tsv",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -327,7 +327,7 @@
       "slug": "csv-validator",
       "name": "CSV Validator",
       "path": "src/tools/data/csv-validator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -343,7 +343,7 @@
       "slug": "json-diff",
       "name": "JSON Diff",
       "path": "src/tools/data/json-diff",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -351,7 +351,7 @@
       "slug": "json-escape",
       "name": "JSON Escape",
       "path": "src/tools/data/json-escape",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -359,7 +359,7 @@
       "slug": "json-flatten",
       "name": "JSON Flatten",
       "path": "src/tools/data/json-flatten",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -367,7 +367,7 @@
       "slug": "json-minifier",
       "name": "JSON Minifier",
       "path": "src/tools/data/json-minifier",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -375,7 +375,7 @@
       "slug": "json-path",
       "name": "JSON Path",
       "path": "src/tools/data/json-path",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -383,7 +383,7 @@
       "slug": "json-schema",
       "name": "JSON Schema",
       "path": "src/tools/data/json-schema",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -391,7 +391,7 @@
       "slug": "json-sort-keys",
       "name": "JSON Sort Keys",
       "path": "src/tools/data/json-sort-keys",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -399,7 +399,7 @@
       "slug": "json-studio",
       "name": "JSON Studio",
       "path": "src/tools/data/json-studio",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -407,7 +407,7 @@
       "slug": "json-to-sql",
       "name": "JSON to SQL",
       "path": "src/tools/data/json-to-sql",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -415,7 +415,7 @@
       "slug": "json-to-typescript",
       "name": "JSON to Typescript",
       "path": "src/tools/data/json-to-typescript",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -423,7 +423,7 @@
       "slug": "json-unescape",
       "name": "JSON Unescape",
       "path": "src/tools/data/json-unescape",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -431,7 +431,7 @@
       "slug": "json-unflatten",
       "name": "JSON Unflatten",
       "path": "src/tools/data/json-unflatten",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -439,7 +439,7 @@
       "slug": "json-validator",
       "name": "JSON Validator",
       "path": "src/tools/data/json-validator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -447,7 +447,7 @@
       "slug": "json-viewer",
       "name": "JSON Viewer",
       "path": "src/tools/data/json-viewer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -455,7 +455,7 @@
       "slug": "mock-csv",
       "name": "Mock CSV Generator",
       "path": "src/tools/data/mock-csv",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -463,7 +463,7 @@
       "slug": "mock-data-generator",
       "name": "Mock Data Generator",
       "path": "src/tools/data/mock-data-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -471,7 +471,7 @@
       "slug": "percentile-calculator",
       "name": "Percentile Calculator",
       "path": "src/tools/data/percentile-calculator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -479,7 +479,7 @@
       "slug": "standard-deviation",
       "name": "Standard Deviation Calculator",
       "path": "src/tools/data/standard-deviation",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -487,7 +487,7 @@
       "slug": "statistics-calculator",
       "name": "Statistics Calculator",
       "path": "src/tools/data/statistics-calculator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -495,7 +495,7 @@
       "slug": "tsv-to-csv",
       "name": "TSV to CSV",
       "path": "src/tools/data/tsv-to-csv",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -695,7 +695,7 @@
       "slug": "ascii-converter",
       "name": "ASCII Converter",
       "path": "src/tools/developer/ascii-converter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -703,7 +703,7 @@
       "slug": "ascii-table",
       "name": "ASCII Table",
       "path": "src/tools/developer/ascii-table",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -711,7 +711,7 @@
       "slug": "axios-generator",
       "name": "Axios Code Generator",
       "path": "src/tools/developer/axios-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -719,7 +719,7 @@
       "slug": "base32-encoder",
       "name": "Base32 Encoder",
       "path": "src/tools/developer/base32-encoder",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -743,7 +743,7 @@
       "slug": "binary-converter",
       "name": "Binary Converter",
       "path": "src/tools/developer/binary-converter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -751,7 +751,7 @@
       "slug": "browser-info",
       "name": "Browser Info",
       "path": "src/tools/developer/browser-info",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -759,7 +759,7 @@
       "slug": "camel-case",
       "name": "Camel Case",
       "path": "src/tools/developer/camel-case",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -767,7 +767,7 @@
       "slug": "chmod-calculator",
       "name": "chmod Calculator",
       "path": "src/tools/developer/chmod-calculator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -775,7 +775,7 @@
       "slug": "cidr-splitter",
       "name": "Subnet Splitter",
       "path": "src/tools/developer/cidr-splitter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -783,7 +783,7 @@
       "slug": "clamp-generator",
       "name": "CSS clamp() Generator",
       "path": "src/tools/developer/clamp-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -791,7 +791,7 @@
       "slug": "code-point-converter",
       "name": "Code Point Converter",
       "path": "src/tools/developer/code-point-converter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -799,7 +799,7 @@
       "slug": "code-to-image",
       "name": "Code To Image",
       "path": "src/tools/developer/code-to-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -807,7 +807,7 @@
       "slug": "color-tools",
       "name": "Color Picker",
       "path": "src/tools/developer/color-tools",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -815,7 +815,7 @@
       "slug": "constant-case",
       "name": "Constant Case",
       "path": "src/tools/developer/constant-case",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -823,7 +823,7 @@
       "slug": "conventional-commit",
       "name": "Conventional Commit Builder",
       "path": "src/tools/developer/conventional-commit",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -831,7 +831,7 @@
       "slug": "cron-helper",
       "name": "Cron Expression Helper",
       "path": "src/tools/developer/cron-helper",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -839,7 +839,7 @@
       "slug": "css-formatter",
       "name": "CSS Formatter",
       "path": "src/tools/developer/css-formatter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -847,7 +847,7 @@
       "slug": "css-minifier",
       "name": "CSS Minifier",
       "path": "src/tools/developer/css-minifier",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -855,7 +855,7 @@
       "slug": "css-playground",
       "name": "CSS Playground",
       "path": "src/tools/developer/css-playground",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -863,7 +863,7 @@
       "slug": "curl-converter",
       "name": "cURL Converter",
       "path": "src/tools/developer/curl-converter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -871,7 +871,7 @@
       "slug": "curl-generator",
       "name": "cURL Generator",
       "path": "src/tools/developer/curl-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -887,7 +887,7 @@
       "slug": "dot-case",
       "name": "Dot Case",
       "path": "src/tools/developer/dot-case",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -895,7 +895,7 @@
       "slug": "fetch-generator",
       "name": "fetch() Code Generator",
       "path": "src/tools/developer/fetch-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -903,7 +903,7 @@
       "slug": "git-branch-name",
       "name": "Git Branch Name Generator",
       "path": "src/tools/developer/git-branch-name",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -911,7 +911,7 @@
       "slug": "git-commands",
       "name": "Git Command Reference",
       "path": "src/tools/developer/git-commands",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -919,7 +919,7 @@
       "slug": "github-url-parser",
       "name": "GitHub URL Parser",
       "path": "src/tools/developer/github-url-parser",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -927,7 +927,7 @@
       "slug": "gitignore-generator",
       "name": "Gitignore Generator",
       "path": "src/tools/developer/gitignore-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -935,7 +935,7 @@
       "slug": "golden-ratio",
       "name": "Golden Ratio Calculator",
       "path": "src/tools/developer/golden-ratio",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -943,7 +943,7 @@
       "slug": "grid-calculator",
       "name": "8px Grid Calculator",
       "path": "src/tools/developer/grid-calculator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -951,7 +951,7 @@
       "slug": "hex-decoder",
       "name": "Hex Decoder",
       "path": "src/tools/developer/hex-decoder",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -959,7 +959,7 @@
       "slug": "hex-encoder",
       "name": "Hex Encoder",
       "path": "src/tools/developer/hex-encoder",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -967,7 +967,7 @@
       "slug": "hex-viewer",
       "name": "Hex Viewer",
       "path": "src/tools/developer/hex-viewer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -983,7 +983,7 @@
       "slug": "html-entities",
       "name": "HTML Entity Encoder",
       "path": "src/tools/developer/html-entities",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -991,7 +991,7 @@
       "slug": "html-formatter",
       "name": "HTML Formatter",
       "path": "src/tools/developer/html-formatter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -999,7 +999,7 @@
       "slug": "html-minifier",
       "name": "HTML Minifier",
       "path": "src/tools/developer/html-minifier",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1007,7 +1007,7 @@
       "slug": "html-playground",
       "name": "HTML / CSS / JS Playground",
       "path": "src/tools/developer/html-playground",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1023,7 +1023,7 @@
       "slug": "http-headers-reference",
       "name": "HTTP Headers Reference",
       "path": "src/tools/developer/http-headers-reference",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1031,7 +1031,7 @@
       "slug": "http-status",
       "name": "HTTP Status Codes",
       "path": "src/tools/developer/http-status",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1039,7 +1039,7 @@
       "slug": "httpie-generator",
       "name": "HTTPie Command Generator",
       "path": "src/tools/developer/httpie-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1047,7 +1047,7 @@
       "slug": "ip-converter",
       "name": "IP Address Converter",
       "path": "src/tools/developer/ip-converter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1055,7 +1055,7 @@
       "slug": "ip-range-to-cidr",
       "name": "IP Range to CIDR",
       "path": "src/tools/developer/ip-range-to-cidr",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1063,7 +1063,7 @@
       "slug": "ipv6-calculator",
       "name": "IPv6 Calculator",
       "path": "src/tools/developer/ipv6-calculator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1071,7 +1071,7 @@
       "slug": "javascript-playground",
       "name": "JavaScript Playground",
       "path": "src/tools/developer/javascript-playground",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1095,7 +1095,7 @@
       "slug": "jwt-generator",
       "name": "JWT Generator / Signer",
       "path": "src/tools/developer/jwt-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1103,7 +1103,7 @@
       "slug": "kebab-case",
       "name": "Kebab Case",
       "path": "src/tools/developer/kebab-case",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1111,7 +1111,7 @@
       "slug": "key-pair-generator",
       "name": "Key Pair Generator",
       "path": "src/tools/developer/key-pair-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1119,7 +1119,7 @@
       "slug": "keyboard-tester",
       "name": "Keyboard Inspector",
       "path": "src/tools/developer/keyboard-tester",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1127,7 +1127,7 @@
       "slug": "lowercase",
       "name": "Lowercase",
       "path": "src/tools/developer/lowercase",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1135,7 +1135,7 @@
       "slug": "mime-lookup",
       "name": "MIME Type Lookup",
       "path": "src/tools/developer/mime-lookup",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1143,7 +1143,7 @@
       "slug": "mock-json",
       "name": "Mock JSON Generator",
       "path": "src/tools/developer/mock-json",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1151,7 +1151,7 @@
       "slug": "morse-code",
       "name": "Morse Code",
       "path": "src/tools/developer/morse-code",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1159,7 +1159,7 @@
       "slug": "nanoid-generator",
       "name": "Nano ID Generator",
       "path": "src/tools/developer/nanoid-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1167,7 +1167,7 @@
       "slug": "number-base-converter",
       "name": "Number Base Converter",
       "path": "src/tools/developer/number-base-converter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1175,7 +1175,7 @@
       "slug": "octal-converter",
       "name": "Octal Converter",
       "path": "src/tools/developer/octal-converter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1183,7 +1183,7 @@
       "slug": "og-image-maker",
       "name": "OG Image Maker",
       "path": "src/tools/developer/og-image-maker",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1191,7 +1191,7 @@
       "slug": "pascal-case",
       "name": "Pascal Case",
       "path": "src/tools/developer/pascal-case",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1199,7 +1199,7 @@
       "slug": "path-case",
       "name": "Path Case",
       "path": "src/tools/developer/path-case",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1207,7 +1207,7 @@
       "slug": "px-to-rem",
       "name": "px ⇄ rem / em Converter",
       "path": "src/tools/developer/px-to-rem",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1215,7 +1215,7 @@
       "slug": "query-string-builder",
       "name": "Query String Builder",
       "path": "src/tools/developer/query-string-builder",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1223,7 +1223,7 @@
       "slug": "query-string-parser",
       "name": "Query String Parser",
       "path": "src/tools/developer/query-string-parser",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1231,7 +1231,7 @@
       "slug": "random-string",
       "name": "Random String Generator",
       "path": "src/tools/developer/random-string",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1239,7 +1239,7 @@
       "slug": "regex-escape",
       "name": "Regex Escape",
       "path": "src/tools/developer/regex-escape",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1247,7 +1247,7 @@
       "slug": "regex-library",
       "name": "Regex Patterns",
       "path": "src/tools/developer/regex-library",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1255,7 +1255,7 @@
       "slug": "regex-match-extractor",
       "name": "Regex Match Extractor",
       "path": "src/tools/developer/regex-match-extractor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1263,7 +1263,7 @@
       "slug": "regex-splitter",
       "name": "Regex Splitter",
       "path": "src/tools/developer/regex-splitter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1279,7 +1279,7 @@
       "slug": "rot13",
       "name": "Rot13",
       "path": "src/tools/developer/rot13",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1287,7 +1287,7 @@
       "slug": "rsa-key-generator",
       "name": "RSA Key Generator",
       "path": "src/tools/developer/rsa-key-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1295,7 +1295,7 @@
       "slug": "secret-generator",
       "name": "Secret Key Generator",
       "path": "src/tools/developer/secret-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1303,7 +1303,7 @@
       "slug": "semver-calculator",
       "name": "SemVer Calculator",
       "path": "src/tools/developer/semver-calculator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1311,7 +1311,7 @@
       "slug": "semver-parser",
       "name": "SemVer Parser",
       "path": "src/tools/developer/semver-parser",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1319,7 +1319,7 @@
       "slug": "sentence-case",
       "name": "Sentence Case",
       "path": "src/tools/developer/sentence-case",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1327,7 +1327,7 @@
       "slug": "slug-generator",
       "name": "Slug Generator",
       "path": "src/tools/developer/slug-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1335,7 +1335,7 @@
       "slug": "snake-case",
       "name": "Snake Case",
       "path": "src/tools/developer/snake-case",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1343,7 +1343,7 @@
       "slug": "sql-formatter",
       "name": "SQL Formatter",
       "path": "src/tools/developer/sql-formatter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1351,7 +1351,7 @@
       "slug": "sql-in-clause",
       "name": "SQL IN Clause Generator",
       "path": "src/tools/developer/sql-in-clause",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1359,7 +1359,7 @@
       "slug": "sql-insert-generator",
       "name": "SQL INSERT Generator",
       "path": "src/tools/developer/sql-insert-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1367,7 +1367,7 @@
       "slug": "sql-minifier",
       "name": "SQL Minifier",
       "path": "src/tools/developer/sql-minifier",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1375,7 +1375,7 @@
       "slug": "ssh-key-generator",
       "name": "SSH Key Generator",
       "path": "src/tools/developer/ssh-key-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1383,7 +1383,7 @@
       "slug": "subnet-calculator",
       "name": "Subnet / CIDR Calculator",
       "path": "src/tools/developer/subnet-calculator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1407,7 +1407,7 @@
       "slug": "title-case",
       "name": "Title Case",
       "path": "src/tools/developer/title-case",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1415,7 +1415,7 @@
       "slug": "totp-generator",
       "name": "2FA Code Generator (TOTP)",
       "path": "src/tools/developer/totp-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1423,7 +1423,7 @@
       "slug": "unicode-converter",
       "name": "Unicode Converter",
       "path": "src/tools/developer/unicode-converter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1431,7 +1431,7 @@
       "slug": "unicode-inspector",
       "name": "Unicode Inspector",
       "path": "src/tools/developer/unicode-inspector",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1439,7 +1439,7 @@
       "slug": "uppercase",
       "name": "Uppercase",
       "path": "src/tools/developer/uppercase",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1447,7 +1447,7 @@
       "slug": "url-cleaner",
       "name": "URL Cleaner",
       "path": "src/tools/developer/url-cleaner",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1471,7 +1471,7 @@
       "slug": "url-parser",
       "name": "URL Parser",
       "path": "src/tools/developer/url-parser",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1479,7 +1479,7 @@
       "slug": "user-agent",
       "name": "User-Agent Inspector",
       "path": "src/tools/developer/user-agent",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1487,7 +1487,7 @@
       "slug": "utm-builder",
       "name": "UTM Link Builder",
       "path": "src/tools/developer/utm-builder",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1495,7 +1495,7 @@
       "slug": "utm-cleaner",
       "name": "UTM Cleaner",
       "path": "src/tools/developer/utm-cleaner",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1511,7 +1511,7 @@
       "slug": "viewport-calculator",
       "name": "Viewport Unit Calculator",
       "path": "src/tools/developer/viewport-calculator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1519,7 +1519,7 @@
       "slug": "whitespace-visualizer",
       "name": "Whitespace Visualizer",
       "path": "src/tools/developer/whitespace-visualizer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1527,7 +1527,7 @@
       "slug": "xml-formatter",
       "name": "XML Formatter",
       "path": "src/tools/developer/xml-formatter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1535,7 +1535,7 @@
       "slug": "xml-validator",
       "name": "XML Validator",
       "path": "src/tools/developer/xml-validator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1543,7 +1543,7 @@
       "slug": "yaml-formatter",
       "name": "YAML Formatter",
       "path": "src/tools/developer/yaml-formatter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3423,7 +3423,7 @@
       "slug": "bold-text-generator",
       "name": "Bold Text Generator",
       "path": "src/tools/text/bold-text-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3431,7 +3431,7 @@
       "slug": "bubble-text",
       "name": "Bubble Text",
       "path": "src/tools/text/bubble-text",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3447,7 +3447,7 @@
       "slug": "character-counter",
       "name": "Character Counter",
       "path": "src/tools/text/character-counter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3455,7 +3455,7 @@
       "slug": "cursive-text-generator",
       "name": "Cursive Text Generator",
       "path": "src/tools/text/cursive-text-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3463,7 +3463,7 @@
       "slug": "decrypt-text",
       "name": "Decrypt Text",
       "path": "src/tools/text/decrypt-text",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3471,7 +3471,7 @@
       "slug": "duplicate-word-finder",
       "name": "Duplicate Word Finder",
       "path": "src/tools/text/duplicate-word-finder",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3479,7 +3479,7 @@
       "slug": "encrypt-text",
       "name": "Encrypt Text",
       "path": "src/tools/text/encrypt-text",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3487,7 +3487,7 @@
       "slug": "extract-emails",
       "name": "Extract Emails",
       "path": "src/tools/text/extract-emails",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3495,7 +3495,7 @@
       "slug": "extract-hashtags",
       "name": "Extract Hashtags",
       "path": "src/tools/text/extract-hashtags",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3503,7 +3503,7 @@
       "slug": "extract-mentions",
       "name": "Extract Mentions",
       "path": "src/tools/text/extract-mentions",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3511,7 +3511,7 @@
       "slug": "extract-numbers",
       "name": "Extract Numbers",
       "path": "src/tools/text/extract-numbers",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3519,7 +3519,7 @@
       "slug": "extract-phone-numbers",
       "name": "Extract Phone Numbers",
       "path": "src/tools/text/extract-phone-numbers",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3527,7 +3527,7 @@
       "slug": "extract-urls",
       "name": "Extract Urls",
       "path": "src/tools/text/extract-urls",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3535,7 +3535,7 @@
       "slug": "fancy-text-generator",
       "name": "Fancy Text Generator",
       "path": "src/tools/text/fancy-text-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3543,7 +3543,7 @@
       "slug": "fancy-to-plain-text",
       "name": "Fancy To Plain Text",
       "path": "src/tools/text/fancy-to-plain-text",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3551,7 +3551,7 @@
       "slug": "find-replace",
       "name": "Find Replace",
       "path": "src/tools/text/find-replace",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3559,7 +3559,7 @@
       "slug": "html-to-markdown",
       "name": "HTML to Markdown",
       "path": "src/tools/text/html-to-markdown",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3567,7 +3567,7 @@
       "slug": "italic-text-generator",
       "name": "Italic Text Generator",
       "path": "src/tools/text/italic-text-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3575,7 +3575,7 @@
       "slug": "line-counter",
       "name": "Line Counter",
       "path": "src/tools/text/line-counter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3583,7 +3583,7 @@
       "slug": "line-numbers",
       "name": "Line Numbers",
       "path": "src/tools/text/line-numbers",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3591,7 +3591,7 @@
       "slug": "lorem-ipsum",
       "name": "Lorem Ipsum Generator",
       "path": "src/tools/text/lorem-ipsum",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3599,7 +3599,7 @@
       "slug": "markdown-diff",
       "name": "Markdown Diff",
       "path": "src/tools/text/markdown-diff",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3607,7 +3607,7 @@
       "slug": "markdown-editor",
       "name": "Markdown Editor",
       "path": "src/tools/text/markdown-editor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3615,7 +3615,7 @@
       "slug": "markdown-formatter",
       "name": "Markdown Formatter",
       "path": "src/tools/text/markdown-formatter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3623,7 +3623,7 @@
       "slug": "markdown-link-extractor",
       "name": "Markdown Link Extractor",
       "path": "src/tools/text/markdown-link-extractor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3639,7 +3639,7 @@
       "slug": "markdown-to-html",
       "name": "Markdown to HTML",
       "path": "src/tools/text/markdown-to-html",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3647,7 +3647,7 @@
       "slug": "markdown-toc",
       "name": "Markdown Toc",
       "path": "src/tools/text/markdown-toc",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3655,7 +3655,7 @@
       "slug": "paragraph-counter",
       "name": "Paragraph Counter",
       "path": "src/tools/text/paragraph-counter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3663,7 +3663,7 @@
       "slug": "reading-time",
       "name": "Reading Time Estimator",
       "path": "src/tools/text/reading-time",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3679,7 +3679,7 @@
       "slug": "remove-empty-lines",
       "name": "Remove Empty Lines",
       "path": "src/tools/text/remove-empty-lines",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3687,7 +3687,7 @@
       "slug": "remove-extra-spaces",
       "name": "Remove Extra Spaces",
       "path": "src/tools/text/remove-extra-spaces",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3695,7 +3695,7 @@
       "slug": "repeated-phrase-finder",
       "name": "Repeated Phrase Finder",
       "path": "src/tools/text/repeated-phrase-finder",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3703,7 +3703,7 @@
       "slug": "reverse-lines",
       "name": "Reverse Lines",
       "path": "src/tools/text/reverse-lines",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3711,7 +3711,7 @@
       "slug": "sentence-counter",
       "name": "Sentence Counter",
       "path": "src/tools/text/sentence-counter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3719,7 +3719,7 @@
       "slug": "shuffle-lines",
       "name": "Shuffle Lines",
       "path": "src/tools/text/shuffle-lines",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3727,7 +3727,7 @@
       "slug": "small-caps-text",
       "name": "Small Caps Text",
       "path": "src/tools/text/small-caps-text",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3735,7 +3735,7 @@
       "slug": "smart-quotes",
       "name": "Smart Quotes",
       "path": "src/tools/text/smart-quotes",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3751,7 +3751,7 @@
       "slug": "strikethrough-text",
       "name": "Strikethrough Text",
       "path": "src/tools/text/strikethrough-text",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3759,7 +3759,7 @@
       "slug": "strip-html-tags",
       "name": "Strip HTML Tags",
       "path": "src/tools/text/strip-html-tags",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3767,7 +3767,7 @@
       "slug": "text-analyzer",
       "name": "Text Analyzer",
       "path": "src/tools/text/text-analyzer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3775,7 +3775,7 @@
       "slug": "text-cleaner",
       "name": "Text Cleaner",
       "path": "src/tools/text/text-cleaner",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3783,7 +3783,7 @@
       "slug": "text-diff",
       "name": "Text Diff",
       "path": "src/tools/text/text-diff",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3791,7 +3791,7 @@
       "slug": "text-redactor",
       "name": "Text Redactor",
       "path": "src/tools/text/text-redactor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3799,7 +3799,7 @@
       "slug": "trim-whitespace",
       "name": "Trim Whitespace",
       "path": "src/tools/text/trim-whitespace",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -3815,7 +3815,7 @@
       "slug": "upside-down-text",
       "name": "Upside Down Text",
       "path": "src/tools/text/upside-down-text",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4556,5 +4556,5 @@
     }
   ],
   "v2Count": 10,
-  "readyCount": 230
+  "readyCount": 404
 }

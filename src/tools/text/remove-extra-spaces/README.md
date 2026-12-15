@@ -1,3 +1,4 @@
-Remove Extra Spaces (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Remove Extra Spaces
+
+Collapse multiple repeated spaces and tabs into single spaces across lines.
+Runs strictly offline on your computer.

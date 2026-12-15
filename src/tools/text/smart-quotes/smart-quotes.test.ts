@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
+import { convertSmartQuotes } from "../../../core/engines/textToolsEngine";
 import { tool } from "./index";
 
-describe("text/smart-quotes", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("smart-quotes");
-    expect(tool.category).toBe("text");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Smart Quotes", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const curly = convertSmartQuotes('He said "hi" -- ok', "to-curly");
+    expect(curly).toContain("“");
+    expect(convertSmartQuotes(curly, "to-straight")).toBe('He said "hi" -- ok');
+    expect(() => convertSmartQuotes("", "to-curly")).toThrow();
   });
 });

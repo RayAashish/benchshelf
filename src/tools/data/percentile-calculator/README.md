@@ -1,3 +1,4 @@
-Percentile Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Percentile Calculator
+
+Calculate P50, P90, P95, P99, or any custom percentile from a list of numbers.
+Runs strictly offline on your computer.

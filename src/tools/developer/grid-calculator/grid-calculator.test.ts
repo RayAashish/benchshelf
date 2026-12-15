@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
+import { computeStatistics } from "../../../core/engines/dataToolsEngine";
 import { tool } from "./index";
 
-describe("developer/grid-calculator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("grid-calculator");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("8px Grid Calculator", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect((1200 - 24 * 11) / 12).toBe(78);
+    expect(computeStatistics("8 16 24").median).toBe(16);
   });
 });

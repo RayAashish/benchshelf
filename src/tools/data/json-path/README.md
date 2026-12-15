@@ -1,3 +1,4 @@
-JSON Path (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# JSON Path
+
+Query JSON objects and arrays locally using dot, wildcard [*], and index paths.
+Runs strictly offline on your computer.

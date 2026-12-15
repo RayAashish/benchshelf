@@ -1,18 +1,39 @@
 import type { Tool } from "../../../core/types";
-import { PlannedToolPlaceholder } from "../../../core/ui/PlannedToolPlaceholder";
+import { TextTransformView } from "../../../core/ui";
+import { cleanTextWhitespace } from "../../../core/engines/textToolsEngine";
 
-function PlannedView() {
-  return <PlannedToolPlaceholder name={"Trim Whitespace"} />;
+function ToolView() {
+  return (
+    <TextTransformView
+      toolId={tool.id}
+      title={tool.name}
+      description={tool.description}
+      actionLabel="Trim whitespace"
+      inputLabel="YOUR LINES"
+      exampleInput={"   First line   \n  Second line\t"}
+      accept={tool.accepts ?? []}
+      run={({ input }) => ({
+        output: cleanTextWhitespace(input, "trim-lines"),
+        summary: "Trimmed line edges",
+      })}
+    />
+  );
 }
 
 export const tool: Tool = {
   id: "trim-whitespace",
   name: "Trim Whitespace",
   category: "text",
-  description: "Trim Whitespace is planned for a future release of Benchshelf.",
-  status: "planned",
-  keywords: ["trim-whitespace", "trim", "whitespace", "text", "trim whitespace"],
-  component: PlannedView,
+  description: "Strip leading and trailing spaces and tabs from every line cleanly.",
+  status: "ready",
+  tier: "v2",
+  accepts: [".txt", ".md", ".csv", ".log"],
+  keywords: ["trim lines", "strip trailing spaces", "trim leading whitespace"],
+  guide: {
+    whatItDoes: "Removes leading and trailing spaces/tabs from every individual line.",
+    steps: ["Paste indented or padded text.", "Click Trim whitespace."],
+    tips: ["Empty lines become blank lines cleanly."],
+    goodToKnow: "Leaves internal spaces inside sentences untouched.",
+  },
+  component: ToolView,
 };
-
-export default tool;

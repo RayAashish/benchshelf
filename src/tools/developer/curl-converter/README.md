@@ -1,3 +1,4 @@
-cURL Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# cURL Converter
+
+Convert a pasted curl command into clean fetch(), Axios, or Python requests code offline.
+Runs strictly offline on your computer.

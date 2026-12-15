@@ -1,3 +1,4 @@
-Duplicate Word Finder (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Duplicate Word Finder
+
+Spot repeated words in essays or notes along with exact occurrence counts.
+Runs strictly offline on your computer.

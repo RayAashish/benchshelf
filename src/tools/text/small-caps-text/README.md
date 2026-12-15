@@ -1,3 +1,4 @@
-Small Caps Text (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Small Caps Text
+
+Convert lowercase letters into crisp Unicode small-capital letters.
+Runs strictly offline on your computer.

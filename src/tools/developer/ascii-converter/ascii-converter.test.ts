@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { asciiCodesToText, textToAsciiCodes } from "../../../core/engines/devCodecsEngine";
 import { tool } from "./index";
 
-describe("developer/ascii-converter", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("ascii-converter");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("ASCII Converter", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(textToAsciiCodes("AB", "decimal")).toBe("65 66");
+    expect(asciiCodesToText("65 66", 10)).toBe("AB");
+    expect(() => asciiCodesToText("999", 10)).toThrow();
   });
 });

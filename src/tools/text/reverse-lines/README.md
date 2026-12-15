@@ -1,3 +1,4 @@
-Reverse Lines (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Reverse Lines
+
+Flip the vertical order of lines so the bottom line appears first.
+Runs strictly offline on your computer.

@@ -1,3 +1,4 @@
-Random String Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Random String Generator
+
+Create custom cryptographically random alphanumeric, hex, or Base64 strings.
+Runs strictly offline on your computer.

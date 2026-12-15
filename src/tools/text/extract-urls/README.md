@@ -1,3 +1,4 @@
-Extract Urls (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Extract Urls
+
+Pull all unique HTTP and HTTPS website links out of messy text or HTML.
+Runs strictly offline on your computer.

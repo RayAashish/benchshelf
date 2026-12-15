@@ -1,3 +1,4 @@
-JSON Unescape (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# JSON Unescape
+
+Turn an escaped JSON string literal back into clean unescaped text or JSON.
+Runs strictly offline on your computer.

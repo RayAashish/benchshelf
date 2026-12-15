@@ -3,6 +3,15 @@
 All notable changes to Benchshelf are documented in this file.
 This project uses [Semantic Versioning](https://semver.org/).
 
+## [0.5.0] - 2026-12-15
+
+### Added
+
+- **Wave D complete (`data` + `developer` + `text` suites — 174 new pure TypeScript tools -> 404 ready total)**:
+  - **Data (35 new -> 38 ready)**: `csv-analyzer`, `csv-chart` (SVG bar/line), `csv-cleaner`, `csv-delimiter-converter`, `csv-duplicates`, `csv-formatter`, `csv-merge-columns`, `csv-missing`, `csv-preview`, `csv-sort-filter`, `csv-split-column`, `csv-studio`, `csv-to-sql`, `csv-to-tsv`, `tsv-to-csv`, `csv-validator`, structural `json-diff`, `json-escape`/`json-unescape`, `json-flatten`/`json-unflatten`, `json-minifier`, `json-path`, `json-schema`, `json-sort-keys`, `json-studio`, `json-to-sql`, `json-to-typescript`, `json-validator`/`json-viewer`, seeded `mock-csv`/`mock-data-generator`, and `statistics-calculator`/`standard-deviation`/`percentile-calculator`.
+  - **Developer (94 new -> 102 ready)**: Case transforms, `ASCII`/`Base32`/`Binary`/`Octal`/`Hex`/`Unicode`/`Morse`/`ROT13`/`HTML entities`, `NanoID`/`Random String`/`Secret`/`JWT Signer`/`ECDSA P-256`/`RSA-2048`/`OpenSSH`/`RFC 6238 TOTP`, URL/UTM/GitHub/UA parsers, CSS/HTML/XML/YAML/SQL formatters & minifiers, offline `cURL`/`fetch`/`Axios`/`HTTPie`/`.gitignore`/Conventional Commit generators, regex/SemVer/Cron/chmod helpers, IPv4 CIDR/splitter/range & IPv6 tools, responsive CSS math (`px-to-rem`, `clamp-generator`, `viewport-calculator`, `grid-calculator`, `golden-ratio`), SVG `code-to-image` & `og-image-maker`, `keyboard-tester`, desktop `browser-info`, offline reference tables, and CSP-safe interactive playgrounds. (`developer/http-client` stays excluded in `docs/EXCLUDED.md`.)
+  - **Text (45 new -> 50 ready)**: Character/line/sentence/paragraph counters & keyword analyzers, whitespace/line cleaners, find & replace, duplicate word/phrase detectors, pattern extractors, sensitive text redactor, smart quotes, Unicode typography stylers & plain-text normalizer, HTML ⇄ Markdown / formatter / TOC / links / diffs / Lorem Ipsum, plus NIST-vector verified **AES-256-GCM + PBKDF2-SHA256** `encrypt-text` and `decrypt-text` with explicit lost-password warnings.
+
 ## [0.4.0] - 2026-12-15
 
 ### Added

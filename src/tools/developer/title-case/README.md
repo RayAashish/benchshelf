@@ -1,3 +1,4 @@
-Title Case (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Title Case
+
+Format headings in proper English Title Case offline.
+Runs strictly offline on your computer.

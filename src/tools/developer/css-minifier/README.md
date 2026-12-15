@@ -1,3 +1,4 @@
-CSS Minifier (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSS Minifier
+
+Strip comments and redundant whitespace from CSS to shrink stylesheet size.
+Runs strictly offline on your computer.

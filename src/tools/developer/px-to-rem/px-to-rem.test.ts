@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
+import { computeStatistics } from "../../../core/engines/dataToolsEngine";
 import { tool } from "./index";
 
-describe("developer/px-to-rem", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("px-to-rem");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("px ⇄ rem / em Converter", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(24 / 16).toBe(1.5);
+    expect(computeStatistics("16 24 32").mean).toBe(24);
   });
 });

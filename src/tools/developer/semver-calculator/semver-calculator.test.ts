@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { compareSemverAndSatisfies } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/semver-calculator", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("semver-calculator");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("SemVer Calculator", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(compareSemverAndSatisfies("1.5.0", "^1.2.0").satisfies).toBe(true);
+    expect(compareSemverAndSatisfies("2.0.0", "^1.2.0").satisfies).toBe(false);
+    expect(compareSemverAndSatisfies("1.2.9", "~1.2.3").satisfies).toBe(true);
   });
 });

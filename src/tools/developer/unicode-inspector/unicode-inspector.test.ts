@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { inspectUnicodePoints } from "../../../core/engines/devCodecsEngine";
 import { tool } from "./index";
 
-describe("developer/unicode-inspector", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("unicode-inspector");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Unicode Inspector", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(inspectUnicodePoints("A")).toContain("U+0041");
+    expect(inspectUnicodePoints("é")).toContain("C3 A9");
+    expect(() => inspectUnicodePoints("")).toThrow();
   });
 });

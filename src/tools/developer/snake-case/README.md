@@ -1,3 +1,4 @@
-Snake Case (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Snake Case
+
+Convert words or camelCase identifiers into lowercase snake_case.
+Runs strictly offline on your computer.

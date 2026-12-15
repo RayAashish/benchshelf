@@ -1,3 +1,4 @@
-JSON Schema (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# JSON Schema
+
+Infer a clean JSON Schema specification automatically from any sample JSON payload.
+Runs strictly offline on your computer.

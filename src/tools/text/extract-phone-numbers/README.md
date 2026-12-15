@@ -1,3 +1,4 @@
-Extract Phone Numbers (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Extract Phone Numbers
+
+Pull formatted phone numbers cleanly from notes, emails, or copied directories.
+Runs strictly offline on your computer.

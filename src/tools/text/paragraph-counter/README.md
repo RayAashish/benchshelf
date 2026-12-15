@@ -1,3 +1,4 @@
-Paragraph Counter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Paragraph Counter
+
+Count paragraphs, words, and reading time in essays, articles, or drafts.
+Runs strictly offline on your computer.

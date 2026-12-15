@@ -1,3 +1,4 @@
-CSS Formatter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSS Formatter
+
+Beautify minified CSS rules into clean readable indented stylesheets.
+Runs strictly offline on your computer.

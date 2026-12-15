@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
+import { generateMockOutput } from "../../../core/engines/dataToolsEngine";
 import { tool } from "./index";
 
-describe("data/mock-csv", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("mock-csv");
-    expect(tool.category).toBe("data");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Mock CSV Generator", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const csv = generateMockOutput("csv", 5);
+    expect(csv.split("\n")).toHaveLength(6);
+    const large = generateMockOutput("csv", 300);
+    expect(large.split("\n")).toHaveLength(301);
   });
 });

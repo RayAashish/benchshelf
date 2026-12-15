@@ -1,3 +1,4 @@
-Fancy To Plain Text (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Fancy To Plain Text
+
+Strip Unicode fancy fonts, combining marks, and weird styling back to plain text.
+Runs strictly offline on your computer.

@@ -1,3 +1,4 @@
-JSON Validator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# JSON Validator
+
+Validate JSON syntax and report exact parse errors, keys, and depth offline.
+Runs strictly offline on your computer.

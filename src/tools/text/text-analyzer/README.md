@@ -1,3 +1,4 @@
-Text Analyzer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Text Analyzer
+
+Analyze full text metrics including words, sentences, paragraphs, and unique words.
+Runs strictly offline on your computer.

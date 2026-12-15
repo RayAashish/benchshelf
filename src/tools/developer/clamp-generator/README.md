@@ -1,3 +1,4 @@
-CSS clamp() Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSS clamp() Generator
+
+Generate responsive fluid CSS clamp(min, preferred, max) rules between two viewports.
+Runs strictly offline on your computer.

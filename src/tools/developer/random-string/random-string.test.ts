@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
+import { generateRandomStrings } from "../../../core/engines/devCodecsEngine";
 import { tool } from "./index";
 
-describe("developer/random-string", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("random-string");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Random String Generator", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const strs = generateRandomStrings(16, 4, "hex");
+    expect(strs).toHaveLength(4);
+    expect(strs[0]).toMatch(/^[0-9a-f]{16}$/);
+    expect(generateRandomStrings(64, 20, "alphanumeric")).toHaveLength(20);
   });
 });

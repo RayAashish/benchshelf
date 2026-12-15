@@ -1,3 +1,4 @@
-Hex Encoder (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Hex Encoder
+
+Convert UTF-8 text into clean hexadecimal byte sequences offline.
+Runs strictly offline on your computer.

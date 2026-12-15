@@ -1,3 +1,4 @@
-Markdown Formatter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Markdown Formatter
+
+Fix heading spacing, trailing spaces, and extra blank lines in Markdown files.
+Runs strictly offline on your computer.

@@ -402,4 +402,46 @@ test.describe("Benchshelf Round 2 UX, privacy, pinning, Command Palette, and Sec
 
     expect(blocked).toEqual([]);
   });
+
+  test("Wave D data, developer, text tools and AES-256-GCM encryption work offline with zero axe violations", async ({
+    page,
+  }) => {
+    await page.addInitScript(() => {
+      window.localStorage.setItem("benchshelf.store.welcomeCompleted", "true");
+    });
+    const blocked = await installOfflineGuard(page);
+
+    // CSV to SQL
+    await page.goto("/#/tool/csv-to-sql");
+    await page.getByRole("button", { name: "Try an example" }).click();
+    await page.getByRole("button", { name: "Generate SQL" }).click();
+    await expect(page.getByRole("status")).toContainText("Generated SQL schema");
+
+    // JSON to TypeScript
+    await page.goto("/#/tool/json-to-typescript");
+    await page.getByRole("button", { name: "Try an example" }).click();
+    await page.getByRole("button", { name: "Generate TypeScript" }).click();
+    await expect(page.getByRole("status")).toContainText("Generated TypeScript interfaces");
+
+    // Subnet CIDR Calculator + Axe audit
+    await page.goto("/#/tool/subnet-calculator");
+    await page.getByRole("button", { name: "Try an example" }).click();
+    await page.getByRole("button", { name: "Calculate subnet" }).click();
+    await expect(page.getByRole("status")).toContainText("Calculated IPv4 subnet");
+    const devAxe = await new AxeBuilder({ page }).analyze();
+    expect(devAxe.violations).toEqual([]);
+
+    // AES-256-GCM text encryption offline
+    await page.goto("/#/tool/encrypt-text");
+    await page.getByRole("button", { name: "Try an example" }).click();
+    await page.getByLabel("Encryption password").fill("benchshelf-secret-123");
+    await page.getByRole("button", { name: "Encrypt text (AES-256-GCM)" }).click();
+    await expect(page.getByRole("status")).toContainText("Encrypted with AES-256-GCM");
+
+    // TOTP offline code
+    await page.goto("/#/tool/totp-generator");
+    await expect(page.getByRole("status")).toContainText("2FA Code:");
+
+    expect(blocked).toEqual([]);
+  });
 });

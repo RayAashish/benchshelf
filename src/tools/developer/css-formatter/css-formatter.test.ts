@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
+import { formatCssText } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/css-formatter", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("css-formatter");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("CSS Formatter", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(formatCssText("a{color:red;top:0}")).toContain("  color:red;");
+    expect(() => formatCssText("")).toThrow();
   });
 });

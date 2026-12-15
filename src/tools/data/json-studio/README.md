@@ -1,3 +1,4 @@
-JSON Studio (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# JSON Studio
+
+Format, sort keys, minify, or flatten JSON in one calm offline workspace.
+Runs strictly offline on your computer.

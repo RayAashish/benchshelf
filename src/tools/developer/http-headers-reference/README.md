@@ -1,3 +1,4 @@
-HTTP Headers Reference (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# HTTP Headers Reference
+
+Quick offline reference for caching, security, CORS, and content HTTP headers.
+Runs strictly offline on your computer.

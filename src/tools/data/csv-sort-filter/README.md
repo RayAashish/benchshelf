@@ -1,3 +1,4 @@
-CSV Sort Filter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Sort Filter
+
+Filter matching rows and sort any column ascending or descending in a CSV.
+Runs strictly offline on your computer.

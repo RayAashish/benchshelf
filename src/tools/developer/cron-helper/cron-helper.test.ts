@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { explainCronAndNextRuns } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/cron-helper", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("cron-helper");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Cron Expression Helper", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const r = explainCronAndNextRuns("0 12 * * *", new Date("2026-01-01T00:00:00Z"));
+    expect(r.nextRuns).toHaveLength(5);
+    expect(() => explainCronAndNextRuns("bad")).toThrow();
   });
 });

@@ -1,3 +1,4 @@
-JSON Sort Keys (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# JSON Sort Keys
+
+Sort every object key inside a JSON file alphabetically for clean diffs.
+Runs strictly offline on your computer.

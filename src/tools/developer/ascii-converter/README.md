@@ -1,3 +1,4 @@
-ASCII Converter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# ASCII Converter
+
+Convert text to decimal, hex, or binary ASCII byte codes and back.
+Runs strictly offline on your computer.

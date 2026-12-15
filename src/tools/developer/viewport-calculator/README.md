@@ -1,3 +1,4 @@
-Viewport Unit Calculator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Viewport Unit Calculator
+
+Convert pixels to vw / vh percentages for common screen dimensions cleanly.
+Runs strictly offline on your computer.

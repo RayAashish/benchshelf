@@ -143,6 +143,22 @@ const SEARCH_CASES: SearchCase[] = [
   { query: "audio waveform image", expectedTop3: ["audio-waveform"] },
   { query: "speed up video", expectedTop3: ["video-speed"] },
   { query: "video screenshot frame", expectedTop3: ["video-frame"] },
+
+  // Wave D data, developer, text tools
+  { query: "analyze csv columns", expectedTop3: ["csv-analyzer"] },
+  { query: "json to typescript", expectedTop3: ["json-to-typescript"] },
+  { query: "compare two json objects", expectedTop3: ["json-diff"] },
+  { query: "encrypt text with password", expectedTop3: ["encrypt-text"] },
+  { query: "decrypt bsf1 message", expectedTop3: ["decrypt-text"] },
+  { query: "2fa totp code", expectedTop3: ["totp-generator"] },
+  { query: "chmod 755 permissions", expectedTop3: ["chmod-calculator"] },
+  { query: "subnet cidr calculator", expectedTop3: ["subnet-calculator"] },
+  { query: "clean tracking url utm", expectedTop3: ["url-cleaner", "utm-cleaner"] },
+  { query: "curl to fetch converter", expectedTop3: ["curl-converter"] },
+  { query: "format sql query", expectedTop3: ["sql-formatter"] },
+  { query: "html to markdown", expectedTop3: ["html-to-markdown"] },
+  { query: "extract emails from logs", expectedTop3: ["extract-emails"] },
+  { query: "standard deviation calculator", expectedTop3: ["standard-deviation"] },
 ];
 
 describe("search engine & synonym map", () => {

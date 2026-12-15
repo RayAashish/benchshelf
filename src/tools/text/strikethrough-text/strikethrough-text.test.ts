@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { styleUnicodeText } from "../../../core/engines/textToolsEngine";
 import { tool } from "./index";
 
-describe("text/strikethrough-text", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("strikethrough-text");
-    expect(tool.category).toBe("text");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Strikethrough Text", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(styleUnicodeText("ab", "strikethrough")).toBe("a\u0336b\u0336");
+    expect(() => styleUnicodeText("", "strikethrough")).toThrow();
+    expect(styleUnicodeText("x".repeat(500), "strikethrough").length).toBe(1000);
   });
 });

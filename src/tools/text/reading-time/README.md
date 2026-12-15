@@ -1,3 +1,4 @@
-Reading Time Estimator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Reading Time Estimator
+
+Estimate silent reading and out-loud speaking duration for speeches and articles.
+Runs strictly offline on your computer.

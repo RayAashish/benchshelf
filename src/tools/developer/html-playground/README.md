@@ -1,3 +1,4 @@
-HTML / CSS / JS Playground (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# HTML / CSS / JS Playground
+
+Preview sanitized HTML and Markdown layouts safely inside Benchshelf.
+Runs strictly offline on your computer.

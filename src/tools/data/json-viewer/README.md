@@ -1,3 +1,4 @@
-JSON Viewer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# JSON Viewer
+
+Explore raw JSON cleanly formatted with 2-space or 4-space indentation.
+Runs strictly offline on your computer.

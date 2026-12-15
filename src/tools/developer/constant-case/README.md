@@ -1,3 +1,4 @@
-Constant Case (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Constant Case
+
+Convert variables into SCREAMING_SNAKE_CASE environment constants.
+Runs strictly offline on your computer.

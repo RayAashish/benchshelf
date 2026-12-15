@@ -1,3 +1,4 @@
-Hex Decoder (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Hex Decoder
+
+Decode space-separated or compact hexadecimal byte strings back into UTF-8 text.
+Runs strictly offline on your computer.

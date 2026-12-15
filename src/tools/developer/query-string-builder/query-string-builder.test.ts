@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
+import { buildQueryStringFromLines } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/query-string-builder", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("query-string-builder");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Query String Builder", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(buildQueryStringFromLines("a=hello world\nb=2", "https://example.com")).toBe(
+      "https://example.com?a=hello+world&b=2"
+    );
+    expect(() => buildQueryStringFromLines("")).toThrow();
   });
 });

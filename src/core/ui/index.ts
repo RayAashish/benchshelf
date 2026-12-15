@@ -38,9 +38,15 @@ export { PdfTransformView } from "./PdfTransformView";
 export { PinButton } from "./PinButton";
 export { PlannedToolPlaceholder } from "./PlannedToolPlaceholder";
 export { PrimaryButton } from "./PrimaryButton";
+export { ReferenceToolView, type ReferenceRow } from "./ReferenceToolView";
 export { ResultBar } from "./ResultBar";
 export { SegmentedChoice, type SegmentedOption } from "./SegmentedChoice";
 export { StepLabel } from "./StepLabel";
 export { TextFileInputField } from "./TextFileInputField";
-export { ActiveToolProvider, ToolLayout, useActiveTool } from "./ToolLayout";
+export {
+  TextTransformView,
+  type ParamFieldDef,
+  type TextTransformResult,
+} from "./TextTransformView";
+export { ToolLayout, ActiveToolProvider, useActiveTool } from "./ToolLayout";
 export { TopBar } from "./TopBar";

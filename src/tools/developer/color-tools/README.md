@@ -1,3 +1,4 @@
-Color Picker (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Color Picker
+
+Inspect HEX, RGB, HSL, CMYK, and WCAG contrast ratios for any color value.
+Runs strictly offline on your computer.

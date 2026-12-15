@@ -1,3 +1,4 @@
-Key Pair Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Key Pair Generator
+
+Generate local ECDSA P-256 or RSA-2048 PEM public and private key pairs.
+Runs strictly offline on your computer.

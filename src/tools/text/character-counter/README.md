@@ -1,3 +1,4 @@
-Character Counter (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Character Counter
+
+Count total characters, characters without spaces, bytes, words, and lines.
+Runs strictly offline on your computer.

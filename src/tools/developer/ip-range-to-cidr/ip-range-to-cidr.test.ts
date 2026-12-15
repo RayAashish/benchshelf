@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
+import { ipRangeToCidrList } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/ip-range-to-cidr", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("ip-range-to-cidr");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("IP Range to CIDR", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(ipRangeToCidrList("192.168.1.0", "192.168.1.255")).toBe("192.168.1.0/24");
+    expect(() => ipRangeToCidrList("192.168.1.10", "192.168.1.1")).toThrow();
   });
 });

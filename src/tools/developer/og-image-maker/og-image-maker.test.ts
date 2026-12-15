@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { buildOgImageSvg } from "../../../core/engines/devWebSqlEngine";
 import { tool } from "./index";
 
-describe("developer/og-image-maker", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("og-image-maker");
-    expect(tool.category).toBe("developer");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("OG Image Maker", () => {
+  it("runs accurately, handles validation errors, and respects offline safety", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const svg = buildOgImageSvg("Hello", "Local tools", "#2F5BEA");
+    expect(svg).toContain('width="1200" height="630"');
+    expect(() => buildOgImageSvg("Hi", "Sub", "badcolor")).toThrow();
   });
 });

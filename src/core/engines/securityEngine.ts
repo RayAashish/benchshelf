@@ -215,3 +215,201 @@ export async function stripImageExif(
 
   throw new Error("Image metadata removal requires the desktop app or a browser canvas.");
 }
+
+const ENCRYPTED_TEXT_PREFIX = "BSF1";
+const ENCRYPTED_MAGIC = new Uint8Array([0x42, 0x53, 0x46, 0x31]); // "BSF1"
+const PBKDF2_ITERATIONS = 310_000;
+
+function toStrictBuffer(bytes: Uint8Array): ArrayBuffer {
+  const copy = new Uint8Array(bytes.byteLength);
+  copy.set(bytes);
+  return copy.buffer;
+}
+
+/**
+ * Raw AES-256-GCM encryption/decryption primitive (also directly testable against NIST CAVP vectors).
+ */
+export async function rawAes256GcmEncrypt(
+  keyBytes: Uint8Array,
+  ivBytes: Uint8Array,
+  plaintext: Uint8Array,
+  aad?: Uint8Array
+): Promise<Uint8Array> {
+  if (keyBytes.length !== 32) {
+    throw new Error("AES-256-GCM requires a 32-byte key.");
+  }
+  const key = await crypto.subtle.importKey("raw", toStrictBuffer(keyBytes), "AES-GCM", false, [
+    "encrypt",
+  ]);
+  const params: AesGcmParams = {
+    name: "AES-GCM",
+    iv: toStrictBuffer(ivBytes),
+    tagLength: 128,
+    ...(aad ? { additionalData: toStrictBuffer(aad) } : {}),
+  };
+  const ct = await crypto.subtle.encrypt(params, key, toStrictBuffer(plaintext));
+  return new Uint8Array(ct);
+}
+
+export async function rawAes256GcmDecrypt(
+  keyBytes: Uint8Array,
+  ivBytes: Uint8Array,
+  ciphertextWithTag: Uint8Array,
+  aad?: Uint8Array
+): Promise<Uint8Array> {
+  if (keyBytes.length !== 32) {
+    throw new Error("AES-256-GCM requires a 32-byte key.");
+  }
+  const key = await crypto.subtle.importKey("raw", toStrictBuffer(keyBytes), "AES-GCM", false, [
+    "decrypt",
+  ]);
+  const params: AesGcmParams = {
+    name: "AES-GCM",
+    iv: toStrictBuffer(ivBytes),
+    tagLength: 128,
+    ...(aad ? { additionalData: toStrictBuffer(aad) } : {}),
+  };
+  const pt = await crypto.subtle.decrypt(params, key, toStrictBuffer(ciphertextWithTag));
+  return new Uint8Array(pt);
+}
+
+async function deriveAesKeyFromPassword(
+  password: string,
+  salt: Uint8Array,
+  iterations = PBKDF2_ITERATIONS
+): Promise<Uint8Array> {
+  const baseKey = await crypto.subtle.importKey(
+    "raw",
+    toStrictBuffer(new TextEncoder().encode(password)),
+    "PBKDF2",
+    false,
+    ["deriveBits"]
+  );
+  const bits = await crypto.subtle.deriveBits(
+    {
+      name: "PBKDF2",
+      hash: "SHA-256",
+      salt: toStrictBuffer(salt),
+      iterations,
+    },
+    baseKey,
+    256
+  );
+  return new Uint8Array(bits);
+}
+
+function bytesToUrlSafeB64(bytes: Uint8Array): string {
+  let bin = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) {
+    bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  }
+  return btoa(bin).replaceAll("+", "-").replaceAll("/", "_").replace(/=+$/, "");
+}
+
+function urlSafeB64ToBytes(raw: string): Uint8Array {
+  const std = raw.replaceAll("-", "+").replaceAll("_", "/");
+  const padded = std.padEnd(Math.ceil(std.length / 4) * 4, "=");
+  const bin = atob(padded);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i += 1) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
+/**
+ * Encrypts binary bytes with PBKDF2-SHA256 (310k rounds) + AES-256-GCM authenticated encryption.
+ * Stored format: `BSF1` (4B) || iterations uint32BE (4B) || salt (16B) || iv (12B) || ciphertext+tag.
+ */
+export async function encryptBytesAesGcm(
+  plaintext: Uint8Array,
+  password: string,
+  iterations = PBKDF2_ITERATIONS
+): Promise<Uint8Array> {
+  if (!password) {
+    throw new Error("Please enter a password before encrypting.");
+  }
+  if (plaintext.byteLength === 0) {
+    throw new Error("There is no data to encrypt.");
+  }
+  const salt = new Uint8Array(16);
+  const iv = new Uint8Array(12);
+  crypto.getRandomValues(salt);
+  crypto.getRandomValues(iv);
+
+  const key = await deriveAesKeyFromPassword(password, salt, iterations);
+  const aad = new Uint8Array(8);
+  aad.set(ENCRYPTED_MAGIC, 0);
+  new DataView(aad.buffer).setUint32(4, iterations, false);
+
+  const ct = await rawAes256GcmEncrypt(key, iv, plaintext, aad);
+  const packet = new Uint8Array(8 + 16 + 12 + ct.byteLength);
+  packet.set(aad, 0);
+  packet.set(salt, 8);
+  packet.set(iv, 24);
+  packet.set(ct, 36);
+  return packet;
+}
+
+export async function decryptBytesAesGcm(
+  packet: Uint8Array,
+  password: string
+): Promise<Uint8Array> {
+  if (!password) {
+    throw new Error("Please enter the password that encrypted this data.");
+  }
+  if (packet.byteLength < 53) {
+    throw new Error("That does not look like an encrypted Benchshelf payload.");
+  }
+  for (let i = 0; i < 4; i += 1) {
+    if (packet[i] !== ENCRYPTED_MAGIC[i]) {
+      throw new Error("That file does not have a valid Benchshelf BSF1 encryption header.");
+    }
+  }
+  const aad = packet.subarray(0, 8);
+  const iterations = new DataView(packet.buffer, packet.byteOffset, packet.byteLength).getUint32(
+    4,
+    false
+  );
+  if (iterations < 10_000 || iterations > 2_000_000) {
+    throw new Error("Encrypted payload header is out of bounds.");
+  }
+  const salt = packet.subarray(8, 24);
+  const iv = packet.subarray(24, 36);
+  const ct = packet.subarray(36);
+  const key = await deriveAesKeyFromPassword(password, salt, iterations);
+  try {
+    return await rawAes256GcmDecrypt(key, iv, ct, aad);
+  } catch {
+    throw new Error("Incorrect password or damaged ciphertext — decryption failed.");
+  }
+}
+
+export async function encryptTextAesGcm(
+  plaintext: string,
+  password: string,
+  iterations = PBKDF2_ITERATIONS
+): Promise<string> {
+  if (!plaintext) {
+    throw new Error("Please enter text to encrypt.");
+  }
+  const packet = await encryptBytesAesGcm(
+    new TextEncoder().encode(plaintext),
+    password,
+    iterations
+  );
+  return `${ENCRYPTED_TEXT_PREFIX}:${bytesToUrlSafeB64(packet)}`;
+}
+
+export async function decryptTextAesGcm(envelope: string, password: string): Promise<string> {
+  const cleaned = envelope.trim();
+  if (!cleaned.startsWith(`${ENCRYPTED_TEXT_PREFIX}:`)) {
+    throw new Error("Encrypted text must start with the BSF1: prefix.");
+  }
+  let packet: Uint8Array;
+  try {
+    packet = urlSafeB64ToBytes(cleaned.slice(ENCRYPTED_TEXT_PREFIX.length + 1));
+  } catch {
+    throw new Error("Could not decode the encrypted Base64 payload.");
+  }
+  const pt = await decryptBytesAesGcm(packet, password);
+  return new TextDecoder("utf-8", { fatal: true }).decode(pt);
+}

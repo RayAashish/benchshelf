@@ -1,3 +1,4 @@
-XML Validator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# XML Validator
+
+Check XML syntax for unclosed tags, mismatched closing tags, or parse errors.
+Runs strictly offline on your computer.

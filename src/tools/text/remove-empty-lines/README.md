@@ -1,3 +1,4 @@
-Remove Empty Lines (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Remove Empty Lines
+
+Delete blank and whitespace-only lines from text lists cleanly.
+Runs strictly offline on your computer.

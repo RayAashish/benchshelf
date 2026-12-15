@@ -1,11 +1,16 @@
 import { describe, expect, it } from "vitest";
+import { csvToSql } from "../../../core/engines/dataToolsEngine";
 import { tool } from "./index";
 
-describe("data/csv-to-sql", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("csv-to-sql");
-    expect(tool.category).toBe("data");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("CSV To SQL", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const sql = csvToSql("id,name\n1,O'Neil", "people");
+    expect(sql).toContain("CREATE TABLE people");
+    expect(sql).toContain("'O''Neil'");
+    expect(() => csvToSql("only_header")).toThrow();
+    const big = ["id,n", ...Array.from({ length: 250 }, (_, i) => `${i},n${i}`)].join("\n");
+    expect(csvToSql(big, "t").split("INSERT INTO").length).toBe(251);
   });
 });

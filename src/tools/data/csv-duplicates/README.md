@@ -1,3 +1,4 @@
-CSV Duplicate Remover (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# CSV Duplicate Remover
+
+Find and remove duplicate rows from a CSV dataset while keeping headers intact.
+Runs strictly offline on your computer.

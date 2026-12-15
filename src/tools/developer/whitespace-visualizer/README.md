@@ -1,3 +1,4 @@
-Whitespace Visualizer (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Whitespace Visualizer
+
+Reveal hidden tabs, trailing spaces, and non-breaking spaces visibly inside pasted text.
+Runs strictly offline on your computer.

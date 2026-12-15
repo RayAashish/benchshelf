@@ -1,3 +1,4 @@
-Unicode Inspector (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Unicode Inspector
+
+Inspect the exact Unicode code point (U+XXXX), decimal value, and UTF-8 bytes of any symbol.
+Runs strictly offline on your computer.

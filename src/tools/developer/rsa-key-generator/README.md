@@ -1,3 +1,4 @@
-RSA Key Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# RSA Key Generator
+
+Create 2048-bit RSA public and private keys in standard PEM format offline.
+Runs strictly offline on your computer.

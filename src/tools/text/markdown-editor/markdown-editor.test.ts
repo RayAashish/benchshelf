@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { markdownToCleanHtml } from "../../../core/engines/textToolsEngine";
 import { tool } from "./index";
 
-describe("text/markdown-editor", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("markdown-editor");
-    expect(tool.category).toBe("text");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Markdown Editor", () => {
+  it("works accurately, validates bad input, and handles large datasets cleanly", async () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    expect(markdownToCleanHtml("## Hello\n*item*").html).toContain("<h2>");
+    expect(() => markdownToCleanHtml("")).toThrow();
+    expect(markdownToCleanHtml("# H\n".repeat(150)).html.length).toBeGreaterThan(500);
   });
 });

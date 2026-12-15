@@ -1,3 +1,4 @@
-Keyboard Inspector (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Keyboard Inspector
+
+Test physical laptop or external keyboard keys and inspect JS KeyboardEvent key/code values.
+Runs strictly offline on your computer.
