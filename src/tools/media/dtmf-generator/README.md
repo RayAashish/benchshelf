@@ -1,3 +1,4 @@
-DTMF Tone Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# DTMF Tone Generator
+
+Generate classic touch-tone phone dial sequences as playable WAV audio.
+Outputs stay strictly offline inside Benchshelf.

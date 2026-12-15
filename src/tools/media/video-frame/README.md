@@ -1,3 +1,4 @@
-Video Screenshot (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Video Screenshot
+
+Grab a crisp full-resolution still image from any exact timestamp in a video.
+Outputs stay strictly offline inside Benchshelf.

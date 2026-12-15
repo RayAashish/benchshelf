@@ -1,3 +1,4 @@
-Binaural Beats (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Binaural Beats
+
+Synthesize custom stereo binaural beats and download clean PCM WAV tracks offline.
+Outputs stay strictly offline inside Benchshelf.

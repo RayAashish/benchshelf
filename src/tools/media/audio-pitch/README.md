@@ -1,3 +1,4 @@
-Audio Pitch (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Audio Pitch
+
+Transpose audio up or down in semitones while keeping playback speed constant.
+Outputs stay strictly offline inside Benchshelf.

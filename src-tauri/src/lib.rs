@@ -10,6 +10,7 @@ pub fn run() {
             commands::files::read_file_bytes,
             commands::files::write_file_bytes,
             commands::files::write_file_unique_bytes,
+            commands::files::resolve_unique_output_path,
             commands::files::reveal_in_finder,
             commands::files::get_file_metadata,
             commands::files::zip_create,
@@ -31,6 +32,8 @@ pub fn run() {
             commands::security::sha256_file,
             commands::security::strip_exif,
             commands::media::media_process,
+            commands::media::media_probe,
+            commands::media::media_cancel,
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

@@ -101,6 +101,18 @@ pub fn write_file_unique_bytes(
     Ok(target.to_string_lossy().to_string())
 }
 
+/// Computes a non-overwriting path inside `dir` without modifying files yet (used by sidecars).
+#[tauri::command]
+pub fn resolve_unique_output_path(dir: String, file_name: String) -> Result<String, String> {
+    let dir_path = PathBuf::from(&dir);
+    if !dir_path.is_dir() {
+        return Err("That output folder does not exist.".to_string());
+    }
+    Ok(pick_non_overwriting_path(&dir_path, &file_name)
+        .to_string_lossy()
+        .to_string())
+}
+
 /// Reveals an existing local file in macOS Finder (or OS file manager).
 #[tauri::command]
 pub fn reveal_in_finder(path: String) -> Result<(), String> {

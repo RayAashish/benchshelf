@@ -1,3 +1,4 @@
-Audio Waveform (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Audio Waveform
+
+Turn any audio recording into a clean visual waveform image.
+Outputs stay strictly offline inside Benchshelf.

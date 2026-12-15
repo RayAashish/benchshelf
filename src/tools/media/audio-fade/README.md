@@ -1,3 +1,4 @@
-Audio Fade (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Audio Fade
+
+Add smooth fade-in and fade-out transitions to the start and end of audio.
+Outputs stay strictly offline inside Benchshelf.

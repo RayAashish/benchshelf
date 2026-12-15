@@ -367,4 +367,39 @@ test.describe("Benchshelf Round 2 UX, privacy, pinning, Command Palette, and Sec
 
     expect(blocked).toEqual([]);
   });
+
+  test("Wave C audio synth, waveform inspector, video-to-GIF, and recorder UI work offline", async ({
+    page,
+  }) => {
+    await page.addInitScript(() => {
+      window.localStorage.setItem("benchshelf.store.welcomeCompleted", "true");
+    });
+    const blocked = await installOfflineGuard(page);
+
+    // Binaural beats WAV synthesis offline
+    await page.goto("/#/tool/binaural-beats");
+    await page.getByRole("button", { name: "Try an example" }).click();
+    await page.getByRole("button", { name: "Generate WAV audio" }).click();
+    await expect(page.getByRole("status")).toContainText("WAV");
+
+    // Audio waveform inspector on real sample.mp3 fixture
+    await page.goto("/#/tool/audio-waveform");
+    await page.locator('input[type="file"]').setInputFiles(path.join(fixturesDir, "sample.mp3"));
+    await page.getByRole("button", { name: "Draw waveform" }).click();
+    await expect(page.getByRole("status")).toContainText("Waveform ready");
+
+    // Video to GIF on real sample.mp4 fixture
+    await page.goto("/#/tool/video-to-gif");
+    await page.locator('input[type="file"]').setInputFiles(path.join(fixturesDir, "sample.mp4"));
+    await page.getByRole("button", { name: "Convert to GIF" }).click();
+    await expect(page.getByRole("status")).toContainText("Done.");
+
+    // Recorder calm explicit-click surface + axe audit
+    await page.goto("/#/tool/voice-recorder");
+    await expect(page.getByRole("button", { name: "Start recording" })).toBeVisible();
+    const recAxe = await new AxeBuilder({ page }).analyze();
+    expect(recAxe.violations).toEqual([]);
+
+    expect(blocked).toEqual([]);
+  });
 });

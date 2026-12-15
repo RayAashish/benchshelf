@@ -695,4 +695,81 @@ export const SEARCH_SYNONYMS: SynonymEntry[] = [
     terms: ["pdf", "booklet", "n-up"],
     preferredIds: ["pdf-booklet", "pdf-n-up"],
   },
+
+  // Wave C additions: media (audio/video/recorders)
+  {
+    phrase: "mute video",
+    terms: ["mute", "video", "silent", "strip audio"],
+    preferredIds: ["mute-video"],
+  },
+  {
+    phrase: "remove audio from video",
+    terms: ["mute", "video", "audio"],
+    preferredIds: ["mute-video"],
+  },
+  {
+    phrase: "video to gif",
+    terms: ["video", "gif", "animated"],
+    preferredIds: ["video-to-gif", "gif-maker"],
+  },
+  {
+    phrase: "mp4 to gif",
+    terms: ["video", "gif", "mp4"],
+    preferredIds: ["video-to-gif"],
+  },
+  {
+    phrase: "join audio",
+    terms: ["audio", "joiner", "merge", "combine"],
+    preferredIds: ["audio-joiner"],
+  },
+  {
+    phrase: "merge mp3",
+    terms: ["audio", "joiner", "merge"],
+    preferredIds: ["audio-joiner"],
+  },
+  {
+    phrase: "cut audio",
+    terms: ["audio", "trim", "clip"],
+    preferredIds: ["audio-trim"],
+  },
+  {
+    phrase: "level audio loudness",
+    terms: ["normalize", "audio", "loudness"],
+    preferredIds: ["normalize-audio", "audio-volume"],
+  },
+  {
+    phrase: "cut silent pauses",
+    terms: ["remove", "silence", "audio"],
+    preferredIds: ["remove-silence"],
+  },
+  {
+    phrase: "voice memo recorder",
+    terms: ["voice", "recorder", "microphone"],
+    preferredIds: ["voice-recorder"],
+  },
+  {
+    phrase: "record webcam",
+    terms: ["webcam", "recorder", "camera", "video"],
+    preferredIds: ["webcam-recorder", "webcam-photo"],
+  },
+  {
+    phrase: "record screen",
+    terms: ["screen", "recorder", "capture"],
+    preferredIds: ["screen-recorder"],
+  },
+  {
+    phrase: "sound wave image",
+    terms: ["audio", "waveform", "wave"],
+    preferredIds: ["audio-waveform"],
+  },
+  {
+    phrase: "frequency spectrum",
+    terms: ["audio", "spectrogram", "frequency"],
+    preferredIds: ["audio-spectrogram"],
+  },
+  {
+    phrase: "video screenshot",
+    terms: ["video", "frame", "screenshot"],
+    preferredIds: ["video-frame", "video-frames"],
+  },
 ];

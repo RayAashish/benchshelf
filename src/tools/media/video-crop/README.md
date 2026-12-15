@@ -1,3 +1,4 @@
-Video Crop (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Video Crop
+
+Crop a rectangular area out of a video clip by width, height, and pixel offset.
+Outputs stay strictly offline inside Benchshelf.

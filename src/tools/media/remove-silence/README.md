@@ -1,3 +1,4 @@
-Remove Silence (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Remove Silence
+
+Trim quiet pauses and dead air out of voice memos and recordings.
+Outputs stay strictly offline inside Benchshelf.

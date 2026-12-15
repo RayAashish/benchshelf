@@ -1,3 +1,4 @@
-Stereo to Mono (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+# Stereo to Mono
+
+Mix two-channel stereo audio down into a smaller single-channel mono track.
+Outputs stay strictly offline inside Benchshelf.
