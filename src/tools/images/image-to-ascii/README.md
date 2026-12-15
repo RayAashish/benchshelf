@@ -1,3 +1,3 @@
-Image To ASCII (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image To ASCII maps pixel brightness to fixed-width monospace ASCII characters offline.
+Inputs: JPG, PNG, or WebP image.
+Outputs: Monospace ASCII text preview and .txt download.

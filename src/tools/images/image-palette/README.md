@@ -1,3 +1,3 @@
-Image Palette (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Palette builds a labelled PNG colour-palette strip and CSS variables from any photo.
+Inputs: JPG, PNG, or WebP image.
+Outputs: Printable PNG palette card and CSS variables.

@@ -1,3 +1,3 @@
-Image Dimensions (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Dimensions reads exact pixel sizes, aspect ratio, megapixels, and DPI offline.
+Inputs: JPG, PNG, WebP, GIF, or BMP image.
+Outputs: Instant local size and print summary.

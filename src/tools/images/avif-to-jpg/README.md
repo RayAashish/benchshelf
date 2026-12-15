@@ -1,3 +1,3 @@
-AVIF To JPG (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+AVIF To JPG converts AVIF photos into universally supported JPG files offline.
+Inputs: AVIF images.
+Outputs: JPG image.

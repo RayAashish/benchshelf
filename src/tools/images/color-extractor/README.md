@@ -1,3 +1,3 @@
-Color Extractor (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Color Extractor finds dominant HEX and RGB colours from images completely offline.
+Inputs: JPG, PNG, or WebP image.
+Outputs: Interactive HEX/RGB swatch cards and JSON export.

@@ -1,11 +1,23 @@
+import fs from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { tool } from "./index";
+import { detectImageFormat } from "../../../core/engines/imageEngine";
+import { resizeOneForBatch, tool } from "./index";
 
-describe("images/batch-resize", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("batch-resize");
-    expect(tool.category).toBe("images");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("Batch Resize", () => {
+  it("registers ready with complete guide and checks sample fixture", () => {
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+    const png = fs.readFileSync(path.join(process.cwd(), "tests/fixtures/sample.png"));
+    expect(detectImageFormat(png, "sample.png")).toBe("png");
+  });
+
+  it("rejects empty or invalid bytes cleanly", async () => {
+    await expect(
+      resizeOneForBatch(new Uint8Array([]), "empty.png", 400, undefined, true)
+    ).rejects.toThrow();
+    await expect(
+      resizeOneForBatch(new Uint8Array([1, 2]), "bad.bin", 400, undefined, true)
+    ).rejects.toThrow();
   });
 });

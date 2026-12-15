@@ -1,3 +1,3 @@
-Circle Crop (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Circle Crop masks images cleanly into a transparent circle PNG.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Circular transparent PNG.

@@ -43,25 +43,26 @@ function tokenizeNormalized(text: string): string[] {
     .map(singularizeToken);
 }
 
-function levenshtein(a: string, b: string): number {
+function damerauLevenshtein(a: string, b: string): number {
   if (a === b) return 0;
-  if (!a.length) return b.length;
-  if (!b.length) return a.length;
-  const dp = new Array(b.length + 1).fill(0).map((_, i) => i);
-  for (let i = 1; i <= a.length; i++) {
-    let prev = i - 1;
-    dp[0] = i;
-    for (let j = 1; j <= b.length; j++) {
-      const temp = dp[j];
-      if (a[i - 1] === b[j - 1]) {
-        dp[j] = prev;
-      } else {
-        dp[j] = Math.min(prev, dp[j], dp[j - 1]) + 1;
+  const al = a.length;
+  const bl = b.length;
+  if (!al) return bl;
+  if (!bl) return al;
+  const dp: number[][] = Array.from({ length: al + 1 }, () => new Array<number>(bl + 1).fill(0));
+  for (let i = 0; i <= al; i++) dp[i][0] = i;
+  for (let j = 0; j <= bl; j++) dp[0][j] = j;
+  for (let i = 1; i <= al; i++) {
+    for (let j = 1; j <= bl; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      let val = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        val = Math.min(val, dp[i - 2][j - 2] + 1);
       }
-      prev = temp;
+      dp[i][j] = val;
     }
   }
-  return dp[b.length];
+  return dp[al][bl];
 }
 
 function expandSynonyms(
@@ -80,10 +81,13 @@ function expandSynonyms(
     const phraseTokens = tokenizeNormalized(entry.phrase);
     const matched =
       normQuery.includes(phraseNorm) ||
+      (phraseTokens.length > 1 && phraseTokens.every((pt) => queryTokens.includes(pt))) ||
       (phraseTokens.length === 1 &&
         queryTokens.some(
           (qt) =>
-            qt === phraseTokens[0] || (qt.length >= 4 && levenshtein(qt, phraseTokens[0]) <= 1)
+            qt === phraseTokens[0] ||
+            ((qt.length >= 4 || (qt.length === 3 && phraseTokens[0].length === 3)) &&
+              damerauLevenshtein(qt, phraseTokens[0]) <= 1)
         ));
     if (matched) {
       for (const term of entry.terms) {
@@ -285,9 +289,11 @@ export function rankTools(
         matchedQueryTokens++;
         score += 75;
       } else if (
-        qt.length >= 4 &&
-        [...nameTokens, ...keyTokens].some(
-          (cand) => levenshtein(qt, cand) <= (qt.length >= 7 ? 2 : 1)
+        (qt.length >= 4 || qt.length === 3) &&
+        [...nameTokens, ...keyTokens].some((cand) =>
+          qt.length === 3
+            ? cand.length === 3 && damerauLevenshtein(qt, cand) <= 1
+            : damerauLevenshtein(qt, cand) <= (qt.length >= 7 ? 2 : 1)
         )
       ) {
         fuzzyTokenHits++;

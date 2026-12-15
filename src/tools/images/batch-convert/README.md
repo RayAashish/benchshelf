@@ -1,3 +1,3 @@
-Batch Convert (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Batch Convert converts multiple photos between JPG, PNG, and WebP locally.
+Inputs: Multiple JPG, PNG, WebP, BMP, or GIF images.
+Outputs: ZIP archive of converted files.

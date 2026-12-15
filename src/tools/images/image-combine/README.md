@@ -1,3 +1,3 @@
-Image Combine (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Combine joins multiple photos horizontally, vertically, or in a grid.
+Inputs: Multiple PNG, JPG, or WebP files.
+Outputs: Combined PNG image.

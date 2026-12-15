@@ -1671,7 +1671,7 @@
       "slug": "app-icon-generator",
       "name": "App Icon Generator",
       "path": "src/tools/images/app-icon-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1679,7 +1679,7 @@
       "slug": "avif-to-jpg",
       "name": "AVIF To JPG",
       "path": "src/tools/images/avif-to-jpg",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1687,7 +1687,7 @@
       "slug": "avif-to-png",
       "name": "AVIF To PNG",
       "path": "src/tools/images/avif-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1703,7 +1703,7 @@
       "slug": "batch-compress",
       "name": "Batch Compress",
       "path": "src/tools/images/batch-compress",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1711,7 +1711,7 @@
       "slug": "batch-convert",
       "name": "Batch Convert",
       "path": "src/tools/images/batch-convert",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1719,7 +1719,7 @@
       "slug": "batch-crop",
       "name": "Batch Crop",
       "path": "src/tools/images/batch-crop",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1727,7 +1727,7 @@
       "slug": "batch-images",
       "name": "Batch Images",
       "path": "src/tools/images/batch-images",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1735,7 +1735,7 @@
       "slug": "batch-resize",
       "name": "Batch Resize",
       "path": "src/tools/images/batch-resize",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1743,7 +1743,7 @@
       "slug": "batch-rotate",
       "name": "Batch Rotate",
       "path": "src/tools/images/batch-rotate",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1759,7 +1759,7 @@
       "slug": "bmp-to-png",
       "name": "BMP To PNG",
       "path": "src/tools/images/bmp-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1775,7 +1775,7 @@
       "slug": "circle-crop",
       "name": "Circle Crop",
       "path": "src/tools/images/circle-crop",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1791,7 +1791,7 @@
       "slug": "color-extractor",
       "name": "Color Extractor",
       "path": "src/tools/images/color-extractor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1807,7 +1807,7 @@
       "slug": "contact-sheet",
       "name": "Contact Sheet",
       "path": "src/tools/images/contact-sheet",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1871,7 +1871,7 @@
       "slug": "gif-frames",
       "name": "GIF Frames",
       "path": "src/tools/images/gif-frames",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1879,7 +1879,7 @@
       "slug": "gif-maker",
       "name": "GIF Maker",
       "path": "src/tools/images/gif-maker",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1887,7 +1887,7 @@
       "slug": "gif-to-png",
       "name": "GIF To PNG",
       "path": "src/tools/images/gif-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1927,7 +1927,7 @@
       "slug": "image-border",
       "name": "Image Border",
       "path": "src/tools/images/image-border",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1943,7 +1943,7 @@
       "slug": "image-combine",
       "name": "Image Combine",
       "path": "src/tools/images/image-combine",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1951,7 +1951,7 @@
       "slug": "image-compare",
       "name": "Image Compare",
       "path": "src/tools/images/image-compare",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1983,7 +1983,7 @@
       "slug": "image-dimensions",
       "name": "Image Dimensions",
       "path": "src/tools/images/image-dimensions",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2007,7 +2007,7 @@
       "slug": "image-flip",
       "name": "Image Flip",
       "path": "src/tools/images/image-flip",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2015,7 +2015,7 @@
       "slug": "image-metadata",
       "name": "Image Metadata",
       "path": "src/tools/images/image-metadata",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2031,7 +2031,7 @@
       "slug": "image-palette",
       "name": "Image Palette",
       "path": "src/tools/images/image-palette",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2047,7 +2047,7 @@
       "slug": "image-redact",
       "name": "Image Redact",
       "path": "src/tools/images/image-redact",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2071,7 +2071,7 @@
       "slug": "image-split",
       "name": "Image Split",
       "path": "src/tools/images/image-split",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2079,7 +2079,7 @@
       "slug": "image-to-ascii",
       "name": "Image To ASCII",
       "path": "src/tools/images/image-to-ascii",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2095,7 +2095,7 @@
       "slug": "image-to-ico",
       "name": "Image to ICO",
       "path": "src/tools/images/image-to-ico",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2103,7 +2103,7 @@
       "slug": "image-transform",
       "name": "Image Transform",
       "path": "src/tools/images/image-transform",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2111,7 +2111,7 @@
       "slug": "image-viewer",
       "name": "Image Viewer",
       "path": "src/tools/images/image-viewer",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2143,7 +2143,7 @@
       "slug": "jpg-to-webp",
       "name": "JPG To WebP",
       "path": "src/tools/images/jpg-to-webp",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2263,7 +2263,7 @@
       "slug": "png-to-webp",
       "name": "PNG To WebP",
       "path": "src/tools/images/png-to-webp",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2287,7 +2287,7 @@
       "slug": "remove-metadata",
       "name": "Remove Metadata",
       "path": "src/tools/images/remove-metadata",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2303,7 +2303,7 @@
       "slug": "rounded-corners",
       "name": "Rounded Corners",
       "path": "src/tools/images/rounded-corners",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2311,7 +2311,7 @@
       "slug": "screenshot-stitch-horizontal",
       "name": "Screenshot Stitch Horizontal",
       "path": "src/tools/images/screenshot-stitch-horizontal",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2319,7 +2319,7 @@
       "slug": "screenshot-stitch-vertical",
       "name": "Screenshot Stitch Vertical",
       "path": "src/tools/images/screenshot-stitch-vertical",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2351,7 +2351,7 @@
       "slug": "signature-extractor",
       "name": "Signature Extractor",
       "path": "src/tools/images/signature-extractor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2367,7 +2367,7 @@
       "slug": "sprite-sheet-generator",
       "name": "Sprite Sheet Generator",
       "path": "src/tools/images/sprite-sheet-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2375,7 +2375,7 @@
       "slug": "svg-to-png",
       "name": "SVG to PNG",
       "path": "src/tools/images/svg-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2383,7 +2383,7 @@
       "slug": "text-favicon",
       "name": "Letter / Emoji Favicon",
       "path": "src/tools/images/text-favicon",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2423,7 +2423,7 @@
       "slug": "webp-to-png",
       "name": "WebP To PNG",
       "path": "src/tools/images/webp-to-png",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4556,5 +4556,5 @@
     }
   ],
   "v2Count": 10,
-  "readyCount": 87
+  "readyCount": 127
 }

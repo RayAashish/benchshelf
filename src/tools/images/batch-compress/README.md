@@ -1,3 +1,3 @@
-Batch Compress (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Batch Compress shrinks multiple photos locally and bundles outputs into one ZIP file.
+Inputs: Multiple JPG, PNG, or WebP images.
+Outputs: ZIP archive of compressed images.

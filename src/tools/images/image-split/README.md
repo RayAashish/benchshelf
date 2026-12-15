@@ -1,3 +1,3 @@
-Image Split (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Split slices photos cleanly into equal rows and columns inside a ZIP.
+Inputs: JPG, PNG, or WebP images.
+Outputs: ZIP archive of PNG grid tiles.

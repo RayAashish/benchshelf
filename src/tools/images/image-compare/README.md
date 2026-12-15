@@ -1,3 +1,3 @@
-Image Compare (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Compare overlays two images with a split-screen slider and size readout.
+Inputs: Two JPG, PNG, or WebP images.
+Outputs: Interactive split comparison.

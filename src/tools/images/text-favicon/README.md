@@ -1,3 +1,3 @@
-Letter / Emoji Favicon (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Letter / Emoji Favicon builds scalable SVG and 512px PNG monogram icons locally.
+Inputs: Short text or emoji, colours, corner radius.
+Outputs: SVG file or 512×512 PNG file.

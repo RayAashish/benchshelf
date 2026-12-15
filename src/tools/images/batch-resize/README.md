@@ -1,3 +1,3 @@
-Batch Resize (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Batch Resize scales multiple photos proportionally offline into a ZIP.
+Inputs: Multiple JPG, PNG, WebP, or BMP files.
+Outputs: ZIP archive of resized images.

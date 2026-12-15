@@ -84,7 +84,7 @@ const SEARCH_CASES: SearchCase[] = [
   { query: "put pdfs together", expectedTop3: ["pdf-merge"] },
   { query: "cut video clip", expectedTop3: ["video-trim"] },
   { query: "turn sideways photo", expectedTop3: ["image-rotate"] },
-  { query: "flip picture", expectedTop3: ["image-rotate"] },
+  { query: "flip picture", expectedTop3: ["image-flip", "image-rotate"] },
   { query: "picture to text", expectedTop3: ["ocr-image-to-text"] },
   { query: "extract text from image", expectedTop3: ["ocr-image-to-text"] },
   { query: "ocr", expectedTop3: ["ocr-image-to-text"] },

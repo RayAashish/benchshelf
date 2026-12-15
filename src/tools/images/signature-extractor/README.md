@@ -1,3 +1,3 @@
-Signature Extractor (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Signature Extractor crops ink signatures off white paper into transparent PNGs locally.
+Inputs: JPG, PNG, or WebP photo or scan of signature.
+Outputs: Transparent tightly cropped PNG signature.

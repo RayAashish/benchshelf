@@ -1,3 +1,3 @@
-Batch Rotate (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Batch Rotate rotates or flips multiple images simultaneously offline into a ZIP.
+Inputs: Multiple JPG, PNG, or WebP files.
+Outputs: ZIP archive of rotated images.

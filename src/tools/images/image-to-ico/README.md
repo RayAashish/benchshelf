@@ -1,3 +1,3 @@
-Image to ICO (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image to ICO packs PNG, JPG, or WebP graphics into multi-size Windows .ico files.
+Inputs: Square PNG, JPG, or WebP image.
+Outputs: Multi-resolution .ico icon file.

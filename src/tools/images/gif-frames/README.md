@@ -1,3 +1,3 @@
-GIF Frames (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+GIF Frames extracts individual PNG frames from an animated GIF into a ZIP archive.
+Inputs: Animated GIF file.
+Outputs: ZIP archive of numbered PNG frames.

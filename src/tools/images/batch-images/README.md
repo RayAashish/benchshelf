@@ -1,3 +1,3 @@
-Batch Images (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Batch Images applies resize, compression, and format conversion to bulk images locally.
+Inputs: Multiple JPG, PNG, WebP, or BMP files.
+Outputs: ZIP archive of processed images.

@@ -1,11 +1,21 @@
+import fs from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
+import { convertAvifImage } from "../../../core/engines/imageEffectsEngine";
 import { tool } from "./index";
 
-describe("images/avif-to-jpg", () => {
-  it("exports planned tool contract matching manifest", () => {
-    expect(tool.id).toBe("avif-to-jpg");
-    expect(tool.category).toBe("images");
-    expect(tool.status).toBe("planned");
-    expect(tool.name.length).toBeGreaterThan(0);
+describe("AVIF To JPG", () => {
+  it("reads sample.avif fixture and exposes ready contract", () => {
+    const sample = fs.readFileSync(path.join(process.cwd(), "tests/fixtures/sample.avif"));
+    expect(sample.byteLength).toBeGreaterThan(20);
+    expect(tool.status).toBe("ready");
+    expect(tool.guide?.steps.length).toBeGreaterThanOrEqual(2);
+  });
+
+  it("rejects empty or truncated bytes cleanly", async () => {
+    await expect(convertAvifImage(new Uint8Array([]), "empty.avif", "jpg")).rejects.toThrow();
+    await expect(
+      convertAvifImage(new Uint8Array([1, 2, 3]), "short.avif", "jpg")
+    ).rejects.toThrow();
   });
 });

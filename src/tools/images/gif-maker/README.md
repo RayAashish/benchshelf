@@ -1,3 +1,3 @@
-GIF Maker (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+GIF Maker combines sequences of photos into looping GIF89a animations locally.
+Inputs: Multiple PNG, JPG, or WebP images.
+Outputs: Looping animated GIF file.

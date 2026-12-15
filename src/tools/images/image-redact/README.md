@@ -1,3 +1,3 @@
-Image Redact (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Image Redact blacks out private pixels or auto-detects emails and numbers offline.
+Inputs: PNG, JPG, or WebP screenshot/document photo.
+Outputs: Permanently redacted PNG image.

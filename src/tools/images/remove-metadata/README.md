@@ -1,3 +1,3 @@
-Remove Metadata (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Remove Metadata strips GPS, camera info, and EXIF/XMP metadata offline.
+Inputs: JPG, PNG, or WebP photos.
+Outputs: Clean metadata-free image copy.
