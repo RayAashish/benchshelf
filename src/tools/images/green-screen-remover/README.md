@@ -1,3 +1,3 @@
-Green Screen Remover (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Green Screen Remover strips green or custom backdrop colours into PNG transparency.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Transparent PNG.

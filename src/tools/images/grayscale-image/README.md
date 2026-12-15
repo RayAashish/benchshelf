@@ -1,3 +1,3 @@
-Grayscale Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Grayscale Image converts colour images to luminance-balanced black and white.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Grayscale image file.

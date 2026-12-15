@@ -1,3 +1,3 @@
-Gamma Correction (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Gamma Correction applies non-linear tonal curve lifting or darkening.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Gamma-corrected image.

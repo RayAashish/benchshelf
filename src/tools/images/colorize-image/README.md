@@ -1,3 +1,3 @@
-Colorize Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Colorize Image applies a monochrome colour wash weighted by pixel luminance.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Colorized image.

@@ -1,3 +1,3 @@
-Edge Detection (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Edge Detection highlights horizontal and vertical image contours with a Sobel operator.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Greyscale edge-map image.

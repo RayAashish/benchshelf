@@ -1,3 +1,3 @@
-Halftone Generator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Halftone Generator turns tonal brightness into proportional black print dots.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Halftone dot pattern image.

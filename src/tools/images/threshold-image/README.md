@@ -1,3 +1,3 @@
-Threshold Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Threshold Image binarizes images into pure black and pure white.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Pure B&W stencil image.

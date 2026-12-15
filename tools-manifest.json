@@ -1751,7 +1751,7 @@
       "slug": "blur-image",
       "name": "Blur Image",
       "path": "src/tools/images/blur-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1783,7 +1783,7 @@
       "slug": "color-blindness-simulator",
       "name": "Color Blindness Simulator",
       "path": "src/tools/images/color-blindness-simulator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1799,7 +1799,7 @@
       "slug": "colorize-image",
       "name": "Colorize Image",
       "path": "src/tools/images/colorize-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1823,7 +1823,7 @@
       "slug": "duotone-generator",
       "name": "Duotone Generator",
       "path": "src/tools/images/duotone-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1831,7 +1831,7 @@
       "slug": "edge-detection",
       "name": "Edge Detection",
       "path": "src/tools/images/edge-detection",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1839,7 +1839,7 @@
       "slug": "emboss-image",
       "name": "Emboss Image",
       "path": "src/tools/images/emboss-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1855,7 +1855,7 @@
       "slug": "film-grain",
       "name": "Film Grain",
       "path": "src/tools/images/film-grain",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1863,7 +1863,7 @@
       "slug": "gamma-correction",
       "name": "Gamma Correction",
       "path": "src/tools/images/gamma-correction",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1895,7 +1895,7 @@
       "slug": "grayscale-image",
       "name": "Grayscale Image",
       "path": "src/tools/images/grayscale-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1903,7 +1903,7 @@
       "slug": "green-screen-remover",
       "name": "Green Screen Remover",
       "path": "src/tools/images/green-screen-remover",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1911,7 +1911,7 @@
       "slug": "halftone-generator",
       "name": "Halftone Generator",
       "path": "src/tools/images/halftone-generator",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1919,7 +1919,7 @@
       "slug": "hue-shift",
       "name": "Hue Shift",
       "path": "src/tools/images/hue-shift",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1935,7 +1935,7 @@
       "slug": "image-color-blindness",
       "name": "Image Color Blindness",
       "path": "src/tools/images/image-color-blindness",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1991,7 +1991,7 @@
       "slug": "image-effects",
       "name": "Image Effects",
       "path": "src/tools/images/image-effects",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -1999,7 +1999,7 @@
       "slug": "image-filters",
       "name": "Image Filters",
       "path": "src/tools/images/image-filters",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2039,7 +2039,7 @@
       "slug": "image-pixelate",
       "name": "Image Pixelate",
       "path": "src/tools/images/image-pixelate",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2127,7 +2127,7 @@
       "slug": "invert-image",
       "name": "Invert Image",
       "path": "src/tools/images/invert-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2223,7 +2223,7 @@
       "slug": "photo-editor",
       "name": "Photo Editor",
       "path": "src/tools/images/photo-editor",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2231,7 +2231,7 @@
       "slug": "photo-to-sketch",
       "name": "Photo To Sketch",
       "path": "src/tools/images/photo-to-sketch",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2239,7 +2239,7 @@
       "slug": "pixel-art-maker",
       "name": "Pixel Art Maker",
       "path": "src/tools/images/pixel-art-maker",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2271,7 +2271,7 @@
       "slug": "posterize-image",
       "name": "Posterize Image",
       "path": "src/tools/images/posterize-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2295,7 +2295,7 @@
       "slug": "remove-white-background",
       "name": "Remove White Background",
       "path": "src/tools/images/remove-white-background",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2335,7 +2335,7 @@
       "slug": "sepia-filter",
       "name": "Sepia Filter",
       "path": "src/tools/images/sepia-filter",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2343,7 +2343,7 @@
       "slug": "sharpen-image",
       "name": "Sharpen Image",
       "path": "src/tools/images/sharpen-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2359,7 +2359,7 @@
       "slug": "solarize-image",
       "name": "Solarize Image",
       "path": "src/tools/images/solarize-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2391,7 +2391,7 @@
       "slug": "threshold-image",
       "name": "Threshold Image",
       "path": "src/tools/images/threshold-image",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -2399,7 +2399,7 @@
       "slug": "vignette-effect",
       "name": "Vignette Effect",
       "path": "src/tools/images/vignette-effect",
-      "tier": "planned",
+      "tier": "ready",
       "sharesEngineWith": null
     },
     {
@@ -4556,5 +4556,5 @@
     }
   ],
   "v2Count": 10,
-  "readyCount": 60
+  "readyCount": 87
 }

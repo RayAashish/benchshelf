@@ -1,3 +1,3 @@
-Sharpen Image (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Sharpen Image enhances fine edges and textures locally.
+Inputs: JPG, PNG, or WebP images.
+Outputs: Sharpened image file.

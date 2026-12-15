@@ -1,3 +1,3 @@
-Color Blindness Simulator (planned).
-Status: planned — hidden from the default UI and search until implemented.
-Inputs and outputs will follow the standard Benchshelf step layout.
+Color Blindness Simulator previews charts and UI graphics across CVD vision types locally.
+Inputs: PNG, JPG, or WebP images.
+Outputs: 2×2 comparison grid PNG or individual simulation PNG.
