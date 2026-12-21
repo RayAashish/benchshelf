@@ -113,7 +113,7 @@ pub fn resolve_unique_output_path(dir: String, file_name: String) -> Result<Stri
         .to_string())
 }
 
-/// Reveals an existing local file in macOS Finder (or OS file manager).
+/// Reveals an existing local file in the OS file manager (Finder, Explorer, or Linux file manager).
 #[tauri::command]
 pub fn reveal_in_finder(path: String) -> Result<(), String> {
     let target = Path::new(&path);
@@ -128,7 +128,26 @@ pub fn reveal_in_finder(path: String) -> Result<(), String> {
             .map_err(|e| format!("Could not open Finder: {e}"))?;
         Ok(())
     }
-    #[cfg(not(target_os = "macos"))]
+    #[cfg(target_os = "windows")]
+    {
+        use std::os::windows::process::CommandExt;
+        let sanitized = path.replace('"', "");
+        std::process::Command::new("explorer.exe")
+            .raw_arg(format!("/select,\"{sanitized}\""))
+            .spawn()
+            .map_err(|e| format!("Could not open File Explorer: {e}"))?;
+        Ok(())
+    }
+    #[cfg(target_os = "linux")]
+    {
+        let dir = target.parent().unwrap_or_else(|| Path::new("."));
+        std::process::Command::new("xdg-open")
+            .arg(dir)
+            .spawn()
+            .map_err(|e| format!("Could not open file manager: {e}"))?;
+        Ok(())
+    }
+    #[cfg(not(any(target_os = "macos", target_os = "windows", target_os = "linux")))]
     {
         let _ = target;
         Ok(())

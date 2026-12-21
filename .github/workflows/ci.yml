@@ -14,10 +14,12 @@ jobs:
       matrix:
         os:
           - macos-15-intel
-          # Phase 2 cross-platform targets (uncomment to enable):
-          # - windows-latest
-          # - ubuntu-latest
+          - windows-latest
+          - ubuntu-latest
     runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
 
     steps:
       - name: Checkout repository
@@ -50,11 +52,22 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-cargo-
 
-      - name: Install Linux dependencies (when Ubuntu enabled)
+      - name: Install Linux dependencies
         if: runner.os == 'Linux'
         run: |
           sudo apt-get update
-          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf
+          sudo apt-get install -y \
+            libwebkit2gtk-4.1-dev \
+            build-essential \
+            curl \
+            wget \
+            file \
+            libxdo-dev \
+            libssl-dev \
+            libayatana-appindicator3-dev \
+            librsvg2-dev \
+            patchelf \
+            xdg-utils
 
       - name: Install frontend dependencies
         run: pnpm install --frozen-lockfile || pnpm install
@@ -83,7 +96,12 @@ jobs:
           cargo test --manifest-path src-tauri/Cargo.toml
 
       - name: Install Playwright Chromium
-        run: pnpm exec playwright install chromium
+        run: |
+          if [ "${{ runner.os }}" = "Linux" ]; then
+            pnpm exec playwright install --with-deps chromium
+          else
+            pnpm exec playwright install chromium
+          fi
 
       - name: Run Playwright offline & accessibility suite
         run: pnpm test:e2e

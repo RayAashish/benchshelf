@@ -1,7 +1,7 @@
 {
   "name": "benchshelf",
   "private": true,
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Everything works on your computer. Your files are never uploaded. 100% local desktop tools.",
   "type": "module",
   "license": "MIT",

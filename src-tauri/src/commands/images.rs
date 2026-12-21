@@ -892,8 +892,14 @@ pub fn run_convert_avif(bytes: &[u8], format: &str) -> Result<ImageProcessResult
     }
     args.push(out_path.to_string_lossy().to_string());
 
-    let output = std::process::Command::new(ffmpeg)
-        .args(&args)
+    let mut cmd = std::process::Command::new(ffmpeg);
+    cmd.args(&args);
+    #[cfg(windows)]
+    {
+        use std::os::windows::process::CommandExt;
+        cmd.creation_flags(0x0800_0000);
+    }
+    let output = cmd
         .output()
         .map_err(|e| format!("Could not launch bundled ffmpeg: {e}"))?;
     if !output.status.success() || !out_path.exists() {

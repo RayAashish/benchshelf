@@ -1002,21 +1002,29 @@ export async function convertHeicImage(
   const quality = Math.max(10, Math.min(100, options.quality ?? 90));
 
   if (isTauri()) {
-    const { invoke } = await import("@tauri-apps/api/core");
-    const res = await invoke<{ bytes: number[]; width: number; height: number; format: string }>(
-      "convert_heic_to_image",
-      {
-        bytes: Array.from(bytes),
-        format,
-        quality,
+    try {
+      const { invoke } = await import("@tauri-apps/api/core");
+      const res = await invoke<{ bytes: number[]; width: number; height: number; format: string }>(
+        "convert_heic_to_image",
+        {
+          bytes: Array.from(bytes),
+          format,
+          quality,
+        }
+      );
+      return {
+        bytes: new Uint8Array(res.bytes),
+        width: res.width,
+        height: res.height,
+        format: res.format === "png" ? "png" : "jpg",
+      };
+    } catch (err) {
+      // On Windows & Linux, fall back to the locally bundled libheif-js WASM decoder.
+      const msg = err instanceof Error ? err.message : String(err);
+      if (!msg.includes("only enabled on macOS")) {
+        throw err;
       }
-    );
-    return {
-      bytes: new Uint8Array(res.bytes),
-      width: res.width,
-      height: res.height,
-      format: res.format === "png" ? "png" : "jpg",
-    };
+    }
   }
 
   const libheifMod = await import("libheif-js/wasm-bundle");

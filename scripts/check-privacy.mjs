@@ -10,6 +10,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 
 const rootDir = process.cwd();
 
@@ -100,6 +101,21 @@ export function runPrivacyChecks(baseDir = rootDir) {
   }
   if (tauriConf?.plugins?.updater) {
     failures.push("tauri.conf.json must not configure an auto-updater.");
+  }
+  for (const osConfName of [
+    "tauri.macos.conf.json",
+    "tauri.windows.conf.json",
+    "tauri.linux.conf.json",
+  ]) {
+    const osConfPath = path.join(baseDir, "src-tauri", osConfName);
+    if (!fs.existsSync(osConfPath)) continue;
+    const osConf = JSON.parse(fs.readFileSync(osConfPath, "utf8"));
+    if (osConf?.app?.security?.csp) {
+      failures.push(`${osConfName} must not override tauri.conf.json CSP.`);
+    }
+    if (osConf?.plugins?.updater) {
+      failures.push(`${osConfName} must not configure an auto-updater.`);
+    }
   }
 
   // 4. Check capabilities/default.json permissions strictly against allowlist
@@ -228,7 +244,7 @@ export function runPrivacyChecks(baseDir = rootDir) {
   return failures;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   const failures = runPrivacyChecks(rootDir);
   if (failures.length > 0) {
     console.error("Privacy check failed:");

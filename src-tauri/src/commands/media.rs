@@ -362,8 +362,14 @@ pub fn probe_media_path(path: &str) -> Result<MediaProbeResult, String> {
     let meta =
         fs::metadata(path).map_err(|_| "Could not find the selected media file.".to_string())?;
     let ffmpeg = resolve_ffmpeg_binary()?;
-    let output = Command::new(&ffmpeg)
-        .args(["-hide_banner", "-i", path])
+    let mut cmd = Command::new(&ffmpeg);
+    cmd.args(["-hide_banner", "-i", path]);
+    #[cfg(windows)]
+    {
+        use std::os::windows::process::CommandExt;
+        cmd.creation_flags(0x0800_0000);
+    }
+    let output = cmd
         .output()
         .map_err(|e| format!("Could not inspect that media file with ffmpeg: {e}"))?;
     let stderr = String::from_utf8_lossy(&output.stderr);
@@ -867,8 +873,10 @@ fn kill_job_pid(pid: u32) {
     }
     #[cfg(windows)]
     {
+        use std::os::windows::process::CommandExt;
         let _ = Command::new("taskkill")
             .args(["/PID", &pid.to_string(), "/F"])
+            .creation_flags(0x0800_0000)
             .status();
     }
 }
@@ -886,6 +894,11 @@ fn run_ffmpeg_with_optional_progress(
         .args(args)
         .stdout(Stdio::piped())
         .stderr(Stdio::piped());
+    #[cfg(windows)]
+    {
+        use std::os::windows::process::CommandExt;
+        cmd.creation_flags(0x0800_0000);
+    }
 
     let mut child = cmd
         .spawn()

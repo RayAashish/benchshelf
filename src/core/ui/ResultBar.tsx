@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
 import { isTauri } from "../runtime/env";
-import { revealSavedFileInFinder, subscribeLastSavedPath } from "../runtime/fileTypes";
+import {
+  getRevealInFileManagerLabel,
+  revealSavedFileInFinder,
+  subscribeLastSavedPath,
+} from "../runtime/fileTypes";
 
 interface ResultBarProps {
   headline: string;
@@ -61,7 +65,7 @@ export function ResultBar({
             onClick={() => void revealSavedFileInFinder(trackedSavedPath)}
             className="min-h-[44px] cursor-pointer rounded-xl border border-[var(--success-border)] bg-[var(--surface)] px-3.5 py-2 text-sm font-medium text-[var(--text)] transition-colors hover:bg-[var(--surface-subtle)]"
           >
-            Show in Finder
+            {getRevealInFileManagerLabel()}
           </button>
         )}
         {secondaryActionLabel && onSecondaryAction && (

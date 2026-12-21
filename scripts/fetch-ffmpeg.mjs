@@ -63,8 +63,9 @@ for (const triple of targets) {
   const gzTemp = `${destPath}.gz.tmp`;
   console.log(`Downloading ${url}...`);
 
+  const curlBin = process.platform === "win32" ? "curl.exe" : "curl";
   try {
-    execFileSync("curl", ["-fL", "--retry", "3", "-o", gzTemp, url], { stdio: "inherit" });
+    execFileSync(curlBin, ["-fL", "--retry", "3", "-o", gzTemp, url], { stdio: "inherit" });
     const gzBuffer = fs.readFileSync(gzTemp);
     const binBuffer = zlib.gunzipSync(gzBuffer);
     fs.writeFileSync(destPath, binBuffer);

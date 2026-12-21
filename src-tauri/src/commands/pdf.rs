@@ -4,6 +4,8 @@ use std::collections::BTreeSet;
 use std::fs;
 use std::path::{Path, PathBuf};
 use std::process::Command;
+#[cfg(target_os = "linux")]
+use tauri::Manager;
 
 fn target_triple_suffix() -> &'static str {
     #[cfg(all(target_os = "macos", target_arch = "aarch64"))]
@@ -14,21 +16,50 @@ fn target_triple_suffix() -> &'static str {
     {
         "x86_64-apple-darwin"
     }
-    #[cfg(not(target_os = "macos"))]
+    #[cfg(all(target_os = "linux", target_arch = "x86_64"))]
+    {
+        "x86_64-unknown-linux-gnu"
+    }
+    #[cfg(all(target_os = "linux", target_arch = "aarch64"))]
+    {
+        "aarch64-unknown-linux-gnu"
+    }
+    #[cfg(all(target_os = "windows", target_arch = "x86_64"))]
+    {
+        "x86_64-pc-windows-msvc"
+    }
+    #[cfg(all(target_os = "windows", target_arch = "aarch64"))]
+    {
+        "aarch64-pc-windows-msvc"
+    }
+    #[cfg(not(any(
+        all(target_os = "macos", target_arch = "aarch64"),
+        all(target_os = "macos", target_arch = "x86_64"),
+        all(target_os = "linux", target_arch = "x86_64"),
+        all(target_os = "linux", target_arch = "aarch64"),
+        all(target_os = "windows", target_arch = "x86_64"),
+        all(target_os = "windows", target_arch = "aarch64"),
+    )))]
     {
         "unknown"
     }
 }
 
 pub fn resolve_qpdf_binary() -> Result<PathBuf, String> {
+    let exe_name = if cfg!(windows) { "qpdf.exe" } else { "qpdf" };
+    let triple_name = format!(
+        "qpdf-{}{}",
+        target_triple_suffix(),
+        if cfg!(windows) { ".exe" } else { "" }
+    );
+
     if let Ok(exe) = std::env::current_exe() {
         if let Some(dir) = exe.parent() {
-            let bundled = dir.join("qpdf");
+            let bundled = dir.join(exe_name);
             if bundled.exists() {
                 return Ok(bundled);
             }
-            let triple_name = format!("qpdf-{}", target_triple_suffix());
-            let sidecar_sibling = dir.join(triple_name);
+            let sidecar_sibling = dir.join(&triple_name);
             if sidecar_sibling.exists() {
                 return Ok(sidecar_sibling);
             }
@@ -37,7 +68,7 @@ pub fn resolve_qpdf_binary() -> Result<PathBuf, String> {
 
     let manifest_bin = Path::new(env!("CARGO_MANIFEST_DIR"))
         .join("binaries")
-        .join(format!("qpdf-{}", target_triple_suffix()));
+        .join(&triple_name);
     if manifest_bin.exists() {
         return Ok(manifest_bin);
     }
@@ -61,7 +92,40 @@ pub struct QpdfSecurityRequest {
     pub allow_extract: Option<bool>,
 }
 
+#[cfg(target_os = "linux")]
+fn find_linux_qpdf_lib_dir(app: Option<&tauri::AppHandle>, qpdf_bin: &Path) -> Option<PathBuf> {
+    let mut candidates: Vec<PathBuf> = Vec::new();
+    if let Some(handle) = app {
+        if let Ok(res_dir) = handle.path().resource_dir() {
+            candidates.push(res_dir.join("qpdf-lib"));
+        }
+    }
+    if let Some(bin_dir) = qpdf_bin.parent() {
+        candidates.push(bin_dir.join("qpdf-lib"));
+        candidates.push(bin_dir.join("lib"));
+        if let Some(prefix) = bin_dir.parent() {
+            candidates.push(prefix.join("lib/Benchshelf/qpdf-lib"));
+            candidates.push(prefix.join("lib/benchshelf/qpdf-lib"));
+        }
+    }
+    candidates.push(
+        Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("resources")
+            .join("qpdf-linux-lib"),
+    );
+    candidates
+        .into_iter()
+        .find(|p| p.is_dir() && p.join("libqpdf.so.30").exists())
+}
+
 pub fn run_qpdf_security(req: QpdfSecurityRequest) -> Result<Vec<u8>, String> {
+    run_qpdf_security_with_app(None, req)
+}
+
+pub fn run_qpdf_security_with_app(
+    app: Option<&tauri::AppHandle>,
+    req: QpdfSecurityRequest,
+) -> Result<Vec<u8>, String> {
     if req.bytes.is_empty() {
         return Err("That PDF file is empty.".to_string());
     }
@@ -157,8 +221,27 @@ pub fn run_qpdf_security(req: QpdfSecurityRequest) -> Result<Vec<u8>, String> {
         _ => return Err("Unsupported PDF security action.".to_string()),
     }
 
-    let output = Command::new(&qpdf)
-        .args(&args)
+    let mut cmd = Command::new(&qpdf);
+    cmd.args(&args);
+    #[cfg(target_os = "linux")]
+    if let Some(lib_dir) = find_linux_qpdf_lib_dir(app, &qpdf) {
+        let mut ld_path = lib_dir.to_string_lossy().to_string();
+        if let Some(existing) = std::env::var_os("LD_LIBRARY_PATH") {
+            if !existing.is_empty() {
+                ld_path.push(':');
+                ld_path.push_str(&existing.to_string_lossy());
+            }
+        }
+        cmd.env("LD_LIBRARY_PATH", ld_path);
+    }
+    #[cfg(not(target_os = "linux"))]
+    let _ = app;
+    #[cfg(windows)]
+    {
+        use std::os::windows::process::CommandExt;
+        cmd.creation_flags(0x0800_0000);
+    }
+    let output = cmd
         .output()
         .map_err(|e| format!("Could not launch local qpdf tool: {e}"))?;
 
@@ -399,8 +482,8 @@ pub fn run_inspect_pdf(bytes: &[u8]) -> Result<PdfInspectionResult, String> {
 }
 
 #[tauri::command]
-pub fn qpdf_security(req: QpdfSecurityRequest) -> Result<Vec<u8>, String> {
-    run_qpdf_security(req)
+pub fn qpdf_security(app: tauri::AppHandle, req: QpdfSecurityRequest) -> Result<Vec<u8>, String> {
+    run_qpdf_security_with_app(Some(&app), req)
 }
 
 #[tauri::command]

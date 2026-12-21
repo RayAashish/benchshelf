@@ -3,6 +3,18 @@
 All notable changes to Benchshelf are documented in this file.
 This project uses [Semantic Versioning](https://semver.org/).
 
+## [0.8.0] - 2026-12-21
+
+### Added
+
+- **Windows & Linux desktop builds & releases**: Enabled CI verification and GitHub Release installers across macOS (`.dmg`, Apple Silicon & Intel), Windows (`.msi` & `-setup.exe`, x64), and Linux (`.deb` & `.AppImage`, x64).
+- **Cross-platform sidecar bundling (`scripts/fetch-qpdf.mjs`, `tauri.{macos,windows,linux}.conf.json`)**: Split platform-specific resource bundling out of `tauri.conf.json`; Windows stages `qpdf.exe` plus `qpdf30.dll`/MSVC runtime DLLs next to the executable, and Linux stages `qpdf` plus dereferenced shared libraries loaded via `LD_LIBRARY_PATH` from `resource_dir()`.
+- **Cross-platform desktop integration**:
+  - `reveal_in_finder` opens File Explorer (`/select`) on Windows and `xdg-open` on Linux in addition to Finder on macOS, with OS-aware button text (`Show in Explorer` / `Show in folder` / `Show in Finder`).
+  - `convertHeicImage` automatically falls back to locally bundled `libheif-js` WebAssembly on Windows & Linux desktop apps.
+  - Added `CREATE_NO_WINDOW` when spawning `ffmpeg.exe`, `qpdf.exe`, and `taskkill` on Windows to eliminate console flashes.
+  - Fixed Windows backslash default-save path joining in `fileTypes.ts`, `curl.exe` usage in sidecar fetch scripts, and Windows `pathToFileURL` entrypoint detection in `scripts/check-privacy.mjs`.
+
 ## [0.7.0] - 2026-12-15
 
 ### Added

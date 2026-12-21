@@ -143,6 +143,20 @@ export function notifyLastSavedPath(savedPath: string | null) {
  * Resolves a native desktop save path honoring user settings ("Default save folder"
  * and "Ask where to save"), guaranteeing non-overwriting filenames.
  */
+function joinDefaultOutputPath(dir: string, fileName: string): string {
+  const sep = dir.includes("\\") ? "\\" : "/";
+  return `${dir.replace(/[\\/]+$/, "")}${sep}${fileName}`;
+}
+
+/** Returns OS-appropriate label for revealing a saved file in the system file manager. */
+export function getRevealInFileManagerLabel(): string {
+  if (typeof navigator === "undefined") return "Show in Finder";
+  const ua = `${navigator.platform ?? ""} ${navigator.userAgent ?? ""}`.toLowerCase();
+  if (ua.includes("win")) return "Show in Explorer";
+  if (ua.includes("linux")) return "Show in folder";
+  return "Show in Finder";
+}
+
 export async function resolveTargetOutputPath(suggestedName: string): Promise<string | null> {
   if (!isTauri()) return null;
   const safeName = suggestedName.trim() || "benchshelf-output";
@@ -157,7 +171,7 @@ export async function resolveTargetOutputPath(suggestedName: string): Promise<st
 
   const { save } = await import("@tauri-apps/plugin-dialog");
   const defaultPath = activeSavePrefs.defaultOutputDir
-    ? `${activeSavePrefs.defaultOutputDir.replace(/\/$/, "")}/${safeName}`
+    ? joinDefaultOutputPath(activeSavePrefs.defaultOutputDir, safeName)
     : safeName;
   const picked = await save({ defaultPath });
   return picked || null;
@@ -203,7 +217,7 @@ export async function saveOutputFile(
 
     const { save } = await import("@tauri-apps/plugin-dialog");
     const defaultPath = activeSavePrefs.defaultOutputDir
-      ? `${activeSavePrefs.defaultOutputDir.replace(/\/$/, "")}/${safeName}`
+      ? joinDefaultOutputPath(activeSavePrefs.defaultOutputDir, safeName)
       : safeName;
     const targetPath = await save({ defaultPath });
     if (!targetPath) return false;

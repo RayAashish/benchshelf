@@ -5,11 +5,6 @@ on:
     tags:
       - "v*"
   workflow_dispatch:
-    inputs:
-      enable_cross_platform:
-        description: "Enable experimental Windows and Linux release jobs"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -126,22 +121,58 @@ jobs:
           prerelease: false
           args: --target x86_64-apple-darwin
 
-  # Phase 2 Windows & Linux release jobs (disabled until cross-platform verification)
   release-windows:
-    name: Build Windows (Phase 2)
+    name: Build Windows (x64 .msi & .exe)
     needs: prepare-release
-    if: ${{ inputs.enable_cross_platform == true }}
     runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - uses: dtolnay/rust-toolchain@stable
-      - run: pnpm install
-      - run: node scripts/fetch-ffmpeg.mjs x86_64-pc-windows-msvc
-      - uses: tauri-apps/tauri-action@v0
+          cache: "pnpm"
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+
+      - name: Cache Cargo artifacts
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry/index/
+            ~/.cargo/registry/cache/
+            src-tauri/target/
+          key: ${{ runner.os }}-windows-cargo-${{ hashFiles('src-tauri/Cargo.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-windows-cargo-
+
+      - name: Install frontend dependencies
+        run: pnpm install --frozen-lockfile || pnpm install
+
+      - name: Stage local offline runtime assets and sidecars (Windows x64)
+        run: |
+          pnpm prepare:assets
+          node scripts/fetch-ffmpeg.mjs x86_64-pc-windows-msvc
+          pnpm fetch:qpdf
+          pnpm fetch:models
+
+      - name: Run privacy check before bundling
+        run: pnpm test:privacy
+
+      - name: Build and attach Windows installers (.msi & -setup.exe) with tauri-action
+        uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -149,25 +180,76 @@ jobs:
           releaseName: "Benchshelf ${{ github.ref_name }}"
           releaseDraft: false
           prerelease: false
+          args: --target x86_64-pc-windows-msvc
 
   release-linux:
-    name: Build Linux (Phase 2)
+    name: Build Linux (x64 .deb & .AppImage)
     needs: prepare-release
-    if: ${{ inputs.enable_cross_platform == true }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
+    env:
+      APPIMAGE_EXTRACT_AND_RUN: 1
+      NO_STRIP: true
+
     steps:
-      - uses: actions/checkout@v4
-      - run: |
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Linux Tauri dependencies
+        run: |
           sudo apt-get update
-          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+          sudo apt-get install -y \
+            libwebkit2gtk-4.1-dev \
+            build-essential \
+            curl \
+            wget \
+            file \
+            libxdo-dev \
+            libssl-dev \
+            libayatana-appindicator3-dev \
+            librsvg2-dev \
+            patchelf \
+            xdg-utils
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - uses: dtolnay/rust-toolchain@stable
-      - run: pnpm install
-      - run: node scripts/fetch-ffmpeg.mjs x86_64-unknown-linux-gnu
-      - uses: tauri-apps/tauri-action@v0
+          cache: "pnpm"
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-unknown-linux-gnu
+
+      - name: Cache Cargo artifacts
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry/index/
+            ~/.cargo/registry/cache/
+            src-tauri/target/
+          key: ${{ runner.os }}-linux-cargo-${{ hashFiles('src-tauri/Cargo.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-linux-cargo-
+
+      - name: Install frontend dependencies
+        run: pnpm install --frozen-lockfile || pnpm install
+
+      - name: Stage local offline runtime assets and sidecars (Linux x64)
+        run: |
+          pnpm prepare:assets
+          node scripts/fetch-ffmpeg.mjs x86_64-unknown-linux-gnu
+          pnpm fetch:qpdf
+          pnpm fetch:models
+
+      - name: Run privacy check before bundling
+        run: pnpm test:privacy
+
+      - name: Build and attach Linux packages (.deb & .AppImage) with tauri-action
+        uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -175,3 +257,4 @@ jobs:
           releaseName: "Benchshelf ${{ github.ref_name }}"
           releaseDraft: false
           prerelease: false
+          args: --target x86_64-unknown-linux-gnu

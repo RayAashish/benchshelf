@@ -24,8 +24,9 @@ if (fs.existsSync(destPath) && fs.statSync(destPath).size === EXPECTED_BYTES) {
 
 const tmpPath = `${destPath}.tmp`;
 console.log(`Downloading offline segmentation model (${MODEL_URL})...`);
+const curlBin = process.platform === "win32" ? "curl.exe" : "curl";
 try {
-  execFileSync("curl", ["-fL", "--retry", "3", "-o", tmpPath, MODEL_URL], { stdio: "inherit" });
+  execFileSync(curlBin, ["-fL", "--retry", "3", "-o", tmpPath, MODEL_URL], { stdio: "inherit" });
   const buf = fs.readFileSync(tmpPath);
   if (buf.byteLength !== EXPECTED_BYTES) {
     throw new Error(`Unexpected u2netp.onnx size: ${buf.byteLength} (expected ${EXPECTED_BYTES})`);

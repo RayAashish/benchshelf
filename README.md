@@ -8,10 +8,10 @@ A calm, simple desktop app for everyday file, photo, official-form, PDF, video, 
 
 ## Why Benchshelf?
 
-- **100% private & offline**: Every operation runs locally on your Mac using Rust and locally bundled engines (including offline OCR and HEIC decoding). Nothing ever leaves your computer. See [docs/PRIVACY.md](docs/PRIVACY.md).
+- **100% private & offline**: Every operation runs locally on your computer (macOS, Windows, or Linux) using Rust and locally bundled engines (including offline OCR and HEIC decoding). Nothing ever leaves your computer. See [docs/PRIVACY.md](docs/PRIVACY.md).
 - **Calm, obvious interface**: Drop any file on the home screen to see matching tools, pin up to 20 favourites, or press `⌘K` to search using everyday words and typos.
 - **Plain-language guides inside every tool**: Collapsible step-by-step instructions plus **"Try an example"** buttons on text/data/developer tools.
-- **579 ready tools in v0.7.0** (every single primary offline manifest entry across all 13 categories implemented, **24** Wave F extra tools logged in [docs/ADDITIONS.md](docs/ADDITIONS.md), plus 13 search aliases; `developer/http-client` stays excluded in [docs/EXCLUDED.md](docs/EXCLUDED.md)):
+- **579 ready tools in v0.8.0** (every single primary offline manifest entry across all 13 categories implemented, **24** Wave F extra tools logged in [docs/ADDITIONS.md](docs/ADDITIONS.md), plus 13 search aliases; `developer/http-client` stays excluded in [docs/EXCLUDED.md](docs/EXCLUDED.md)):
   - **Photos & Official Forms (106 ready)**: All 25+ pixel/colour filters (`blur`, `sharpen`, `grayscale`, `sepia`, `invert`, `posterize`, `solarize`, `threshold`, `edge`, `emboss`, `grain`, `gamma`, `hue`, `colorize`, `duotone`, `vignette`, `halftone`, `pixelate`, `pixel-art`, `sketch`, chroma key, white knockout, CVD simulation sheets, tone studio), all format converters (`JPG`, `PNG`, `WebP`, `BMP`, `GIF`, `AVIF`, `HEIC`, vector `SVG`, `.ico`, multi-platform app icons), animated GIF maker/extractor, 6 bulk ZIP batch pipelines, geometry/stitch/contact/sprite/poster-tiling sheets, colour extractors, offline OCR redaction, local webcam snapshot, and neural segmentation (`remove-background` via bundled `u2netp.onnx`), plus all official-form tools.
   - **PDF (61 ready)**: Full `pdf-inspector` / structure / page dimensions / fonts / colour spaces / attachments / word counter, visual thumbnail drag-and-drop organizer, interactive AcroForm **PDF Form Filler**, merge/split/extract/delete/blank-page removal/interleave/N-up/booklet imposition, stamps/Bates numbers/watermarks/metadata scrubber, signature pad + secure rasterized redaction, PDF compare diff, offline viewer/presenter, `text`/`Markdown`/`HTML`/`.docx`/`.pptx` converters, and AES-256 `qpdf` password security (`protect`, `unlock`, `restrict`, `change-password`).
   - **Video & Audio (37 ready)**: Compress/convert/trim/mute/crop/resize/rotate/speed/GIF/contact-sheet/frame/frames-ZIP video tools, audio converter/trimmer/joiner/volume/loudnorm/fade/speed/tempo/pitch-shift/reverse/silence-trimmer/stereo-to-mono, lossless `ffmpeg` **Media Metadata Editor**, stream inspectors (`media-info`, `audio-inspector`, `video-inspector`), waveform & spectrogram visualizers, offline WAV synths (`binaural-beats`, `dtmf-generator`, `frequency-sweep`), and explicit-click local voice/webcam/screen recorders.
@@ -36,20 +36,20 @@ A calm, simple desktop app for everyday file, photo, official-form, PDF, video, 
 
 ## Download
 
-Download the latest macOS installer (`.dmg`) from [GitHub Releases](https://github.com/RayAashish/benchshelf/releases/tag/v0.7.0):
+Download the latest installers for **macOS, Windows, and Linux** from [GitHub Releases](https://github.com/RayAashish/benchshelf/releases/tag/v0.8.0):
 
-- **Apple Silicon (M1 / M2 / M3 / M4)**: `Benchshelf_0.7.0_aarch64.dmg`
-- **Intel Mac (x86_64)**: `Benchshelf_0.7.0_x64.dmg`
+- **macOS (Apple Silicon — M1 / M2 / M3 / M4)**: `Benchshelf_0.8.0_aarch64.dmg`
+- **macOS (Intel — x86_64)**: `Benchshelf_0.8.0_x64.dmg`
+- **Windows (x64)**: `Benchshelf_0.8.0_x64_en-US.msi` or `Benchshelf_0.8.0_x64-setup.exe`
+- **Linux (x64)**: `Benchshelf_0.8.0_amd64.AppImage` or `Benchshelf_0.8.0_amd64.deb`
 
 Updates are manual downloads from GitHub Releases; Benchshelf never checks the network on its own.
 
-### Opening an unsigned build on macOS
+### Opening an unsigned build
 
-If a release is built without Apple notarization secrets, macOS Gatekeeper may show _"Benchshelf cannot be opened because the developer cannot be verified."_ To open it:
-
-1. Drag **Benchshelf.app** into **Applications**.
-2. **Right-click** (or Control-click) **Benchshelf.app** and choose **Open**.
-3. Click **Open** in the confirmation dialog. (You only need to do this once.)
+- **macOS**: If Gatekeeper warns that the developer cannot be verified, drag **Benchshelf.app** into **Applications**, **right-click** (or Control-click) it, choose **Open**, and click **Open** once.
+- **Windows**: If SmartScreen shows *"Windows protected your PC"*, click **More info** → **Run anyway**.
+- **Linux (`.AppImage`)**: Mark it executable (`chmod +x Benchshelf_*.AppImage`) and run it (requires FUSE or `--appimage-extract-and-run`), or install the `.deb` package (`sudo dpkg -i Benchshelf_*.deb`).
 
 ## Quick Start (Development)
 
