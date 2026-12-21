@@ -121,8 +121,9 @@ async function getLocalSegmentationSession() {
   if (isNodeRuntime()) {
     const fs = await import("node:fs");
     const path = await import("node:path");
+    const { pathToFileURL } = await import("node:url");
     const ortDir = path.join(process.cwd(), "public", "ort");
-    ort.env.wasm.wasmPaths = `${ortDir}/`;
+    ort.env.wasm.wasmPaths = pathToFileURL(`${ortDir}${path.sep}`).href;
     const modelPath = path.join(process.cwd(), "public", "models", "u2netp.onnx");
     if (!fs.existsSync(modelPath)) {
       throw new Error(
