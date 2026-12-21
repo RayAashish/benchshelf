@@ -4,7 +4,7 @@ Benchshelf uses [Semantic Versioning](https://semver.org/) (`vMAJOR.MINOR.PATCH`
 
 ## Release Workflow (`.github/workflows/release.yml`)
 
-Pushing a version tag matching `v*` (for example `v0.8.0`) triggers `.github/workflows/release.yml`:
+Pushing a version tag matching `v*` (for example `v0.8.1`) triggers `.github/workflows/release.yml`:
 
 1. Prepares locally bundled offline OCR/HEIF/ONNX assets (`pnpm prepare:assets`) and downloads pinned static `ffmpeg`, `qpdf`, and neural background-removal (`u2netp.onnx`) assets (`pnpm fetch:ffmpeg`, `pnpm fetch:qpdf`, `pnpm fetch:models`) for each target OS.
 2. Builds desktop installers using `tauri-apps/tauri-action`:
@@ -21,8 +21,8 @@ Pushing a version tag matching `v*` (for example `v0.8.0`) triggers `.github/wor
 4. Commit and push to `main`.
 5. Tag and push:
    ```bash
-   git tag -a v0.8.0 -m "Release v0.8.0"
-   git push origin v0.8.0
+   git tag -a v0.8.1 -m "Release v0.8.1"
+   git push origin v0.8.1
    ```
 6. Watch the `Release` workflow in GitHub Actions and verify the macOS `.dmg` (with `hdiutil verify`), Windows `.msi`/`-setup.exe`, and Linux `.deb`/`.AppImage` assets attach cleanly.
 

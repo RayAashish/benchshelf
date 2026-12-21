@@ -3,6 +3,13 @@
 All notable changes to Benchshelf are documented in this file.
 This project uses [Semantic Versioning](https://semver.org/).
 
+## [0.8.1] - 2026-12-21
+
+### Fixed
+
+- Added `.gitattributes` enforcing consistent LF line endings so Windows Prettier checks pass reliably.
+- Passed `LD_LIBRARY_PATH` pointing to `src-tauri/resources/qpdf-linux-lib` during Linux AppImage bundling so `linuxdeploy` resolves `libqpdf.so.30` and companion shared libraries cleanly (plus `--verbose` diagnostics).
+
 ## [0.8.0] - 2026-12-21
 
 ### Added
